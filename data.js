@@ -5,7 +5,7 @@ window.LD = {
    "lens": "Data and warning",
    "name": "Doppler weather radars",
    "status": "partial",
-   "desc": "IMD's radar network is growing but is well short of its target of 126.",
+   "desc": "IMD's radar network grows but is well short of its target of 126.",
    "key": "50 radars (Aug 2026); 47 covered 87% of area (Dec 2025)",
    "source": "Lok Sabha USQ 4090, 12 Aug 2026; PIB, 11 Dec 2025",
    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4090_J6iNd0.pdf?source=lsapps"
@@ -55,7 +55,7 @@ window.LD = {
    "lens": "Money",
    "name": "Mitigation funds (SDMF)",
    "status": "exists",
-   "desc": "A fifth of state disaster money is reserved for mitigation.",
+   "desc": "The Commission reserves a fifth of state disaster money for mitigation.",
    "key": "Rs 40,880 crore (2026-27 to 2030-31)",
    "source": "16th Finance Commission report, para 11.55",
    "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
@@ -65,7 +65,7 @@ window.LD = {
    "lens": "Money",
    "name": "Mitigation fund use",
    "status": "partial",
-   "desc": "The Finance Commission found mitigation money was barely used.",
+   "desc": "The Finance Commission found that states barely used mitigation money.",
    "key": "\"Utilisation of funds remains abysmal\" (para 11.76, data to Jul 2025)",
    "source": "16th Finance Commission report",
    "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
@@ -115,7 +115,7 @@ window.LD = {
    "lens": "Data and warning",
    "name": "MHA annual damage table",
    "status": "partial",
-   "desc": "The Centre compiles state-reported losses but says it does not centrally maintain the data, and the latest year does not add up.",
+   "desc": "The Centre compiles the losses that states report. It says it does not maintain the data centrally, and the latest year does not add up.",
    "key": "6,631 lives printed, state rows sum to 6,683; 103.284 lakh ha crops (FY 2025-26, provisional)",
    "source": "Lok Sabha USQ 2757, 4 Aug 2026",
    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2757_TVcMZD.pdf?source=lsapps"
@@ -165,7 +165,7 @@ window.LD = {
    "lens": "Data and warning",
    "name": "Coastal erosion mapping (NCCR)",
    "status": "exists",
-   "desc": "A third of India's coastline is eroding, mapped by satellite.",
+   "desc": "Satellite maps show erosion on a third of India's coastline.",
    "key": "34.2% eroding (1990 to 2022); 33.6% (1990 to 2018)",
    "source": "Lok Sabha USQ 2594, 9 Mar 2026",
    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2594_ZurRGQ.pdf?source=lsapps"
@@ -175,7 +175,7 @@ window.LD = {
    "lens": "Data and warning",
    "name": "Disaster displacement (IDMC)",
    "status": "exists",
-   "desc": "An international monitor counts disaster displacements in India; these are movements, mostly evacuations.",
+   "desc": "An international monitor counts disaster displacements in India. These are movements, mostly evacuations.",
    "key": "5.431 million (2024); 672,000 (2025); 32.32 million (2015 to 2024)",
    "source": "IDMC GRID 2025 and GRID 2026",
    "url": "https://api.internal-displacement.org/sites/default/files/2026-05/IDMC-GRID-2026-Global-Report-on-Internal-Displacement.pdf"
@@ -235,7 +235,7 @@ window.LD = {
    "lens": "Data and warning",
    "name": "Cattle lost, MHA damage table",
    "status": "exists",
-   "desc": "States report the number of cattle lost each year; unlike the human toll, the three latest years add up to their printed totals.",
+   "desc": "States report the number of cattle lost each year. Unlike the human toll, the three latest years add up to their printed totals.",
    "key": "1,03,824 (FY 2023-24); 1,25,139 (FY 2024-25); 39,545 (FY 2025-26, provisional)",
    "source": "Lok Sabha USQ 2757, 4 Aug 2026",
    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2757_TVcMZD.pdf?source=lsapps"
@@ -245,7 +245,7 @@ window.LD = {
    "lens": "Data and warning",
    "name": "Livestock Census",
    "status": "partial",
-   "desc": "The last published count of India's animals is from 2019. The 21st census was conducted in 2024-25; its results were not found.",
+   "desc": "The last published count of India's animals is from 2019. The ministry did the 21st census in 2024-25. We did not find its results.",
    "key": "535.78 million livestock, 851.81 million poultry (2019)",
    "source": "PIB, 16 Oct 2019; DAHD Basic Animal Husbandry Statistics 2026",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1588304"
@@ -305,7 +305,7 @@ window.LD = {
    "lens": "Money",
    "name": "Destroyed house assistance",
    "status": "exists",
-   "desc": "A fixed sum is paid for a fully damaged house.",
+   "desc": "Relief pays a fixed sum for a fully damaged house.",
    "key": "Rs 1.60 lakh plains, Rs 1.70 lakh hills (2026-27 on); Rs 1.20 lakh and Rs 1.30 lakh before",
    "source": "MHA norms letter, 26 Oct 2026",
    "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142"
@@ -415,7 +415,7 @@ window.LD = {
    "lens": "Money",
    "name": "Parametric heat cover for informal women workers (SEWA)",
    "status": "partial",
-   "desc": "A donor-backed cover pays women workers when heat thresholds are crossed. In 2024 it paid out more than it collected; in 2025, with ten times the members, the main product paid out 2% of premium.",
+   "desc": "A donor-backed cover pays women workers when heat passes set thresholds. In 2024 it paid out more than it collected. In 2025 it had ten times the members, and the main product paid out 2% of premium.",
    "key": "Rs 29.2 million to 46,339 members, loss ratio 154% (2024); about 2,50,000 members, loss ratios 2.27% and 71% on two products (2025)",
    "source": "ILO case study on SEWA, 2026",
    "url": "https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf"
@@ -425,7 +425,7 @@ window.LD = {
    "lens": "Money",
    "name": "State parametric disaster cover (Nagaland)",
    "status": "partial",
-   "desc": "One state insures itself against extreme rainfall: a fixed premium buys a fixed payout when a rainfall trigger is crossed. The Finance Commission calls it an isolated example.",
+   "desc": "One state insures itself against extreme rainfall. A fixed premium buys a fixed payout when rainfall passes a trigger. The Finance Commission calls it an isolated example.",
    "key": "Premium Rs 4.20 crore a year for Rs 50 crore of cover, 2024 to 2027; payouts start at 1,500 mm of monsoon rain in a tehsil; \"isolated example ... limited in scale and scope\" (2026 report)",
    "source": "16th Finance Commission report, para 11.90; NSDMA presentation at NIDM, 2026",
    "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
@@ -465,7 +465,7 @@ window.LD = {
    "lens": "Money",
    "name": "Livestock insurance (National Livestock Mission)",
    "status": "partial",
-   "desc": "The one national livestock insurance scheme reached about 27 lakh animals in a year, against a herd counted at 535.78 million in 2019. The farmer pays 15% of the premium, up to 10 cattle units.",
+   "desc": "The one national livestock insurance scheme reached about 27 lakh animals in a year. The 2019 census counted 535.78 million. The farmer pays 15% of the premium, up to 10 cattle units.",
    "key": "26,69,731 animals insured, Rs 36.52 crore released (2024-25); 55.86 lakh animals over five years; target 157 lakh (2026-27)",
    "source": "PIB, 5 Aug 2025 (Lok Sabha Q 2654 annexure) and 23 Jul 2025; DMEO output framework 2026-27",
    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202585600401.pdf"
@@ -475,7 +475,7 @@ window.LD = {
    "lens": "Money",
    "name": "Weather index crop insurance (RWBCIS)",
    "status": "exists",
-   "desc": "The weather-index arm of crop insurance is the parametric cover that already runs at scale, mostly for fruit, vegetable and plantation crops.",
+   "desc": "The weather-index arm of crop insurance is parametric cover at scale. It is mostly for fruit, vegetable and plantation crops.",
    "key": "25.95 lakh farmer applications, 12.31 lakh ha (Kharif 2026)",
    "source": "PIB backgrounder, 29 Aug 2026; Lok Sabha USQ 2940, 10 Mar 2026",
    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
@@ -555,7 +555,7 @@ window.LD = {
    "lens": "Global",
    "name": "Fund for responding to Loss and Damage: money",
    "status": "partial",
-   "desc": "The global L&D fund has received about half of what was pledged and had approved nothing by mid 2026.",
+   "desc": "The global L&D fund has received about half of its pledges. It had approved nothing by mid 2026.",
    "key": "USD 485.77 million received of USD 822.71 million pledged (31 Jul 2026)",
    "source": "FRLD Board report to COP31, para 17",
    "url": "https://unfccc.int/sites/default/files/resource/cp2026_07_cma2016_12_adv.pdf"
@@ -585,7 +585,7 @@ window.LD = {
    "lens": "Global",
    "name": "Santiago Network",
    "status": "partial",
-   "desc": "The UN technical assistance network for L&D has over 40 requests; the word \"India\" does not appear in its 2026 report.",
+   "desc": "The UN technical assistance network for L&D has over 40 requests. The word \"India\" does not appear in its 2026 report.",
    "key": "More than 40 requests, 17 active (2026)",
    "source": "Santiago Network annual report 2026",
    "url": "https://unfccc.int/sites/default/files/resource/sb2026_03a02.pdf"

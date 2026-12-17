@@ -5,7 +5,7 @@ window.LD = {
    "lens": "Data and warning",
    "name": "Doppler weather radars",
    "status": "partial",
-   "desc": "IMD's radar network is growing but is well short of its target of 126.",
+   "desc": "IMD's radar network grows but is well short of its target of 126.",
    "key": "50 radars (Aug 2026); 47 covered 87% of area (Dec 2025)",
    "source": "Lok Sabha USQ 4090, 12 Aug 2026; PIB, 11 Dec 2025",
    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4090_J6iNd0.pdf?source=lsapps"
@@ -55,7 +55,7 @@ window.LD = {
    "lens": "Money",
    "name": "Mitigation funds (SDMF)",
    "status": "exists",
-   "desc": "A fifth of state disaster money is reserved for mitigation.",
+   "desc": "The Commission reserves a fifth of state disaster money for mitigation.",
    "key": "Rs 40,880 crore (2026-27 to 2030-31)",
    "source": "16th Finance Commission report, para 11.55",
    "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
@@ -65,7 +65,7 @@ window.LD = {
    "lens": "Money",
    "name": "Mitigation fund use",
    "status": "partial",
-   "desc": "The Finance Commission found mitigation money was barely used.",
+   "desc": "The Finance Commission found that states barely used mitigation money.",
    "key": "\"Utilisation of funds remains abysmal\" (para 11.76, data to Jul 2025)",
    "source": "16th Finance Commission report",
    "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
@@ -111,11 +111,21 @@ window.LD = {
    "url": "https://ndmindia.mha.gov.in/ndmi/images/262126.pdf"
   },
   {
+   "stage": "Avert and warn",
+   "lens": "Money",
+   "name": "Urban flood programme",
+   "status": "partial",
+   "desc": "The national mitigation fund pays for flood works in 18 cities. The first seven cities have received about a third of the central share.",
+   "key": "Rs 926.29 crore released of Rs 2,482.62 crore central share, Phase I (Aug 2026); Phase II: Rs 54 crore of Rs 2,180 crore",
+   "source": "PIB, Lok Sabha reply, 11 Aug 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2297625"
+  },
+  {
    "stage": "Record and assess",
    "lens": "Data and warning",
    "name": "MHA annual damage table",
    "status": "partial",
-   "desc": "The Centre compiles state-reported losses but says it does not centrally maintain the data, and the latest year does not add up.",
+   "desc": "The Centre compiles the losses that states report. It says it does not maintain the data centrally, and the latest year does not add up.",
    "key": "6,631 lives printed, state rows sum to 6,683; 103.284 lakh ha crops (FY 2025-26, provisional)",
    "source": "Lok Sabha USQ 2757, 4 Aug 2026",
    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2757_TVcMZD.pdf?source=lsapps"
@@ -165,7 +175,7 @@ window.LD = {
    "lens": "Data and warning",
    "name": "Coastal erosion mapping (NCCR)",
    "status": "exists",
-   "desc": "A third of India's coastline is eroding, mapped by satellite.",
+   "desc": "Satellite maps show erosion on a third of India's coastline.",
    "key": "34.2% eroding (1990 to 2022); 33.6% (1990 to 2018)",
    "source": "Lok Sabha USQ 2594, 9 Mar 2026",
    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2594_ZurRGQ.pdf?source=lsapps"
@@ -175,7 +185,7 @@ window.LD = {
    "lens": "Data and warning",
    "name": "Disaster displacement (IDMC)",
    "status": "exists",
-   "desc": "An international monitor counts disaster displacements in India; these are movements, mostly evacuations.",
+   "desc": "An international monitor counts disaster displacements in India. These are movements, mostly evacuations.",
    "key": "5.431 million (2024); 672,000 (2025); 32.32 million (2015 to 2024)",
    "source": "IDMC GRID 2025 and GRID 2026",
    "url": "https://api.internal-displacement.org/sites/default/files/2026-05/IDMC-GRID-2026-Global-Report-on-Internal-Displacement.pdf"
@@ -229,6 +239,26 @@ window.LD = {
    "key": "Over 90% uninsured in five large events (2018 to 2023)",
    "source": "World Bank study for 16th FC",
    "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Extreme%20Weather%20Events%20and%20Their%20Economic%20Impact%20by%20WB.pdf"
+  },
+  {
+   "stage": "Record and assess",
+   "lens": "Data and warning",
+   "name": "Cattle lost, MHA damage table",
+   "status": "exists",
+   "desc": "States report the number of cattle lost each year. Unlike the human toll, the three latest years add up to their printed totals.",
+   "key": "1,03,824 (FY 2023-24); 1,25,139 (FY 2024-25); 39,545 (FY 2025-26, provisional)",
+   "source": "Lok Sabha USQ 2757, 4 Aug 2026",
+   "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2757_TVcMZD.pdf?source=lsapps"
+  },
+  {
+   "stage": "Record and assess",
+   "lens": "Data and warning",
+   "name": "Livestock Census",
+   "status": "partial",
+   "desc": "The last published count of India's animals is from 2019. The ministry did the 21st census in 2024-25. We did not find its results.",
+   "key": "535.78 million livestock, 851.81 million poultry (2019)",
+   "source": "PIB, 16 Oct 2019; DAHD Basic Animal Husbandry Statistics 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1588304"
   },
   {
    "stage": "Pay and relieve",
@@ -285,7 +315,7 @@ window.LD = {
    "lens": "Money",
    "name": "Destroyed house assistance",
    "status": "exists",
-   "desc": "A fixed sum is paid for a fully damaged house.",
+   "desc": "Relief pays a fixed sum for a fully damaged house.",
    "key": "Rs 1.60 lakh plains, Rs 1.70 lakh hills (2026-27 on); Rs 1.20 lakh and Rs 1.30 lakh before",
    "source": "MHA norms letter, 26 Oct 2026",
    "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142"
@@ -395,8 +425,8 @@ window.LD = {
    "lens": "Money",
    "name": "Parametric heat cover for informal women workers (SEWA)",
    "status": "partial",
-   "desc": "A donor-backed pilot paid women workers when heat thresholds were crossed.",
-   "key": "Rs 29.2 million (USD 350,859) to 46,339 members; loss ratio 154% (2024)",
+   "desc": "A donor-backed cover pays women workers when heat passes set thresholds. In 2024 it paid out more than it collected. In 2025 it had ten times the members, and the main product paid out 2% of premium.",
+   "key": "Rs 29.2 million to 46,339 members, loss ratio 154% (2024); about 2,50,000 members, loss ratios 2.27% and 71% on two products (2025)",
    "source": "ILO case study on SEWA, 2026",
    "url": "https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf"
   },
@@ -405,10 +435,100 @@ window.LD = {
    "lens": "Money",
    "name": "State parametric disaster cover (Nagaland)",
    "status": "partial",
-   "desc": "One state buys rainfall-triggered insurance; the Finance Commission calls it an isolated example.",
-   "key": "\"Isolated example ... limited in scale and scope\" (2026 report)",
-   "source": "16th Finance Commission report, para 11.90",
+   "desc": "One state insures itself against extreme rainfall. A fixed premium buys a fixed payout when rainfall passes a trigger. The Finance Commission calls it an isolated example.",
+   "key": "Premium Rs 4.20 crore a year for Rs 50 crore of cover, 2024 to 2027; payouts start at 1,500 mm of monsoon rain in a tehsil; \"isolated example ... limited in scale and scope\" (2026 report)",
+   "source": "16th Finance Commission report, para 11.90; NSDMA presentation at NIDM, 2026",
    "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Money",
+   "name": "Relief for a dead animal",
+   "status": "exists",
+   "desc": "Relief for a milch or draught animal rose about a third. It goes to small and marginal farmers and landless livestock owners whose animals are registered with a local authority (OCR).",
+   "key": "Rs 50,000 per buffalo, cow, camel or yak; Rs 5,100 per sheep, goat or pig; Rs 41,000 per bullock, horse or camel used for draught; Rs 130 per bird (2026-27 on); Rs 37,500, Rs 4,000, Rs 32,000 and Rs 100 before",
+   "source": "MHA norms letters, 26 Oct 2026 and 10 Oct 2022",
+   "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Money",
+   "name": "Ceiling on animal relief",
+   "status": "partial",
+   "desc": "Relief stops at three large or thirty small milch animals per household however many died, and poultry relief is capped per household (OCR).",
+   "key": "3 large or 30 small milch animals; 3 large or 6 small draught animals; poultry Rs 13,000 per household (2026-27 on)",
+   "source": "MHA norms letter, 26 Oct 2026, item 6(i)",
+   "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Money",
+   "name": "Cattle camps and fodder",
+   "status": "exists",
+   "desc": "Relief funds pay for fodder, water and medicine in cattle camps. The limit is 30 days, or 90 in severe drought, and a quarter of the year's state fund (OCR).",
+   "key": "Rs 100 per large and Rs 60 per small animal per day (2026-27 on); Rs 80 and Rs 45 before",
+   "source": "MHA norms letter, 26 Oct 2026, item 6(ii)",
+   "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Money",
+   "name": "Livestock insurance (National Livestock Mission)",
+   "status": "partial",
+   "desc": "The one national livestock insurance scheme reached about 27 lakh animals in a year. The 2019 census counted 535.78 million. The farmer pays 15% of the premium, up to 10 cattle units.",
+   "key": "26,69,731 animals insured, Rs 36.52 crore released (2024-25); 55.86 lakh animals over five years; target 157 lakh (2026-27)",
+   "source": "PIB, 5 Aug 2025 (Lok Sabha Q 2654 annexure) and 23 Jul 2025; DMEO output framework 2026-27",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202585600401.pdf"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Money",
+   "name": "Weather index crop insurance (RWBCIS)",
+   "status": "exists",
+   "desc": "The weather-index arm of crop insurance is parametric cover at scale. It is mostly for fruit, vegetable and plantation crops.",
+   "key": "25.95 lakh farmer applications, 12.31 lakh ha (Kharif 2026)",
+   "source": "PIB backgrounder, 29 Aug 2026; Lok Sabha USQ 2940, 10 Mar 2026",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Institutions",
+   "name": "Parametric product under study",
+   "status": "partial",
+   "desc": "The Finance Commission records that the financial services department and NDMA are working on a single-peril parametric product, and asks ministries to finalise such products. Its formal recommendations do not mention insurance.",
+   "key": "Para 11.91 (2026)",
+   "source": "16th Finance Commission report",
+   "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Institutions",
+   "name": "High Level Committee approves national money",
+   "status": "exists",
+   "desc": "A committee the Home Minister chairs approves every release from the national response and mitigation funds. The 2025 law made it statutory.",
+   "key": "Section 8B, Disaster Management (Amendment) Act 2025",
+   "source": "PIB, Lok Sabha reply, 10 Mar 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2237482"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Institutions",
+   "name": "NDRF force strength",
+   "status": "partial",
+   "desc": "The national response force has 16 battalions. It has raised none in three years, and posted strength is well below authorised strength.",
+   "key": "14,837 posted of 18,581 authorised (2026)",
+   "source": "PIB, Standing Committee on Home Affairs, 17 Mar 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2241340"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Money",
+   "name": "Releases from the disaster funds, 2025-26",
+   "status": "exists",
+   "desc": "The Centre released most of the state response share. Releases from the national funds were a fraction of their size.",
+   "key": "SDRF Rs 20,735.20 crore to 28 states; SDMF Rs 5,373.20 crore; NDRF Rs 3,628.18 crore; NDMF Rs 1,189.56 crore (2025-26)",
+   "source": "PIB, Lok Sabha reply, 13 Mar 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2239402"
   },
   {
    "stage": "Recover and relocate",
@@ -435,7 +555,7 @@ window.LD = {
    "lens": "Laws",
    "name": "Erosion resettlement policy",
    "status": "partial",
-   "desc": "A central policy lets states seek money to resettle people displaced by river and coastal erosion, with a 10% state share and no guarantee of replacement land (OCR).",
+   "desc": "A central policy lets states seek money to resettle people displaced by river and coastal erosion. States pay a 10% share, and replacement land is not guaranteed (OCR).",
    "key": "Rs 1,000 crore nationally; project ceiling Rs 500 crore per state (policy of 20 Jun 2024, for 2021 to 2026)",
    "source": "MHA Policy on Resettlement of People Affected by Erosion",
    "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2004"
@@ -445,7 +565,7 @@ window.LD = {
    "lens": "Laws",
    "name": "Constitutional right against climate harm",
    "status": "exists",
-   "desc": "The Supreme Court recognised a right to be free from the adverse effects of climate change and told courts to be alive to the right against displacement.",
+   "desc": "The Supreme Court recognised a right to be free from the adverse effects of climate change. It told courts to be alive to the right against displacement.",
    "key": "Judgment of 21 Mar 2024 (paras 24 and 27)",
    "source": "M.K. Ranjitsinh v. Union of India, 2024 INSC 280",
    "url": "https://api.sci.gov.in/supremecourt/2019/20754/20754_2019_1_25_51677_Judgement_21-Mar-2024.pdf"
@@ -475,7 +595,7 @@ window.LD = {
    "lens": "Global",
    "name": "Fund for responding to Loss and Damage: money",
    "status": "partial",
-   "desc": "The global L&D fund has received about half of what was pledged and had approved nothing by mid 2026.",
+   "desc": "The global L&D fund has received about half of its pledges. It had approved nothing by mid 2026.",
    "key": "USD 485.77 million received of USD 822.71 million pledged (31 Jul 2026)",
    "source": "FRLD Board report to COP31, para 17",
    "url": "https://unfccc.int/sites/default/files/resource/cp2026_07_cma2016_12_adv.pdf"
@@ -505,7 +625,7 @@ window.LD = {
    "lens": "Global",
    "name": "Santiago Network",
    "status": "partial",
-   "desc": "The UN technical assistance network for L&D has over 40 requests; the word \"India\" does not appear in its 2026 report.",
+   "desc": "The UN technical assistance network for L&D has over 40 requests. The word \"India\" does not appear in its 2026 report.",
    "key": "More than 40 requests, 17 active (2026)",
    "source": "Santiago Network annual report 2026",
    "url": "https://unfccc.int/sites/default/files/resource/sb2026_03a02.pdf"
@@ -519,6 +639,26 @@ window.LD = {
    "key": "Written input, 2025",
    "source": "India input for COP guidance to FRLD",
    "url": "https://www.unfccc.int/sites/default/files/resource/Input%20for%20COP%20guidance%20to%20FRLD%20India.pdf"
+  },
+  {
+   "stage": "Recover and relocate",
+   "lens": "Global",
+   "name": "Adaptation money is domestic",
+   "status": "exists",
+   "desc": "India pays for almost all its own adaptation. Adaptation and resilience spending grew as a share of GDP.",
+   "key": "98% of adaptation finance domestic; spending 3.7% of GDP (2015-16) to 5.6% (2021-22)",
+   "source": "Economic Survey 2025-26, chapter 10, para 10.66",
+   "url": "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap10.pdf"
+  },
+  {
+   "stage": "Recover and relocate",
+   "lens": "Global",
+   "name": "Green Climate Fund in India",
+   "status": "exists",
+   "desc": "The UN climate fund lists 17 projects in India. Many cover several countries, and most are for mitigation.",
+   "key": "17 projects, USD 1.1 billion (Dec 2026)",
+   "source": "Green Climate Fund, India country page",
+   "url": "https://www.greenclimate.fund/countries/india"
   }
  ],
  "gaps": [
@@ -537,7 +677,7 @@ window.LD = {
    "lens": "Institutions",
    "name": "No L&D law or nodal body",
    "status": "gap",
-   "desc": "India's own UN report places L&D \"under the rubric of disaster management\" and names the DM Act structure as \"the primary channel\"; no separate L&D law, fund or body is described. A separate search for a nodal body found none; no source states that none exists.",
+   "desc": "India's own UN report places L&D \"under the rubric of disaster management\". It names the DM Act structure as \"the primary channel\". It describes no separate L&D law, fund or body. A separate search for a nodal body found none; no source states that none exists.",
    "key": "",
    "source": "India BTR-1",
    "url": "https://unfccc.int/sites/default/files/resource/BTR1_INDIA.pdf"
@@ -681,6 +821,96 @@ window.LD = {
    "key": "",
    "source": "FRLD report to COP31; Santiago Network annual report 2026",
    "url": "https://unfccc.int/sites/default/files/resource/sb2026_03a02.pdf"
+  },
+  {
+   "stage": "Record and assess",
+   "lens": "Data and warning",
+   "name": "21st Livestock Census results not published",
+   "status": "gap",
+   "desc": "The 2026 statistics volume says 21 censuses \"have been completed, so far with the most recent one conducted in 2024-25\", but publishes no count from it. Not found, which is different from none.",
+   "key": "",
+   "source": "DAHD, Basic Animal Husbandry Statistics 2026, p. 1",
+   "url": "https://www.dahd.gov.in/static/uploads/2026/11/627af9e2afb6583034a481ae819901d7.pdf"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Laws",
+   "name": "No compensation for animals lost to calamities",
+   "status": "gap",
+   "desc": "\"Department do not have any scheme to compensate loss of animals due to calamities. The financial assistance is provided under State Disaster Response Fund (SDRF) by way of relief and not for compensation.\"",
+   "key": "",
+   "source": "Lok Sabha Q 450, 4 Feb 2025, Ministry of Fisheries, Animal Husbandry and Dairying",
+   "url": "https://sansad.in/getFile/loksabhaquestions/annex/184/AU450_1KnkIM.pdf?source=pqals"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Laws",
+   "name": "Relief funds not opened to insurance premiums",
+   "status": "gap",
+   "desc": "The 2026 guidelines list what the state and national relief funds may pay for; the words insurance and premium do not occur (OCR). The Finance Commission: \"The prevailing preference among governments is for post-disaster pay-outs rather than proactive risk coverage through insurance mechanisms.\"",
+   "key": "",
+   "source": "MHA Operational Guidelines, 30 Jun 2026; 16th Finance Commission report, para 11.88",
+   "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2970"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Money",
+   "name": "Insurance absent from the 2026 to 2031 recommendations",
+   "status": "gap",
+   "desc": "The Commission's summary of recommendations for disaster financing, items (i) to (xii), contains no item on insurance, parametric cover, risk pools or catastrophe bonds. NDMA's request for risk pools and a national catastrophe bond is recorded in para 11.31.",
+   "key": "",
+   "source": "16th Finance Commission report, chapter 11, summary of recommendations",
+   "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+  },
+  {
+   "stage": "Recover and relocate",
+   "lens": "Money",
+   "name": "No livestock item in the recovery window",
+   "status": "gap",
+   "desc": "The recovery and reconstruction norms list public infrastructure only. The one animal-related item is a veterinary hospital building (Rs 15 lakh if destroyed). A dead herd is relief, never recovery (OCR).",
+   "key": "",
+   "source": "MHA norms letter, 26 Oct 2026, Annexure II",
+   "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Money",
+   "name": "No district disaster funds",
+   "status": "gap",
+   "desc": "\"Except for the district level response and mitigation fund, all the funds mandated by the Disaster Management Act, 2005 have been constituted by all the States as well as by the Union.\"",
+   "key": "",
+   "source": "16th Finance Commission report, para 2.33 and 11.1",
+   "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+  },
+  {
+   "stage": "Avert and warn",
+   "lens": "Institutions",
+   "name": "City disaster authorities optional and unfunded",
+   "status": "gap",
+   "desc": "The 2025 law lets states set up an urban authority chaired by the Municipal Commissioner, with no fund. \"Only one state namely, Karnataka has constituted UDMA.\"",
+   "key": "",
+   "source": "Act 10 of 2025, s.41A; PIB, Rajya Sabha reply, 11 Feb 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226438"
+  },
+  {
+   "stage": "Avert and warn",
+   "lens": "Money",
+   "name": "Local body grants carry no disaster tie",
+   "status": "gap",
+   "desc": "Rs 7,91,493 crore goes to panchayats and cities in 2026-31. Half the basic grant is tied to sanitation and water. No part is tied to disaster, heat or climate.",
+   "key": "",
+   "source": "16th Finance Commission report, paras 10.84 and 10.107",
+   "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+  },
+  {
+   "stage": "Record and assess",
+   "lens": "Money",
+   "name": "No disaster criterion in tax devolution",
+   "status": "gap",
+   "desc": "The six criteria that share 41% of central taxes among states include forest cover but no disaster or climate risk.",
+   "key": "",
+   "source": "16th Finance Commission report, Table 8.8 and para 8.84",
+   "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
   }
  ],
  "places": [
@@ -688,8 +918,8 @@ window.LD = {
    "place": "Mundakkai and Chooralmala, Wayanad (Kerala), landslide 2024",
    "lat": 11.5,
    "lon": 76.15,
-   "lost": "PDNA claim of Rs 2,221.029 crore [P]; over 300 killed [A, Mongabay India]",
-   "paid": "Centre: Rs 153.47 crore relief; Rs 260.56 crore recovery approved 1 Oct 2025, Rs 76.16 crore released 17 Nov 2025 [P]",
+   "lost": "PDNA claim of Rs 2,221.029 crore [P]; over 300 killed [A, Mongabay India]; 226 cows, 165 goats, 1,032 birds and 111 cattle sheds lost [P]",
+   "paid": "Centre: Rs 153.47 crore relief; Rs 260.56 crore recovery approved 1 Oct 2025, Rs 76.16 crore released 17 Nov 2025 [P]; relief norms allowed Rs 84.38 lakh for the cows (Rs 37,500 each, three per farmer) against the state's own estimate of Rs 4.52 crore [P]",
    "open": "Centre told the High Court it could not waive loans because Section 13 was omitted [A, LiveLaw]; utilisation certificate pending Feb 2026 [P]",
    "sources": [
     {
@@ -699,6 +929,10 @@ window.LD = {
     {
      "name": "LiveLaw",
      "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-wayanad-landslide-loan-waiver-294847"
+    },
+    {
+     "name": "Kerala memorandum, Aug 2024",
+     "url": "https://sdma.kerala.gov.in/wp-content/uploads/2025/07/Memorandum_17082024.pdf"
     }
    ]
   },
@@ -706,13 +940,17 @@ window.LD = {
    "place": "Kerala floods 2018 (state marker: Alappuzha)",
    "lat": 9.5,
    "lon": 76.34,
-   "lost": "PDNA recovery need Rs 31,000 crore [P]",
+   "lost": "PDNA recovery need Rs 31,000 crore [P]; livestock damage and loss Rs 687.5 crore, over 5,000 cows and a million chickens [P]",
    "paid": "NDRF Rs 2,904.85 crore [P]",
-   "open": "State raised an estimated Rs 8,072 crore in multilateral loans; CM relief fund Rs 4,970.29 crore exceeded the NDRF sanction [P]",
+   "open": "State raised an estimated Rs 8,072 crore in multilateral loans; CM relief fund Rs 4,970.29 crore exceeded the NDRF sanction [P]; the national livestock insurance scheme had covered 21,000 animals in Kerala in 2016-17 [P]",
    "sources": [
     {
      "name": "World Bank",
      "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Closing%20the%20Financing%20Gap%20in%20DRM%20by%20WB.pdf"
+    },
+    {
+     "name": "Kerala PDNA 2018",
+     "url": "https://wrd.unwomen.org/sites/default/files/2023-09/PDNA_Kerala_India.pdf"
     }
    ]
   },
@@ -720,7 +958,7 @@ window.LD = {
    "place": "Puri, Cyclone Fani (Odisha), 2019",
    "lat": 19.81,
    "lon": 85.83,
-   "lost": "Damage Rs 16,465 crore plus loss Rs 7,712 crore: Rs 24,176 crore [P]",
+   "lost": "Damage Rs 16,465 crore plus loss Rs 7,712 crore: Rs 24,176 crore [P]; livestock damage and loss Rs 1,206.81 crore, 53 lakh chickens and 1,23,641 cattle sheds lost, 98% of it private [P]",
    "paid": "State memorandum sought Rs 5,227.68 crore; Rs 340.875 crore SDRF advance and a further Rs 1,000 crore released by May 2019 [P]",
    "open": "Recovery needs Rs 29,315 crore [P]; final NDRF approval not found",
    "sources": [
@@ -738,13 +976,17 @@ window.LD = {
    "place": "Sundarbans coast, Cyclone Amphan (West Bengal), 2020",
    "lat": 21.65,
    "lon": 88.3,
-   "lost": "State reported damage of Rs 1,02,442 crore and sought Rs 35,018 crore [P]",
+   "lost": "State reported damage of Rs 1,02,442 crore and sought Rs 35,018 crore [P]; 21.22 lakh animals and poultry lost, Rs 2,452 crore with fisheries [P]",
    "paid": "Rs 2,707.77 crore approved; Rs 2,250.28 crore released [P]",
    "open": "CAG, citing the central team, found the state assessment \"exaggerated and unrealistically high\" [P]; West Bengal coast 60.5% eroding [P]",
    "sources": [
     {
      "name": "CAG report",
      "url": "https://cag.gov.in/uploads/download_audit_report/2023/7.-Chapter-4-06a670bb7e51185.63146817.pdf"
+    },
+    {
+     "name": "World Bank study",
+     "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Extreme%20Weather%20Events%20and%20Their%20Economic%20Impact%20by%20WB.pdf"
     }
    ]
   },
@@ -752,7 +994,7 @@ window.LD = {
    "place": "Himachal Pradesh monsoon 2023 (state marker: Shimla)",
    "lat": 31.1,
    "lon": 77.17,
-   "lost": "Damage and loss Rs 8,304.21 crore; recovery needs Rs 9,042.66 crore; only Rs 415 crore insured [P]",
+   "lost": "Damage and loss Rs 8,304.21 crore; recovery needs Rs 9,042.66 crore; only Rs 415 crore insured [P]; animal husbandry damage and loss Rs 53.40 crore; 3,185 cattle sheds to rebuild [P]",
    "paid": "Rs 633.73 crore (Dec 2023); recovery plan Rs 2,006.40 crore with central share Rs 1,504.80 crore (Jun 2025) [P]",
    "open": "Amount actually released against the recovery plan not found; state took a World Bank loan in 2026 [A, World Bank press release]",
    "sources": [
@@ -763,6 +1005,10 @@ window.LD = {
     {
      "name": "PIB",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2137081"
+    },
+    {
+     "name": "Himachal PDNA 2023, archived copy",
+     "url": "https://web.archive.org/web/20240811030914id_/https://hpsdma.nic.in/admnis/admin/showimg.aspx?ID=3570"
     }
    ]
   },
@@ -883,6 +1129,14 @@ window.LD = {
   "Uttar Pradesh 4,099 deaths (2025-26): this is what the government prints, but the table does not sum; never show it without that caveat.",
   "\"Heatwave notified on 4 August 2026\": the instrument is dated 30 June 2026.",
   "\"Sections 12 and 19 deleted\" without adding that their content moved to Sections 6(2)(w) and 18(2)(o).",
-  "Any COP31 outcome on loss and damage: the conference had not closed on 21 November 2026."
+  "Any COP31 outcome on loss and damage: the conference had not closed on 21 November 2026.",
+  "Nagaland parametric premium \"Rs 4.5 crore\" and payout \"Rs 1.06 crore\": press figures. NSDMA's own presentation prints Rs 4.20 crore; no official document on the payout was found.",
+  "\"Livestock insurance covers 0.98% of animals\": appears only in search snippets of a Lok Sabha reply that could not be opened.",
+  "Livestock as \"30% of agricultural GVA\": an older figure on the 2011-12 base. On the 2022-23 base it is 24.84% (2024-25).",
+  "Milk yield loss of \"4%\" or \"20%\" from heat stress: press only; no official national estimate was found.",
+  "Kerala's Rs 120.75 crore state-wide parametric scheme (February 2026): a cabinet decision reported by the press; no government order was found.",
+  "The 21st Livestock Census total: not published in any document found; do not quote a figure.",
+  "\"Rs 2,514.36 crore for seven cities\" (urban flood programme): no official source found. The official Phase I outlay is Rs 3,075.65 crore.",
+  "\"India received USD 1.16 billion\" through the UN climate funds: seen only in a search snippet of a Rajya Sabha reply that could not be opened."
  ]
 };

@@ -2,7 +2,7 @@
 
 **Live page: https://ashwask.github.io/india-loss-damage/**
 
-"Relief arrives. Recovery does not." A public page on how India pays for climate loss and damage: what the system warns about, counts, pays for and leaves open. Every figure is verified against official documents as of 21 November 2026.
+"Relief arrives. Recovery does not." A public page on how India pays for climate loss and damage: what the system warns about, counts, pays for and leaves open. Every figure is verified against official documents as of 21 November 2026; the livestock, animal husbandry and parametric insurance rows were added and verified on 17 December 2026.
 
 ## What is on the page
 
@@ -10,10 +10,10 @@ The page reads top to bottom in four movements, each with numbered sections that
 
 | Movement | Sections |
 |---|---|
-| I. The system | The journey of a loss (warn, count, pay, recover), a live warnings strip, and the system map: 68 tiles marked as exists, partial or missing, with lenses for laws, institutions, money, data and warning, and global |
-| II. The record | One year's death counts from three official publications; slow and widely spread losses (coastal erosion, displacement, heat, uninsured loss) |
-| III. The bill | Relief rates before and after the 2026 revision; what states asked for against what was released; money set aside against money released; eleven place cases on a map |
-| IV. The choice | Sixteen documented absences; six open questions already raised in official documents; dated items to watch |
+| I. The system | The journey of a loss (warn, count, pay, recover), a live warnings strip, and the system map: 86 tiles marked as exists, partial or missing, with lenses for laws, institutions, money, data and warning, and global |
+| II. The record | One year's death counts from three official publications; cattle lost over three years as reported by states; slow and widely spread losses (coastal erosion, displacement, heat, uninsured loss, uninsured livestock, one parametric state) |
+| III. The bill | Relief rates before and after the 2026 revision, including the rates for dead animals, cattle camps and sheds; what states asked for against what was released; money set aside against money released; eleven place cases on a map, with livestock losses where a PDNA or memorandum records them |
+| IV. The choice | Twenty-one documented absences; eight open questions already raised in official documents; dated items to watch |
 
 Detail is collapsed until opened: tile figures, place cases, gaps, the document list and the list of figures left out.
 
@@ -60,6 +60,9 @@ To set up the local job on macOS: copy `scripts/local_check.sh` to `~/Library/Ap
 - No em-dashes or en-dashes anywhere.
 
 ## Known limits
+
+- The livestock relief rates and cattle camp norms come from the scanned Home Ministry letter of 26 October 2026, read by OCR and checked by eye against the page images. The previous rates come from the letter of 10 October 2022.
+- The Himachal Pradesh PDNA is cited through an Internet Archive capture because the state site refuses connections.
 
 - Several Home Ministry documents are scans read by OCR. The death and housing relief figures were checked by eye; other amounts from those letters were not.
 - The Home Ministry damage table for 2025-26 does not sum to its printed totals. The page shows this as printed, with the caveat.

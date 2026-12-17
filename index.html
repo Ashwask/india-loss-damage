@@ -138,7 +138,7 @@ dialog::backdrop{background:rgba(20,18,12,.55)}
 .figgrid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
 
 /* cards */
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .cardk{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px}
 .cardk .n{font:700 clamp(28px,3.4vw,40px)/1 "Newsreader",serif}
 .cardk p{margin:8px 0 8px;font-size:14px;color:var(--ink2)}
@@ -238,7 +238,7 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
     <div class="kpi"><div class="n">4%</div><p>of the national recovery and reconstruction window released in over four years</p></div>
     <div class="kpi"><div class="n">Nil</div><p>released from the Rs 1,000 crore set aside to resettle people displaced by erosion</p></div>
   </div>
-  <div class="be-foot"><span>Verified against official documents to 21 November 2026</span><span>Scroll ↓</span></div>
+  <div class="be-foot"><span>Verified against official documents to 21 November 2026; livestock and insurance rows to 17 December 2026</span><span>Scroll ↓</span></div>
 </div></header>
 
 <main>
@@ -257,8 +257,8 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
   <p class="read">Every loss passes through the same four stages. A cyclone, a heatwave or a river eating a village is first forecast or not, then counted or not, then paid for or not, and then the people affected either recover or do not. The rest of this page follows that order.</p>
   <div class="chain">
     <div class="step"><b>Avert and warn</b><p>Forecasts, alerts and works that reduce harm before it lands.</p><div class="ex">Radars, flood forecasts, mitigation funds</div></div>
-    <div class="step"><b>Record and assess</b><p>Counting what was lost: lives, homes, crops, land.</p><div class="ex">State reports, police records, weather agency counts</div></div>
-    <div class="step"><b>Pay and relieve</b><p>Fixed payments for a fixed list of calamities.</p><div class="ex">State and national relief funds, crop insurance</div></div>
+    <div class="step"><b>Record and assess</b><p>Counting what was lost: lives, homes, crops, land.</p><div class="ex">State reports, police records, weather agency counts, cattle counts</div></div>
+    <div class="step"><b>Pay and relieve</b><p>Fixed payments for a fixed list of calamities.</p><div class="ex">Relief funds, crop and livestock insurance, one parametric state</div></div>
     <div class="step"><b>Recover and relocate</b><p>Rebuilding, and moving people who cannot go back.</p><div class="ex">Recovery window, erosion resettlement policy</div></div>
   </div>
   <div class="live" id="live" hidden>
@@ -299,6 +299,7 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
   <div class="figgrid">
     <div class="fig"><h3>Deaths from extreme weather and forces of nature, 2022</h3><p class="cap">Calendar year 2022. Three official publications.</p><div class="bars" id="deathbars"></div></div>
     <div class="fig"><h3>Heat deaths, 2022</h3><p class="cap">The same two agencies, heat alone.</p><div class="bars" id="heatbars"></div></div>
+    <div class="fig" style="grid-column:1/-1;max-width:720px"><h3>Cattle lost, as reported by states</h3><p class="cap">Financial years, Home Ministry table. Unlike the human toll, these rows add up to their printed totals. The animals are counted; the money paid for them is not reported.</p><div class="bars" id="cattlebars"></div></div>
   </div>
   <p class="note">Sources: <a href="https://ncrb.gov.in/uploads/nationalcrimerecordsbureau/custom/adsiyearwise2022/1701611156012ADSI2022Publication2022.pdf">NCRB, Accidental Deaths and Suicides in India 2022</a>; <a href="https://www.imdpune.gov.in/cmpg/Product/Annual_Climate_Summary/annual_summary_2022.pdf">IMD Annual Climate Summary 2022</a>; IMD Statement on Climate of India during 2022.</p>
   <details><summary>The national table that does not add up</summary>
@@ -337,9 +338,18 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
       <tr><td>Crop loss of 33% or more, per hectare<small>Rain-fed, then irrigated</small></td><td class="num">Rs 8,500, Rs 17,000</td><td class="num">Rs 11,000, Rs 22,000</td></tr>
       <tr><td>Land lost to a river, landslide or avalanche, per hectare<small>Only small and marginal farmers with title</small></td><td class="num">Rs 47,000</td><td class="num">Rs 60,000</td></tr>
       <tr><td>Heat stroke hospitalisation<small>Named in the rates for the first time</small></td><td class="num">Not named</td><td class="num">Rs 7,000 to Rs 20,500</td></tr>
+      <tr><td>A dead buffalo, cow, camel or yak<small>Milch animals; up to three per household</small></td><td class="num">Rs 37,500</td><td class="num">Rs 50,000</td></tr>
+      <tr><td>A dead sheep, goat or pig<small>Up to thirty per household</small></td><td class="num">Rs 4,000</td><td class="num">Rs 5,100</td></tr>
+      <tr><td>A dead bullock, horse or camel used for draught<small>Up to three per household; calves, donkeys and mules at a lower rate</small></td><td class="num">Rs 32,000</td><td class="num">Rs 41,000</td></tr>
+      <tr><td>A dead bird<small>Poultry and ducks, per household cap in brackets</small></td><td class="num">Rs 100 (Rs 10,000)</td><td class="num">Rs 130 (Rs 13,000)</td></tr>
+      <tr><td>Fodder, water and medicine in a cattle camp, per day<small>Large animal, then small; up to 30 days, 90 in severe drought</small></td><td class="num">Rs 80, Rs 45</td><td class="num">Rs 100, Rs 60</td></tr>
+      <tr><td>A cattle shed attached to a house</td><td class="num">Rs 3,000</td><td class="num">Rs 4,000</td></tr>
     </tbody>
   </table></div>
-  <p class="note">Sources: Home Ministry norms letters of <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2180">10 October 2022</a> and <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142">26 October 2026</a>; <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2970">operational guidelines of 30 June 2026</a>. These are scanned documents read by machine; the death and house figures were also checked by eye.</p>
+  <p class="note">Sources: Home Ministry norms letters of <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2180">10 October 2022</a> and <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142">26 October 2026</a>; <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2970">operational guidelines of 30 June 2026</a>. These are scanned documents read by machine; the death, house and animal figures were also checked by eye against the page images.</p>
+  <details><summary>What the animal rates leave out</summary>
+    <p>Animal relief goes only to small and marginal farmers and landless livestock owners, and only for animals registered with a local authority. It stops at three large or thirty small milch animals per household however many died. It is relief, not replacement: when 226 cows died in the Wayanad landslide of 2024, the norms allowed Rs 84.38 lakh against the state's own estimate of Rs 4.52 crore. The recovery and reconstruction window has no livestock item at all; its one animal-related entry is a veterinary hospital building. The animal husbandry ministry told Parliament in February 2025 that it has no scheme to compensate animals lost to calamities. Sources: <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142">Home Ministry norms, 26 October 2026</a>; <a href="https://sdma.kerala.gov.in/wp-content/uploads/2025/07/Memorandum_17082024.pdf">Kerala memorandum, August 2024</a>; <a href="https://sansad.in/getFile/loksabhaquestions/annex/184/AU450_1KnkIM.pdf?source=pqals">Lok Sabha Q 450, 4 February 2025</a>.</p>
+  </details>
   <details><summary>What the 2025 change to the law did</summary>
     <p>The Disaster Management (Amendment) Act 2025, in force from 9 April 2025, removed three sections of the 2005 Act. The duty to set minimum standards of relief became a function of the national authority to "recommend guidelines" (Section 6(2)(w)). The rule that states may not go below those standards was kept (Section 18(2)(o)). The section on relief in repayment of loans was removed and nothing replaces it. The words "compensation and" were removed from Section 61. Source: <a href="https://ndmindia.mha.gov.in/ndmi/images/262126.pdf">Gazette text of Act 10 of 2025</a>.</p>
   </details>
@@ -382,7 +392,7 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
 <div class="mvmt"><div class="mv-k">Movement IV · The choice</div>
   <h2>What is still undecided</h2>
   <p class="mv-intro">The absences are documented. So are the questions they leave open, and the dates on which some of them come up next.</p>
-  <ul class="jump"><li><a href="#s10"><span>§10</span>What is missing</a></li><li><a href="#s11"><span>§11</span>Six open questions</a></li><li><a href="#s12"><span>§12</span>What to watch</a></li><li><a href="#close"><span>§13</span>What now</a></li></ul>
+  <ul class="jump"><li><a href="#s10"><span>§10</span>What is missing</a></li><li><a href="#s11"><span>§11</span>Eight open questions</a></li><li><a href="#s12"><span>§12</span>What to watch</a></li><li><a href="#close"><span>§13</span>What now</a></li></ul>
 </div>
 
 <section class="s" id="s10">
@@ -395,7 +405,7 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
 
 <section class="s" id="s11">
   <div class="sec-k">§11 · On the table</div>
-  <h2>Six open questions</h2>
+  <h2>Eight open questions</h2>
   <div class="take"><span>Takeaway</span>Each question below is already raised in an official document. None has been settled.</div>
   <p class="read">This page does not recommend answers. It records where each question stands in the documents.</p>
   <div class="decs" id="decs"></div>
@@ -413,7 +423,7 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
 <footer class="bookend close" id="close"><div class="wrap">
   <div class="be-kicker">§13 · What now</div>
   <h2>Relief has rules. What comes after does not yet.</h2>
-  <p class="be-dek">A death, a destroyed house and a failed crop each have a rate. A village lost to the sea, a debt taken to rebuild and a loss nobody counted do not. The documents show where the system stops. What happens beyond that point is still to be decided.</p>
+  <p class="be-dek">A death, a destroyed house, a failed crop and a dead cow each have a rate. A village lost to the sea, a debt taken to rebuild and a loss nobody counted do not. The documents show where the system stops. What happens beyond that point is still to be decided.</p>
   <div class="kpis">
     <div class="kpi"><div class="n">Under 18%</div><p>of what 19 states asked the national fund for was released, 2020 to 2024</p></div>
     <div class="kpi"><div class="n">34.2%</div><p>of the coastline eroding, with erosion outside the 14 notified calamities</p></div>
@@ -428,7 +438,7 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
   <h2>How every number was checked</h2>
   <div class="two">
     <div>
-      <p class="read">Every tile, chart and rate on this page rests on a primary or official document that was opened and read: gazette text, Home Ministry letters, answers in Parliament, Finance Commission reports, audit reports, court judgments and UN filings. Nothing is included from memory or inference. Figures reported only by a news outlet or a named speaker appear in §9 alone and are labelled. Rs 1 crore is Rs 10 million. Facts were checked on 21 November 2026. The UN climate conference (COP31) had not closed on that date, so no outcome from it is included.</p>
+      <p class="read">Every tile, chart and rate on this page rests on a primary or official document that was opened and read: gazette text, Home Ministry letters, answers in Parliament, Finance Commission reports, audit reports, court judgments and UN filings. Nothing is included from memory or inference. Figures reported only by a news outlet or a named speaker appear in §9 alone and are labelled. Rs 1 crore is Rs 10 million. Facts were checked on 21 November 2026; the livestock, animal husbandry and parametric insurance rows on 17 December 2026. The UN climate conference (COP31) had not closed on that date, so no outcome from it is included.</p>
       <details><summary>Documents used</summary><ul class="srclist" id="srclist" style="margin-top:10px"></ul></details>
     </div>
     <div>
@@ -456,7 +466,7 @@ const LENSES = {
   'All': 'Everything verified, across all four stages.',
   'Laws': 'The Disaster Management Act and Home Ministry relief norms do the work. No law names loss and damage.',
   'Institutions': 'India reports loss and damage to the UN as part of disaster management. No separate body is described.',
-  'Money': 'Relief funds are large and rule-bound. The windows for recovery, mitigation and resettlement have released little.',
+  'Money': 'Relief funds are large and rule-bound. The windows for recovery, mitigation and resettlement have released little. Insurance is nascent outside crops: one livestock scheme, one parametric state.',
   'Data and warning': 'Several agencies count losses and their totals differ. The Home Ministry says it does not centrally maintain loss data.',
   'Global': 'The global fund had approved nothing by mid 2026. No request from India was found.'
 };
@@ -538,6 +548,11 @@ bars('heatbars', [
   ['Police records (NCRB), heat or sun stroke', 730, '730'],
   ['Weather agency (IMD), heat wave', 30, '30']
 ], 730);
+bars('cattlebars', [
+  ['2023-24 (Punjab 63,649; Himachal 21,506)', 103824, '1,03,824'],
+  ['2024-25 (Tamil Nadu 66,699; Assam 16,207)', 125139, '1,25,139'],
+  ['2025-26, provisional (Assam 14,293; Ladakh 11,828)', 39545, '39,545']
+], 125139);
 bars('askbars', [
   ['Requested from the national fund by 19 states', 102991, 'Rs 1,02,991 crore'],
   ['Released', 18046.28, 'Rs 18,046.28 crore (17.5%)']
@@ -556,7 +571,9 @@ const slow = [
   ['34.2%', 'of the coastline eroding, 1990 to 2022. In West Bengal, 60.5%.', 'Erosion and sea level rise are not notified calamities.', 'Lok Sabha, 9 March 2026', 'https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2594_ZurRGQ.pdf?source=lsapps'],
   ['5.4 million', 'disaster displacements in 2024, and 32.3 million over 2015 to 2024. These are movements, mostly evacuations.', 'A named source says India has no system that tracks climate displacement separately.', 'IDMC GRID 2025 and 2026', 'https://api.internal-displacement.org/sites/default/files/2026-05/IDMC-GRID-2026-Global-Report-on-Internal-Displacement.pdf'],
   ['247 billion', 'potential working hours lost to heat in 2024, worth USD 194 billion in potential income.', 'Relief rates name heat stroke hospitalisation, not lost wages.', 'Lancet Countdown India data sheet 2025', 'https://lancetcountdown.org/wp-content/uploads/2025/10/India_Lancet-Countdown_2025_Data-Sheet.pdf'],
-  ['Over 90%', 'of loss uninsured in five large disasters, 2018 to 2023.', 'The Finance Commission calls disaster insurance "nascent" outside crops.', 'World Bank study for the 16th Finance Commission', 'https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Extreme%20Weather%20Events%20and%20Their%20Economic%20Impact%20by%20WB.pdf']
+  ['Over 90%', 'of loss uninsured in five large disasters, 2018 to 2023.', 'The Finance Commission calls disaster insurance "nascent" outside crops.', 'World Bank study for the 16th Finance Commission', 'https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Extreme%20Weather%20Events%20and%20Their%20Economic%20Impact%20by%20WB.pdf'],
+  ['26.7 lakh', 'animals insured under the national livestock scheme in 2024-25, against 535.78 million livestock counted in 2019. The 2026-27 target is 157 lakh.', 'The animal husbandry ministry told Parliament it has no scheme to compensate animals lost to calamities. Relief pays a fixed sum for up to three large animals.', 'Lok Sabha reply annexure, 5 August 2025', 'https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202585600401.pdf'],
+  ['Rs 4.20 crore', 'a year buys Nagaland Rs 50 crore of cover that pays out when monsoon rain in a tehsil passes 1,500 mm. It is the only state-wide parametric cover in India.', 'The Finance Commission calls it "an isolated example". Its 2026 to 2031 recommendations contain no item on insurance.', 'NSDMA presentation at NIDM, 2026', 'https://nidm.gov.in/pdf/acrc26/Parallel%20Session%20VII/1.%20Nagaland.pdf']
 ];
 $('slowcards').innerHTML = slow.map(c => `<div class="cardk"><div class="n">${c[0]}</div><p>${esc(c[1])}</p><a href="${c[4]}" target="_blank" rel="noopener">${esc(c[3])}</a><div class="but">${esc(c[2])}</div></div>`).join('');
 
@@ -622,7 +639,9 @@ const decs = [
   ['Will losses beyond money be counted?', 'India\'s UN report says there is "insufficient attention to non-economic losses" and lists "explicit accounting" of them as a way forward.', 'No official accounting exists.', 'India\'s first Biennial Transparency Report', BTR],
   ['Will there be one loss record?', 'From 2027-28, states must complete entries in the national disaster database to receive the disaster grant.', 'The Home Ministry says it does not centrally maintain loss data.', '16th Finance Commission report, para 11.85', FC16],
   ['Will India apply to the global fund?', 'National governments of all developing countries may submit funding requests. India has said it wants direct access.', 'No request from India was found. The documents do not name every requester.', 'Fund board report to COP31', FRLD],
-  ['Is there relief for disaster debt?', 'The section on relief in loan repayment was removed from the Disaster Management Act in 2025.', 'No clause re-enacts it.', 'Gazette, Act 10 of 2025', 'https://ndmindia.mha.gov.in/ndmi/images/262126.pdf']
+  ['Is there relief for disaster debt?', 'The section on relief in loan repayment was removed from the Disaster Management Act in 2025.', 'No clause re-enacts it.', 'Gazette, Act 10 of 2025', 'https://ndmindia.mha.gov.in/ndmi/images/262126.pdf'],
+  ['Will public money buy insurance before the disaster?', 'The Finance Commission records that the financial services department and NDMA are working on a single-peril parametric product, and asks ministries to finalise such products.', 'Its formal recommendations for 2026 to 2031 contain no insurance item, and the June 2026 relief-fund guidelines make no provision for premiums.', '16th Finance Commission report, paras 11.88 to 11.91', FC16],
+  ['Is a dead herd relief or loss?', 'The animal husbandry ministry: "Department do not have any scheme to compensate loss of animals due to calamities." Relief funds pay "by way of relief and not for compensation".', 'Relief is capped at three large animals per household. The national livestock insurance scheme covered 26.7 lakh animals in 2024-25.', 'Lok Sabha Q 450, 4 February 2025', 'https://sansad.in/getFile/loksabhaquestions/annex/184/AU450_1KnkIM.pdf?source=pqals']
 ];
 $('decs').innerHTML = decs.map(d => `<div class="dec"><b>${esc(d[0])}</b><p><i>What a document says</i>${esc(d[1])}</p><p><i>Where it stands</i>${esc(d[2])}</p>
   <span class="src"><a href="${d[4]}" target="_blank" rel="noopener">${esc(d[3])}</a></span></div>`).join('');
@@ -633,7 +652,9 @@ const watch = [
   ['December 2026', 'The global fund\'s board meets and is due to consider a first "starter package" of funding requests. None had been approved by 31 July 2026.', 'Fund board report to COP31', FRLD],
   ['2027', 'The global fund\'s first replenishment cycle begins. It had received USD 485.77 million of USD 822.71 million pledged.', 'Fund board report to COP31', FRLD],
   ['31 May, from 2027-28', 'Each year\'s deadline for states to complete disaster data entry, a condition for the disaster grant.', '16th Finance Commission report, para 11.85', FC16],
-  ['2026-27 to 2030-31', 'The first award period with heatwave and lightning on the notified list, and with the new relief rates.', 'Home Ministry guidelines, 30 June 2026', 'https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2970']
+  ['2026-27 to 2030-31', 'The first award period with heatwave and lightning on the notified list, and with the new relief rates.', 'Home Ministry guidelines, 30 June 2026', 'https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2970'],
+  ['End of 2026-27', 'The year in which the livestock insurance scheme is meant to reach 157 lakh animals, from 26.7 lakh in 2024-25.', 'DMEO output framework 2026-27', 'https://dmeo.gov.in/sites/default/files/2026-05/OOMF%202026-27%20of%20less%20than%20rs.%20500%20cr.%20%28English%29%20%281%29%20%281%29%20%281%29.pdf'],
+  ['2027', 'Nagaland\'s three-year parametric cover (2024 to 2027) runs out. Whether it is renewed, and whether any other state follows, is the test of the Finance Commission\'s "isolated example".', 'NSDMA presentation at NIDM, 2026', 'https://nidm.gov.in/pdf/acrc26/Parallel%20Session%20VII/1.%20Nagaland.pdf']
 ];
 $('watch').innerHTML = watch.map(w => `<li><time>${esc(w[0])}</time><div>${esc(w[1])} <a class="mono" style="font-size:12px;color:var(--muted)" href="${w[3]}" target="_blank" rel="noopener">${esc(w[2])}</a></div></li>`).join('');
 

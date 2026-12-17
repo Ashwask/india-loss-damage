@@ -5,9 +5,9 @@ window.LD = {
    "lens": "Data and warning",
    "name": "Doppler weather radars",
    "status": "partial",
-   "desc": "IMD's radar network grows but is well short of its target of 126.",
-   "key": "50 radars (Aug 2026); 47 covered 87% of area (Dec 2025)",
-   "source": "Lok Sabha USQ 4090, 12 Aug 2026; PIB, 11 Dec 2025",
+   "desc": "IMD's radar network has grown from 15 radars at the end of 2014.",
+   "key": "50 radars (Aug 2026); 47 covered 87% of area (end 2025)",
+   "source": "Lok Sabha USQ 4090, 12 Aug 2026; PIB, 29 Jan 2026 (PRID 2220209)",
    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4090_J6iNd0.pdf?source=lsapps"
   },
   {
@@ -15,8 +15,8 @@ window.LD = {
    "lens": "Data and warning",
    "name": "Flood forecasting stations (CWC)",
    "status": "partial",
-   "desc": "A third of flood forecasting stations issued no forecast in the 2024 season.",
-   "key": "115 of 340 stations with no forecast (2024)",
+   "desc": "A third of flood forecasting stations issued no forecast in the 2024 season. At 57 of them, reservoir inflows stayed below the level that calls for a forecast.",
+   "key": "115 of 340 stations with no forecast, 57 below the threshold (2024)",
    "source": "CWC Appraisal Report 2024",
    "url": "https://cwc.gov.in/sites/default/files/appraisal-report-2024-publicationcompressed.pdf"
   },
@@ -177,7 +177,7 @@ window.LD = {
    "status": "exists",
    "desc": "Satellite maps show erosion on a third of India's coastline.",
    "key": "34.2% eroding (1990 to 2022); 33.6% (1990 to 2018)",
-   "source": "Lok Sabha USQ 2594, 9 Mar 2026",
+   "source": "Lok Sabha USQ 2594, 9 Mar 2026 (2022 figure); Lok Sabha USQ 1170, 2022 (2018 figure)",
    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2594_ZurRGQ.pdf?source=lsapps"
   },
   {
@@ -256,8 +256,8 @@ window.LD = {
    "name": "Livestock Census",
    "status": "partial",
    "desc": "The last published count of India's animals is from 2019. The ministry did the 21st census in 2024-25. We did not find its results.",
-   "key": "535.78 million livestock, 851.81 million poultry (2019)",
-   "source": "PIB, 16 Oct 2019; DAHD Basic Animal Husbandry Statistics 2026",
+   "key": "536.76 million livestock (2019 census, revised 2022); 851.81 million poultry (2019)",
+   "source": "PIB, 16 Oct 2019; PIB, 5 Apr 2022 (PRID 1813802); DAHD Basic Animal Husbandry Statistics 2026",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1588304"
   },
   {
@@ -357,7 +357,7 @@ window.LD = {
    "status": "exists",
    "desc": "The main pot of disaster money for states, shared 75:25 by Centre and state (90:10 for hill and north-eastern states).",
    "key": "Rs 2,04,401 crore, Union share Rs 1,55,915.85 crore (2026-27 to 2030-31)",
-   "source": "16th Finance Commission report, para 11.55",
+   "source": "16th Finance Commission report, paras 11.54, 11.55 and 11.61",
    "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
   },
   {
@@ -425,7 +425,7 @@ window.LD = {
    "lens": "Money",
    "name": "Parametric heat cover for informal women workers (SEWA)",
    "status": "partial",
-   "desc": "A donor-backed cover pays women workers when heat passes set thresholds. In 2024 it paid out more than it collected. In 2025 it had ten times the members, and the main product paid out 2% of premium.",
+   "desc": "A donor-backed cover pays women workers when heat passes set thresholds. In 2024 it paid out more than it collected. In 2025 it had about five times the members, and the main product paid out 2% of premium.",
    "key": "Rs 29.2 million to 46,339 members, loss ratio 154% (2024); about 2,50,000 members, loss ratios 2.27% and 71% on two products (2025)",
    "source": "ILO case study on SEWA, 2026",
    "url": "https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf"
@@ -465,7 +465,7 @@ window.LD = {
    "lens": "Money",
    "name": "Cattle camps and fodder",
    "status": "exists",
-   "desc": "Relief funds pay for fodder, water and medicine in cattle camps. The limit is 30 days, or 90 in severe drought, and a quarter of the year's state fund (OCR).",
+   "desc": "Relief funds pay for fodder, water and medicine in cattle camps. The limit is 30 days by default, extendable to 60, or 90 in severe drought, and the state executive committee can extend it further. Spending is capped at a quarter of the year's state fund (OCR).",
    "key": "Rs 100 per large and Rs 60 per small animal per day (2026-27 on); Rs 80 and Rs 45 before",
    "source": "MHA norms letter, 26 Oct 2026, item 6(ii)",
    "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142"
@@ -475,7 +475,7 @@ window.LD = {
    "lens": "Money",
    "name": "Livestock insurance (National Livestock Mission)",
    "status": "partial",
-   "desc": "The one national livestock insurance scheme reached about 27 lakh animals in a year. The 2019 census counted 535.78 million. The farmer pays 15% of the premium, up to 10 cattle units.",
+   "desc": "The one national livestock insurance scheme reached about 27 lakh animals in a year. The 2019 census counted 536.76 million (revised 2022). The farmer pays 15% of the premium, up to 10 cattle units.",
    "key": "26,69,731 animals insured, Rs 36.52 crore released (2024-25); 55.86 lakh animals over five years; target 157 lakh (2026-27)",
    "source": "PIB, 5 Aug 2025 (Lok Sabha Q 2654 annexure) and 23 Jul 2025; DMEO output framework 2026-27",
    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202585600401.pdf"
@@ -515,9 +515,9 @@ window.LD = {
    "lens": "Institutions",
    "name": "NDRF force strength",
    "status": "partial",
-   "desc": "The national response force has 16 battalions. The Standing Committee on Home Affairs notes that no battalion was raised in the last three years, and that posted strength is well below authorised strength.",
+   "desc": "The national response force has 16 battalions (PIB, Dec 2023). The Standing Committee on Home Affairs notes that no battalion was raised in the last three years, and that posted strength is well below authorised strength.",
    "key": "14,837 posted of 18,581 authorised (2026)",
-   "source": "PIB, Standing Committee on Home Affairs, 17 Mar 2026",
+   "source": "PIB, Standing Committee on Home Affairs, 17 Mar 2026; PIB PRID 1983103 (16 battalions)",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2241340"
   },
   {
@@ -595,7 +595,7 @@ window.LD = {
    "lens": "Global",
    "name": "Fund for responding to Loss and Damage: money",
    "status": "partial",
-   "desc": "The global L&D fund has received about half of its pledges. Its board made its first approvals in December 2026.",
+   "desc": "The global L&D fund has received about three-fifths of its pledges. Its board made its first approvals in December 2026.",
    "key": "USD 485.77 million received of USD 822.71 million pledged (31 Jul 2026)",
    "source": "FRLD Board report to COP31, para 17",
    "url": "https://unfccc.int/sites/default/files/resource/cp2026_07_cma2016_12_adv.pdf"
@@ -667,7 +667,7 @@ window.LD = {
    "status": "exists",
    "desc": "India pays for almost all its own adaptation. Adaptation and resilience spending grew as a share of GDP.",
    "key": "98% of adaptation finance domestic; spending 3.7% of GDP (2015-16) to 5.6% (2021-22)",
-   "source": "Economic Survey 2025-26, chapter 10, para 10.66",
+   "source": "Economic Survey 2025-26, chapter 10, p. 383 and para 10.66",
    "url": "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap10.pdf"
   },
   {
@@ -939,7 +939,7 @@ window.LD = {
    "lat": 11.5,
    "lon": 76.15,
    "lost": "PDNA claim of Rs 2,221.029 crore [P]; over 300 killed [A, Mongabay India]; 226 cows, 165 goats, 1,032 birds and 111 cattle sheds lost [P]",
-   "paid": "Centre: Rs 153.47 crore relief; Rs 260.56 crore recovery approved 1 Oct 2025, Rs 76.16 crore released 17 Nov 2025 [P]; relief norms allowed Rs 84.38 lakh for the cows (Rs 37,500 each, three per farmer) against the state's own estimate of Rs 4.52 crore [P]",
+   "paid": "Centre: Rs 153.47 crore relief; Rs 260.56 crore recovery approved, Rs 76.16 crore released 17 Nov 2025 [P]; Rs 529.50 crore as capital loans under SASCI and Rs 72 crore under the landslide mitigation project [P]; relief norms allowed Rs 84.38 lakh for the cows (Rs 37,500 each, three per farmer) against the state's own estimate of Rs 4.52 crore [P]",
    "open": "Centre told the High Court it could not waive loans because Section 13 was omitted [A, LiveLaw]; utilisation certificate pending Feb 2026 [P]",
    "sources": [
     {
@@ -1002,7 +1002,7 @@ window.LD = {
    "lon": 88.3,
    "lost": "State reported damage of Rs 1,02,442 crore and sought Rs 35,018 crore [P]; 21.22 lakh animals and poultry lost, Rs 2,452 crore with fisheries [P]",
    "paid": "Rs 2,707.77 crore approved; Rs 2,250.28 crore released [P]",
-   "open": "CAG recorded the central team's finding that the state assessment was \"exaggerated and unrealistically high\" [P]; West Bengal coast 60.5% eroding [P]",
+   "open": "CAG recorded the central team's finding that the state assessment was \"exaggerated and unrealistically high\" [P]; West Bengal coast 60.5% eroding, 1990 to 2022 [P, Lok Sabha USQ 2594]",
    "sources": [
     {
      "name": "CAG report",
@@ -1011,6 +1011,10 @@ window.LD = {
     {
      "name": "World Bank study",
      "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Extreme%20Weather%20Events%20and%20Their%20Economic%20Impact%20by%20WB.pdf"
+    },
+    {
+     "name": "Lok Sabha USQ 2594",
+     "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2594_ZurRGQ.pdf?source=lsapps"
     }
    ]
   },
@@ -1107,6 +1111,10 @@ window.LD = {
      "url": "https://www.downtoearth.org.in/climate-change/cyclone-dana-exposes-climate-resilient-resettlement-processes-in-odisha"
     },
     {
+     "name": "OrissaPost",
+     "url": "https://www.orissapost.com/satabhaya-rehab-committee-for-inclusion-of-235-left-out-families"
+    },
+    {
      "name": "OdishaTV",
      "url": "https://odishatv.in/odisha/satabhaya-erosion-leaves-displaced-families-struggling-for-livelihoods-years-after-relocation-in-odisha-10939687"
     }
@@ -1134,7 +1142,7 @@ window.LD = {
    "place": "Kerala coast, Punargeham relocation (marker: Thiruvananthapuram coast)",
    "lat": 8.48,
    "lon": 76.92,
-   "lost": "46.4% of Kerala's coast eroding, 1990 to 2018 [P]",
+   "lost": "43.9% of Kerala's coast eroding, 1990 to 2022 [P, Lok Sabha USQ 2594]",
    "paid": "Rs 10 lakh per family under a Rs 2,450 crore scheme [A, IMPRI]",
    "open": "2,878 of 21,220 eligible families resettled by Aug 2025 (13.6%) [A, IMPRI]",
    "sources": [
@@ -1145,6 +1153,10 @@ window.LD = {
     {
      "name": "IMPRI",
      "url": "https://www.impriindia.com/?p=76750"
+    },
+    {
+     "name": "Lok Sabha USQ 2594",
+     "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2594_ZurRGQ.pdf?source=lsapps"
     }
    ]
   }

@@ -433,16 +433,16 @@ h3.small{font:700 19px/1.2 "IBM Plex Sans",sans-serif;margin:0 0 10px}
 <section class="s" id="s-ins">
   <div class="sec-k">Animals and cover</div>
   <h2>Livestock and insurance</h2>
-  <div class="take"><span>Takeaway</span>Relief pays a fixed sum for up to three large animals. In 2024-25, 26.7 lakh animals were insured. The 2019 census counted 5,358 lakh.</div>
+  <div class="take"><span>Takeaway</span>Relief pays a fixed sum for up to three large animals. In 2024-25, 26.7 lakh animals were insured. The 2019 census counted 5,368 lakh.</div>
   <div class="figgrid even">
     <div class="fig"><h3>What a dead animal is worth</h3><p class="cap">Relief per animal, in rupees, for small and marginal farmers and landless owners with registered animals. Capped at three large or thirty small milch animals per household.</p>
       <div class="klegend"><span><i class="old"></i>2022-23 to 2025-26</span><span><i></i>2026-27 on</span></div><div class="bars" id="animalbars"></div>
-      <p class="note">A bird: Rs 100 to Rs 130, capped at Rs 13,000 a household. A cattle camp gets Rs 80 to Rs 100 a day per large animal. The limit is 30 days, or 90 in severe drought. The recovery window has no livestock item. Source: <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142">Home Ministry norms, 26 October 2026</a>.</p></div>
+      <p class="note">A bird: Rs 100 to Rs 130, capped at Rs 13,000 a household. A cattle camp gets Rs 80 to Rs 100 a day per large animal. The limit is 30 days by default, extendable to 60, or 90 in severe drought. The state executive committee can extend it further. The recovery window has no livestock item. Source: <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142">Home Ministry norms, 26 October 2026</a>.</p></div>
     <div class="fig"><h3>Relief against the loss: Wayanad, 2024</h3><p class="cap">Share of Kerala's own estimate of each loss that the relief norms allowed. The figures come from the state's memorandum after the Mundakkai and Chooralmala landslide.</p><div class="bars" id="wayanadbars"></div>
       <p class="note">226 cows of 75 farmers: relief is capped at three cows per farmer, so Rs 84.38 lakh was allowed against Rs 4.52 crore estimated. 1,032 birds of 10 farmers: relief is capped at Rs 10,000 per farmer, so Rs 1 lakh was allowed. Source: <a href="https://sdma.kerala.gov.in/wp-content/uploads/2025/07/Memorandum_17082024.pdf">Kerala memorandum, 17 August 2024</a>. The animal husbandry ministry: "Department do not have any scheme to compensate loss of animals due to calamities" (<a href="https://sansad.in/getFile/loksabhaquestions/annex/184/AU450_1KnkIM.pdf?source=pqals">Lok Sabha Q 450, 4 February 2025</a>).</p></div>
   </div>
   <div class="figgrid even">
-    <div class="fig"><h3>Insured, and not</h3><p class="cap">Animals insured under the national livestock scheme, in lakh. The 2019 census counted 5,358 lakh livestock.</p><div class="bars" id="insbars"></div>
+    <div class="fig"><h3>Insured, and not</h3><p class="cap">Animals insured under the national livestock scheme, in lakh. The 2019 census counted 5,368 lakh livestock (revised 2022).</p><div class="bars" id="insbars"></div>
       <p class="cap" style="margin:16px 0 8px">Animals insured in 2024-25, set beside the 2019 herd. Some policies run for more than one year.</p><div class="bars" id="insshare"></div>
       <p class="note">Sources: <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202585600401.pdf">Lok Sabha reply annexure, 5 August 2025</a>; <a href="https://dmeo.gov.in/sites/default/files/2026-05/OOMF%202026-27%20of%20less%20than%20rs.%20500%20cr.%20%28English%29%20%281%29%20%281%29%20%281%29.pdf">DMEO output framework 2026-27</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=1588304">20th Livestock Census</a>. The animal husbandry ministry told Parliament in 2025 it has no scheme to compensate animals lost to calamities.</p></div>
     <div class="fig"><h3>One state's parametric cover</h3><p class="cap">Nagaland pays Rs 4.20 crore a year for Rs 50 crore of cover. Monsoon rainfall in a tehsil sets the payout, not a damage survey.</p>
@@ -640,7 +640,7 @@ bars('insbars', [
   ['2024-25', 26.7, '26.7 lakh'],
   ['2026-27, government target', 157, '157 lakh']
 ], 157);
-bars('insshare', [['26.7 lakh of 5,358 lakh', 0.5, '0.5%']], 100);
+bars('insshare', [['26.7 lakh of 5,368 lakh', 0.5, '0.5%']], 100);
 (function(){
   const W = 520, H = 250, L = 46, Rr = 16, T = 14, B = 44, x0 = 1400, x1 = 2300;
   const X = mm => L + (mm - x0) / (x1 - x0) * (W - L - Rr), Y = pc => T + (100 - pc) * (H - T - B) / 100;
@@ -798,7 +798,7 @@ const decs = [
   ['Will India apply to the global fund?', 'National governments of all developing countries may submit funding requests. India has said it wants direct access.', 'The first five approvals, in December 2026, do not include India. No request from India was found.', 'Fund board report to COP31', FRLD],
   ['Is there relief for disaster debt?', 'Parliament removed the section on relief in loan repayment from the Disaster Management Act in 2025.', 'No clause in the Act re-enacts it. Bank loan relief continues under a Reserve Bank of India Master Direction (2018).', 'Gazette, Act 10 of 2025', 'https://ndmindia.mha.gov.in/ndmi/images/262126.pdf'],
   ['Will public money buy cover before the disaster?', 'The Finance Commission says officials are designing a single-peril parametric product. It asks ministries to finish such products.', 'Its recommendations for 2026 to 2031 contain no insurance item. The relief-fund guidelines make no provision for premiums.', '16th Finance Commission report, paras 11.88 to 11.91', FC16],
-  ['Is a dead herd relief or loss?', 'The animal husbandry ministry: "Department do not have any scheme to compensate loss of animals due to calamities."', 'Relief is capped at three large animals per household. In 2024-25, 26.7 lakh animals were insured. The 2019 census counted 5,358 lakh.', 'Lok Sabha Q 450, 4 February 2025', 'https://sansad.in/getFile/loksabhaquestions/annex/184/AU450_1KnkIM.pdf?source=pqals']
+  ['Is a dead herd relief or loss?', 'The animal husbandry ministry: "Department do not have any scheme to compensate loss of animals due to calamities."', 'Relief is capped at three large animals per household. In 2024-25, 26.7 lakh animals were insured. The 2019 census counted 5,368 lakh.', 'Lok Sabha Q 450, 4 February 2025', 'https://sansad.in/getFile/loksabhaquestions/annex/184/AU450_1KnkIM.pdf?source=pqals']
 ];
 $('decs').innerHTML = decs.map(d => `<div class="dec"><b>${esc(d[0])}</b><p><i>What a document says</i>${esc(d[1])}</p><p><i>Where it stands</i>${esc(d[2])}</p>
   <span class="src"><a href="${d[4]}" target="_blank" rel="noopener">${esc(d[3])}</a></span></div>`).join('');

@@ -6,7 +6,7 @@
 
 ## What is on the page
 
-The page opens with three headline figures, then six tabs: System, Money, Losses, Livestock and insurance, Open, and Sources. Every document link sits in the Sources tab, grouped by publisher; the other tabs carry no links. Each tab is a stack of cards, and each card opens with a one-line takeaway. The tab name is in the address (for example `#money`), so a tab can be linked directly.
+The page opens with three headline figures, then six tabs: System, Money, Losses, Livestock and insurance, Open, and Sources. The Sources tab lists every document, grouped by publisher; each section also links its own sources. Each tab is a stack of cards, and each card opens with a one-line takeaway. The tab name is in the address (for example `#money`), so a tab can be linked directly.
 
 | Movement | Sections |
 |---|---|

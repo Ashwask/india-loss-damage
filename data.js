@@ -45,8 +45,8 @@ window.LD = {
    "lens": "Money",
    "name": "Mission Mausam spending",
    "status": "partial",
-   "desc": "The weather modernisation mission underspent its budget.",
-   "key": "About 37% underutilisation, BE to RE (2025-26)",
+   "desc": "The revised estimate for the weather modernisation mission was about 37% below its budget estimate.",
+   "key": "About 37% lower, BE to RE (2025-26)",
    "source": "Lok Sabha USQ 6174, 1 Apr 2026",
    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6174_4PA6YD.pdf?source=lsapps"
   },
@@ -375,8 +375,8 @@ window.LD = {
    "lens": "Money",
    "name": "Central releases to states",
    "status": "exists",
-   "desc": "What the Centre actually released in the latest year.",
-   "key": "SDRF share Rs 24,193.20 crore; NDRF Rs 5,909.26 crore (FY 2025-26)",
+   "desc": "What the Centre released in the full year 2025-26, as reported in August 2026. The 13 March 2026 figures below cover part of the year.",
+   "key": "SDRF share Rs 24,193.20 crore; NDRF Rs 5,909.26 crore (FY 2025-26, full year)",
    "source": "PIB-hosted Annexure II, Aug 2026",
    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202684944601.pdf"
   },
@@ -385,8 +385,8 @@ window.LD = {
    "lens": "Money",
    "name": "NDRF requests against releases",
    "status": "partial",
-   "desc": "States got less than a fifth of what they asked the national fund for.",
-   "key": "Rs 18,046.28 crore released of Rs 1,02,991 crore requested by 19 states (2020 to 2024)",
+   "desc": "In the same period, releases to the 19 states that asked were less than a fifth of their requests. Releases follow fixed relief norms; requests do not.",
+   "key": "Rs 17,747.48 crore released to 19 states that requested Rs 1,02,198.30 crore (2020 to 2024, sum of state rows; the study prints totals of Rs 18,046.28 crore and Rs 1,02,991 crore)",
    "source": "World Bank, Closing the Financing Gap, Annex 1",
    "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Closing%20the%20Financing%20Gap%20in%20DRM%20by%20WB.pdf"
   },
@@ -515,7 +515,7 @@ window.LD = {
    "lens": "Institutions",
    "name": "NDRF force strength",
    "status": "partial",
-   "desc": "The national response force has 16 battalions. It has raised none in three years, and posted strength is well below authorised strength.",
+   "desc": "The national response force has 16 battalions. The Standing Committee on Home Affairs notes that no battalion was raised in the last three years, and that posted strength is well below authorised strength.",
    "key": "14,837 posted of 18,581 authorised (2026)",
    "source": "PIB, Standing Committee on Home Affairs, 17 Mar 2026",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2241340"
@@ -525,8 +525,8 @@ window.LD = {
    "lens": "Money",
    "name": "Releases from the disaster funds, 2025-26",
    "status": "exists",
-   "desc": "The Centre released most of the state response share. Releases from the national funds were a fraction of their size.",
-   "key": "SDRF Rs 20,735.20 crore to 28 states; SDMF Rs 5,373.20 crore; NDRF Rs 3,628.18 crore; NDMF Rs 1,189.56 crore (2025-26)",
+   "desc": "Releases in 2025-26 as reported on 13 March 2026. Releases from the national funds were a fraction of releases to the state funds.",
+   "key": "SDRF Rs 20,735.20 crore to 28 states; SDMF Rs 5,373.20 crore; NDRF Rs 3,628.18 crore; NDMF Rs 1,189.56 crore (2025-26, to 13 Mar 2026)",
    "source": "PIB, Lok Sabha reply, 13 Mar 2026",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2239402"
   },
@@ -725,9 +725,9 @@ window.LD = {
   {
    "stage": "Pay and relieve",
    "lens": "Laws",
-   "name": "No replacement for loan relief",
+   "name": "Loan relief removed from the Act",
    "status": "gap",
-   "desc": "Section 13 (relief in loan repayment) omitted from 9 Apr 2025; no clause re-enacts it",
+   "desc": "Section 13 (relief in loan repayment) omitted from 9 Apr 2025; no clause in the Act re-enacts it. Bank loan relief after a natural calamity continues under the RBI Master Direction on relief measures (2018).",
    "key": "",
    "source": "Gazette, Act 10 of 2025; consolidated DM Act as on 15 May 2026",
    "url": "https://ndmindia.mha.gov.in/ndmi/images/laws-plans-and-policies/DM-Act-2005.pdf"
@@ -887,7 +887,7 @@ window.LD = {
    "lens": "Money",
    "name": "No livestock item in the recovery window",
    "status": "gap",
-   "desc": "The recovery and reconstruction norms list public infrastructure only. The one animal-related item is a veterinary hospital building (Rs 15 lakh if destroyed). A dead herd is relief, never recovery (OCR).",
+   "desc": "The recovery and reconstruction norms list public infrastructure only. The one animal-related item is a veterinary hospital building (Rs 15 lakh if destroyed). (OCR)",
    "key": "",
    "source": "MHA norms letter, 26 Oct 2026, Annexure II",
    "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142"
@@ -979,8 +979,8 @@ window.LD = {
    "lat": 19.81,
    "lon": 85.83,
    "lost": "Damage Rs 16,465 crore plus loss Rs 7,712 crore: Rs 24,176 crore [P]; livestock damage and loss Rs 1,206.81 crore, 53 lakh chickens and 1,23,641 cattle sheds lost, 98% of it private [P]",
-   "paid": "State memorandum sought Rs 5,227.68 crore; Rs 340.875 crore SDRF advance and a further Rs 1,000 crore released by May 2019 [P]",
-   "open": "Recovery needs Rs 29,315 crore [P]; final NDRF approval not found",
+   "paid": "State memorandum sought Rs 5,227.68 crore; Rs 340.875 crore SDRF advance and a further Rs 1,000 crore released by May 2019 [P]; Rs 3,338.22 crore approved from NDRF by the High Level Committee, 19 Aug 2019 [P]",
+   "open": "Recovery needs Rs 29,315 crore [P]; amount released against the August 2019 approval not found",
    "sources": [
     {
      "name": "Odisha DLNA",
@@ -989,6 +989,10 @@ window.LD = {
     {
      "name": "Lok Sabha Starred Q 54",
      "url": "https://sansad.in/getFile/loksabhaquestions/annex/171/AS54.pdf?source=pqals"
+    },
+    {
+     "name": "PIB, 20 Aug 2019",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1582396"
     }
    ]
   },
@@ -998,7 +1002,7 @@ window.LD = {
    "lon": 88.3,
    "lost": "State reported damage of Rs 1,02,442 crore and sought Rs 35,018 crore [P]; 21.22 lakh animals and poultry lost, Rs 2,452 crore with fisheries [P]",
    "paid": "Rs 2,707.77 crore approved; Rs 2,250.28 crore released [P]",
-   "open": "CAG, citing the central team, found the state assessment \"exaggerated and unrealistically high\" [P]; West Bengal coast 60.5% eroding [P]",
+   "open": "CAG recorded the central team's finding that the state assessment was \"exaggerated and unrealistically high\" [P]; West Bengal coast 60.5% eroding [P]",
    "sources": [
     {
      "name": "CAG report",
@@ -1015,7 +1019,7 @@ window.LD = {
    "lat": 31.1,
    "lon": 77.17,
    "lost": "Damage and loss Rs 8,304.21 crore; recovery needs Rs 9,042.66 crore; only Rs 415 crore insured [P]; animal husbandry damage and loss Rs 53.40 crore; 3,185 cattle sheds to rebuild [P]",
-   "paid": "Rs 633.73 crore (Dec 2023); recovery plan Rs 2,006.40 crore with central share Rs 1,504.80 crore (Jun 2025) [P]",
+   "paid": "Rs 200 crore NDRF advance (Aug 2023); both instalments of the central SDRF share, Rs 360.80 crore; Rs 633.73 crore more from NDRF (Dec 2023) [P]; recovery plan Rs 2,006.40 crore with central share Rs 1,504.80 crore (Jun 2025) [P]",
    "open": "Amount actually released against the recovery plan not found; state took a World Bank loan in 2026 [A, World Bank press release]",
    "sources": [
     {
@@ -1025,6 +1029,10 @@ window.LD = {
     {
      "name": "PIB",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2137081"
+    },
+    {
+     "name": "PIB, 12 Dec 2023",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1985429"
     },
     {
      "name": "Himachal PDNA 2023, archived copy",

@@ -22,8 +22,8 @@
  "https://bharatlas.com/view/lgd_states": {
   "recorded": "2026-12-17",
   "kind": "page",
-  "sha256": "16dd3c2fa8c8cc3f027397883c20700761c068c5746ca4cde9ba4a600f5ad0c6",
-  "size": 97310,
+  "sha256": "251880d2bee0f99eb702d5f4e774a4a35a2bee2ccc8ef6dd568d468f54d07cee",
+  "size": 97312,
   "archive": {
    "timestamp": "20260712060417",
    "digest": "WUBRWO57YXDZTKBRRD7M6S6CMJJHPFTV"
@@ -74,8 +74,8 @@
  "https://lgdirectory.gov.in/": {
   "recorded": "2026-12-17",
   "kind": "page",
-  "sha256": "d1e0a5116da6dce55fa01739a278cf0df0fc6b277f52bc85c1e9c8934cb00f8b",
-  "size": 218698,
+  "sha256": "b3f92723c085a9b78151e0372f260a88bbfe61979740b07e31c8a2c20e876cfb",
+  "size": 218684,
   "archive": {
    "timestamp": "20261110054124",
    "digest": "ZVXGZGDRBQHJCOUJMOL7Y2O3AKTMW6WU"
@@ -96,16 +96,6 @@
   "archive": {
    "timestamp": "20261016054234",
    "digest": "DHWMSZAYSEDYXLVNJ37IK2QSIGBWVP6Y"
-  }
- },
- "https://ndma.gov.in/sites/default/files/PDF/Guidelines/heatwaveguidelines.pdf": {
-  "recorded": "2026-12-17",
-  "kind": "file",
-  "sha256": "31bc3b755d77f389d3d8399797165b38544d5ae9532385931fc3a75ace32c7d2",
-  "size": 47959315,
-  "archive": {
-   "timestamp": "20250303111425",
-   "digest": "QLM3HGIQ2ZEMHXHV4HPLLYAFG77PM36J"
   }
  },
  "https://ndmindia.mha.gov.in/ndmi/images/262126.pdf": {
@@ -279,8 +269,8 @@
  "https://scroll.in/article/1083945/swept-away-by-glacial-flood-sikkim-dam-is-being-rebuilt-but-lives-downstream-remain-shattered": {
   "recorded": "2026-12-17",
   "kind": "page",
-  "sha256": "4254cb61c441109bc6a1d07667938f7652a2bdbd45725199a39f7fc2afa6c51d",
-  "size": 166212,
+  "sha256": "92a810ab667be5a2bed0fa38b98f3cc55bf4a85d2a70a0e9bed5de4129792fda",
+  "size": 166204,
   "archive": {
    "timestamp": "20261214014232",
    "digest": "7BNQEW7L2BEBSWCIGJYVNMKF7KI7WREO"
@@ -335,7 +325,7 @@
  "https://themigrationstory.com/post/displaced-and-disregarded-the-plight-of-assams-erosion-victims/": {
   "recorded": "2026-12-17",
   "kind": "page",
-  "sha256": "b6b9e747d5e254bb721a59190367fba8681a7cc4ade084455af2d8def484b72d",
+  "sha256": "00ba4f8c1fe5ee7387002759adb723565707ca5254c679b0147dadf4583e1e8e",
   "size": 388387,
   "archive": {
    "timestamp": "20260812234256",
@@ -389,8 +379,8 @@
  "https://www.downtoearth.org.in/climate-change/cyclone-dana-exposes-climate-resilient-resettlement-processes-in-odisha": {
   "recorded": "2026-12-17",
   "kind": "page",
-  "sha256": "2c4217e808fcd723aa922ec4be25e4128deab10e8d31dd7bde5d98ec542193ef",
-  "size": 820684,
+  "sha256": "53749461d9a28bf4dc5ce31865990e4b3006e19f5f403b60c98b00f7b1136e79",
+  "size": 820665,
   "archive": {
    "timestamp": "20260815165234",
    "digest": "ZEZFPSJCOTGJ5SBXZSBYNXSBAFB2LBDG"
@@ -399,8 +389,8 @@
  "https://www.downtoearth.org.in/urbanisation/joshimath-evacuees-return-to-their-unsafe-damaged-homes-even-as-rehabilitation-policy-non-existent-after-16-months-95538": {
   "recorded": "2026-12-17",
   "kind": "page",
-  "sha256": "1be1d8c69dcb514701d29117321b964caa734d68d79b3d44ca3b49cc446af201",
-  "size": 867819,
+  "sha256": "35ddc68652e4e16e7e0cf02f192bbcd1b019c46e7d195cbf27fded1c2e4706a1",
+  "size": 867818,
   "archive": {
    "timestamp": "20260818045718",
    "digest": "WJECHD4DZMGLONRBC5EI2OED3EUWN7LS"
@@ -424,6 +414,16 @@
   "archive": {
    "timestamp": "20261125094342",
    "digest": "5RTFK3T2WSEYCFYUXUZ3DKFHNNAF26YE"
+  }
+ },
+ "https://www.greenclimate.fund/countries/india": {
+  "recorded": "2026-12-17",
+  "kind": "page",
+  "sha256": "df31bc499794254fdacdfb6bba98c9841720e807dad9c88f3519e202d966fe7c",
+  "size": 365487,
+  "archive": {
+   "timestamp": "20261206102250",
+   "digest": "WH7PKVGJBYSRLQNB3LT4O2AY6ZPCSJPW"
   }
  },
  "https://www.imdpune.gov.in/cmpg/Product/Annual_Climate_Summary/annual_summary_2022.pdf": {
@@ -459,6 +459,13 @@
    "digest": "ADCSK2VCFYXAUNEDFEY7VJRRJAVZ2EFL"
   }
  },
+ "https://www.indiabudget.gov.in/doc/16fcvol2.pdf": {
+  "recorded": "2026-12-17",
+  "archive": {
+   "timestamp": "20260214170217",
+   "digest": "35U67F5ZQN63IZJXPCPJL4LCWGCRASRS"
+  }
+ },
  "https://www.indiabudget.gov.in/doc/eb/sbe1.pdf": {
   "recorded": "2026-12-17",
   "archive": {
@@ -473,18 +480,25 @@
    "digest": "GV5XHVTMCV6KUAA3NGI433A6UBV5QVDS"
   }
  },
- "https://www.indiabudget.gov.in/doc/eb/sbe44.pdf": {
+ "https://www.indiabudget.gov.in/doc/eb/sbe42.pdf": {
   "recorded": "2026-12-17",
   "archive": {
-   "timestamp": "20250330190730",
-   "digest": "H2I3PXRHVWBDKCUT7IHQBPUIMHQ2EZRQ"
+   "timestamp": "20250404142243",
+   "digest": "Y6BMZI6UHNV5SCIX5F2ZD2XRZTUE3Q2J"
   }
  },
- "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap06.pdf": {
+ "https://www.indiabudget.gov.in/doc/eb/sbe49.pdf": {
   "recorded": "2026-12-17",
   "archive": {
-   "timestamp": "20250502042202",
-   "digest": "Y7B56DBXDRBHKKONO2WOHVCZP36EELEE"
+   "timestamp": "20240610065716",
+   "digest": "MK3FAUDWV3H76XNWANYTEB4SAOJ22CLE"
+  }
+ },
+ "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap10.pdf": {
+  "recorded": "2026-12-17",
+  "archive": {
+   "timestamp": "20250502060232",
+   "digest": "OS43IWE3YI5F64RBIPN7D6B6FN6T7JVU"
   }
  },
  "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-wayanad-landslide-loan-waiver-294847": {
@@ -526,5 +540,25 @@
   "kind": "file",
   "sha256": "3f1b246a457b6b4bdc4507ea1506347ada43ee5ac154d71bcc4bcd932191f683",
   "size": 38479
+ },
+ "https://www.worldbank.org/en/news/press-release/2026/01/13/india-world-bank-approves-three-projects-assam-state-to-increase-access-to-markets-jobs-and-services": {
+  "recorded": "2026-12-17",
+  "kind": "page",
+  "sha256": "c5daf484c0920925fa488a365d7a3cfbfc632c431876efd66729ef41eca0ffad",
+  "size": 31862,
+  "archive": {
+   "timestamp": "20260517213008",
+   "digest": "JZFYYVAKKDFEPSJWN43X6M3YKJBDTX3M"
+  }
+ },
+ "https://www.worldbank.org/en/news/press-release/2026/02/11/india-world-bank-approves-support-to-help-himachal-pradesh-manage-extreme-weather-events-benefiting-2-3-million-people": {
+  "recorded": "2026-12-17",
+  "kind": "page",
+  "sha256": "f4761d789be43719faa755c3f248579d08d4a6588fa31c1866a9f7d0a9293fdb",
+  "size": 30744,
+  "archive": {
+   "timestamp": "20260808074009",
+   "digest": "CQ66TG5C3UCNUL46RCYNSJEGXRLNGTCW"
+  }
  }
 }

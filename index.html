@@ -7,18 +7,18 @@
 <meta name="description" content="How India pays for climate loss and damage: what the system warns about, counts, pays for and leaves open. Verified against official documents as of 21 November 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f4efe4; --card:#fbf8f1; --ink:#1b1a17; --ink2:#4d4a43; --muted:#7b766b;
-  --rule:#d8d0bf; --have:#1f4d46; --have-ink:#f4efe4; --part:#b9862b; --gap:#b8391f;
-  --hatch:rgba(185,134,43,.22); --band:#1b1a17; --band-ink:#f4efe4; --band-2:#b9b2a2;
+  --paper:#f1f5f9; --card:#ffffff; --ink:#0f172a; --ink2:#334155; --muted:#64748b;
+  --rule:#e2e8f0; --have:#2563eb; --have-ink:#ffffff; --part:#d97706; --gap:#dc2626;
+  --hatch:rgba(217,119,6,.18); --band:#0f172a; --band-ink:#f1f5f9; --band-2:#94a3b8; --accent:#60a5fa;
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --paper:#16150f; --card:#1e1d16; --ink:#efe9da; --ink2:#c2bbaa; --muted:#8f897b;
-    --rule:#37352b; --have:#7fc4b6; --have-ink:#10201d; --part:#dfae55; --gap:#f0765a;
-    --hatch:rgba(223,174,85,.2); --band:#0c0b08; --band-ink:#efe9da; --band-2:#8f897b;
+    --paper:#0b1120; --card:#131c2e; --ink:#e2e8f0; --ink2:#cbd5e1; --muted:#8392a8;
+    --rule:#243049; --have:#60a5fa; --have-ink:#0b1120; --part:#fbbf24; --gap:#f87171;
+    --hatch:rgba(251,191,36,.16); --band:#070c18; --band-ink:#e2e8f0; --band-2:#8392a8; --accent:#60a5fa;
   }
 }
 *{box-sizing:border-box}
@@ -27,29 +27,42 @@ body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "IBM Plex 
 a{color:inherit;text-underline-offset:3px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .mono{font-family:"IBM Plex Mono",monospace}
-.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--gap);z-index:10}
+.progress{display:none}
 
 /* bookends */
 .bookend{background:var(--band);color:var(--band-ink)}
-.bookend .wrap{padding-top:48px;padding-bottom:40px}
+.bookend .wrap{padding-top:36px;padding-bottom:28px}
 .be-kicker{font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--band-2)}
-h1{font:700 clamp(40px,7.4vw,92px)/.98 "Newsreader",serif;margin:18px 0 18px;letter-spacing:-.02em}
-h1 em{font-style:italic;font-weight:600;color:#f0765a}
-.be-dek{font:400 clamp(18px,2.1vw,23px)/1.42 "Newsreader",serif;max-width:58ch;color:var(--band-2);margin:0}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:38px;border-top:1px solid rgba(255,255,255,.18)}
+h1{font:700 clamp(34px,5.6vw,64px)/1.02 "IBM Plex Sans",sans-serif;margin:14px 0 14px;letter-spacing:-.025em}
+h1 em{font-style:normal;font-weight:700;color:var(--accent)}
+.be-dek{font:400 clamp(18px,2.1vw,23px)/1.42 "IBM Plex Sans",sans-serif;max-width:58ch;color:var(--band-2);margin:0}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:26px;border-top:1px solid rgba(255,255,255,.18)}
 .kpi{padding:20px 22px 0 0}
 .kpi+.kpi{padding-left:22px;border-left:1px solid rgba(255,255,255,.18)}
-.kpi .n{font:700 clamp(34px,4.6vw,58px)/1 "Newsreader",serif}
+.kpi .n{font:700 clamp(34px,4.6vw,58px)/1 "IBM Plex Sans",sans-serif}
 .kpi p{margin:8px 0 0;font-size:14.5px;color:var(--band-2);max-width:32ch}
 .be-foot{display:flex;justify-content:space-between;gap:16px;margin-top:34px;font:400 12px/1.4 "IBM Plex Mono",monospace;color:var(--band-2)}
-.close h2{font:700 clamp(30px,4.6vw,56px)/1.05 "Newsreader",serif;margin:14px 0 14px;max-width:20ch}
+.close h2{font:700 clamp(30px,4.6vw,56px)/1.05 "IBM Plex Sans",sans-serif;margin:14px 0 14px;max-width:20ch}
 .close .links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:15px}
 
+/* tabs */
+.tabwrap{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--rule)}
+.tabs{display:flex;gap:4px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.tabs button{flex:0 0 auto;font:600 14px/1 "IBM Plex Sans",sans-serif;color:var(--muted);background:none;border:1px solid transparent;border-radius:8px;padding:10px 14px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected="true"]{color:var(--ink);background:var(--card);border-color:var(--rule);box-shadow:inset 0 -2px 0 var(--have)}
+.pdek{font-size:15px;color:var(--muted);margin:22px 0 0}
+.panel section.s{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:22px 24px;margin:16px 0}
+.panel section.s h2{font:700 clamp(22px,2.6vw,28px)/1.15 "IBM Plex Sans",sans-serif;letter-spacing:-.015em;margin:6px 0 12px}
+.panel .take{background:var(--paper);border-left-color:var(--have);font:600 16px/1.4 "IBM Plex Sans",sans-serif;border-radius:0 8px 8px 0}
+.panel .take span{color:var(--have)}
+.panel .cardk,.panel .case,.panel .dec{background:var(--paper)}
+@media (max-width:640px){.panel section.s{padding:16px}}
 /* movements */
 .mvmt{padding:44px 0 20px;border-bottom:3px double var(--ink)}
 .mv-k{font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gap)}
-.mvmt h2{font:700 clamp(32px,5vw,58px)/1.02 "Newsreader",serif;margin:12px 0 10px;letter-spacing:-.015em}
-.mv-intro{font:400 clamp(17px,1.9vw,21px)/1.45 "Newsreader",serif;color:var(--ink2);max-width:60ch;margin:0 0 18px}
+.mvmt h2{font:700 clamp(32px,5vw,58px)/1.02 "IBM Plex Sans",sans-serif;margin:12px 0 10px;letter-spacing:-.015em}
+.mv-intro{font:400 clamp(17px,1.9vw,21px)/1.45 "IBM Plex Sans",sans-serif;color:var(--ink2);max-width:60ch;margin:0 0 18px}
 .jump{display:flex;flex-wrap:wrap;gap:6px 8px;padding:0;margin:0;list-style:none}
 .jump a{display:inline-flex;gap:8px;align-items:baseline;text-decoration:none;font-size:14px;padding:7px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--card)}
 .jump a span{font:500 11px/1 "IBM Plex Mono",monospace;color:var(--muted)}
@@ -58,8 +71,8 @@ h1 em{font-style:italic;font-weight:600;color:#f0765a}
 /* sections */
 section.s{padding:30px 0 28px;border-bottom:1px solid var(--rule)}
 .sec-k{font:500 11.5px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-section.s>h2,section.s>.wrap>h2{font:700 clamp(25px,3.2vw,36px)/1.1 "Newsreader",serif;margin:10px 0 14px;max-width:26ch}
-.take{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline;border-left:4px solid var(--gap);background:var(--card);padding:13px 16px;margin:0 0 18px;max-width:820px;font:600 clamp(17px,1.9vw,20px)/1.35 "Newsreader",serif}
+section.s>h2,section.s>.wrap>h2{font:700 clamp(25px,3.2vw,36px)/1.1 "IBM Plex Sans",sans-serif;margin:10px 0 14px;max-width:26ch}
+.take{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline;border-left:4px solid var(--gap);background:var(--card);padding:13px 16px;margin:0 0 18px;max-width:820px;font:600 clamp(17px,1.9vw,20px)/1.35 "IBM Plex Sans",sans-serif}
 .take span{font:500 10.5px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gap)}
 .read{color:var(--ink2);max-width:70ch;margin:0 0 20px}
 .note{font-size:13px;color:var(--muted);margin:14px 0 0;max-width:82ch}
@@ -71,7 +84,7 @@ details p{margin:8px 0 0}
 .chain{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:c}
 .step{position:relative;padding:16px 18px 16px 0;border-top:3px solid var(--ink);margin-right:14px}
 .step::before{counter-increment:c;content:"0" counter(c);font:500 12px/1 "IBM Plex Mono",monospace;color:var(--muted)}
-.step b{display:block;font:700 21px/1.15 "Newsreader",serif;margin:8px 0 6px}
+.step b{display:block;font:700 21px/1.15 "IBM Plex Sans",sans-serif;margin:8px 0 6px}
 .step p{margin:0;font-size:14px;color:var(--ink2)}
 .step .ex{margin-top:9px;font:400 11.5px/1.4 "IBM Plex Mono",monospace;color:var(--muted)}
 
@@ -81,7 +94,7 @@ details p{margin:8px 0 0}
 .live .dot{width:9px;height:9px;border-radius:50%;background:var(--have);animation:pulse 2s infinite}
 @keyframes pulse{50%{opacity:.25}}
 .live .tag{font:500 10.5px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);border-radius:3px;padding:3px 6px}
-.live-n{font:600 clamp(18px,2vw,22px)/1.3 "Newsreader",serif;margin:10px 0 8px}
+.live-n{font:600 clamp(18px,2vw,22px)/1.3 "IBM Plex Sans",sans-serif;margin:10px 0 8px}
 .live-l{margin:0;padding:0;list-style:none;font-size:14px}
 .live-l li{padding:7px 0;border-top:1px solid var(--rule);overflow-wrap:anywhere}
 .live-l small{display:block;font:400 11.5px/1.4 "IBM Plex Mono",monospace;color:var(--muted)}
@@ -97,10 +110,10 @@ details p{margin:8px 0 0}
 .chips button{font:500 14px/1 "IBM Plex Sans",sans-serif;padding:10px 14px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .chips button:focus-visible,.tile:focus-visible,summary:focus-visible{outline:3px solid var(--part);outline-offset:2px}
-.readout{min-height:1.5em;font:400 17px/1.4 "Newsreader",serif;color:var(--ink2);margin:0 0 18px;max-width:75ch}
+.readout{min-height:1.5em;font:400 17px/1.4 "IBM Plex Sans",sans-serif;color:var(--ink2);margin:0 0 18px;max-width:75ch}
 .map{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:start}
 .col{min-width:0}
-.col h3{font:700 20px/1.1 "Newsreader",serif;margin:0 0 6px}
+.col h3{font:700 20px/1.1 "IBM Plex Sans",sans-serif;margin:0 0 6px}
 .tally{display:flex;height:8px;gap:2px;margin:0 0 4px}
 .tally i{display:block;border-radius:2px;min-width:3px}
 .tally .exists{background:var(--have)} .tally .partial{background:var(--part)} .tally .gap{border:1.5px dashed var(--gap)}
@@ -120,14 +133,14 @@ dialog::backdrop{background:rgba(20,18,12,.55)}
 .dlg{padding:24px 24px 22px;border-top:8px solid var(--ink)}
 .dlg.exists{border-color:var(--have)} .dlg.partial{border-color:var(--part)} .dlg.gap{border-color:var(--gap)}
 .dlg .tags{font:500 11px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.dlg h4{font:700 26px/1.12 "Newsreader",serif;margin:10px 0 10px}
+.dlg h4{font:700 26px/1.12 "IBM Plex Sans",sans-serif;margin:10px 0 10px}
 .dlg p{margin:0 0 12px}
 .dlg .fig{font:500 14px/1.45 "IBM Plex Mono",monospace;padding:10px 12px;background:var(--paper);border-left:3px solid var(--ink);margin:0 0 14px}
 .dlg .src{font-size:13.5px;color:var(--ink2)}
 .dlg button{font:500 14px/1 "IBM Plex Sans",sans-serif;margin-top:8px;padding:9px 14px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;cursor:pointer}
 
 /* bars */
-.fig h3{font:700 18px/1.2 "Newsreader",serif;margin:0 0 4px}
+.fig h3{font:700 18px/1.2 "IBM Plex Sans",sans-serif;margin:0 0 4px}
 .fig .cap{font-size:13.5px;color:var(--ink2);margin:0 0 14px;max-width:70ch}
 .bars{display:grid;gap:14px;max-width:820px}
 .bar .lab{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;margin-bottom:5px}
@@ -151,7 +164,7 @@ dialog::backdrop{background:rgba(20,18,12,.55)}
 .ledger{display:grid;gap:0;max-width:1080px;margin-top:22px}
 .lrow{display:grid;grid-template-columns:120px 1.25fr 1.1fr 1fr;gap:18px;padding:14px 0;border-top:1px solid var(--rule);font-size:14px;align-items:start}
 .lrow.h{font:500 10.5px/1.2 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:6px 0}
-.lrow .lv{font:700 17px/1.2 "Newsreader",serif}
+.lrow .lv{font:700 17px/1.2 "IBM Plex Sans",sans-serif}
 .lrow .who b{font-weight:600}
 .lrow .np{color:var(--gap)}
 .lrow .track{margin:6px 0 4px}
@@ -169,7 +182,7 @@ dialog::backdrop{background:rgba(20,18,12,.55)}
 /* cards */
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .cardk{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px}
-.cardk .n{font:700 clamp(28px,3.4vw,40px)/1 "Newsreader",serif}
+.cardk .n{font:700 clamp(28px,3.4vw,40px)/1 "IBM Plex Sans",sans-serif}
 .cardk p{margin:8px 0 8px;font-size:14px;color:var(--ink2)}
 .cardk a{font:400 11.5px/1.3 "IBM Plex Mono",monospace;color:var(--muted)}
 .cardk .but{border-top:1px dashed var(--gap);padding-top:8px;margin-top:8px;font-size:13.5px;color:var(--ink)}
@@ -199,7 +212,7 @@ td small{display:block;color:var(--muted);font-size:12.5px}
 @media (max-width:980px){.placegrid{grid-template-columns:1fr}.mapbox{position:static;max-width:440px}}
 .cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px;align-items:start}
 .case{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px 16px 12px;overflow-wrap:anywhere}
-.case h3{font:700 17px/1.2 "Newsreader",serif;margin:0;display:inline}
+.case h3{font:700 17px/1.2 "IBM Plex Sans",sans-serif;margin:0;display:inline}
 details.case{margin-top:0;max-width:none;color:var(--ink);padding:11px 14px}
 details.case>summary{list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;align-items:flex-start}
 details.case>summary>h3{flex:1 1 80%}
@@ -216,7 +229,7 @@ details.case[open]>summary{margin-bottom:10px}
 .mb .fill.need{background:var(--muted);opacity:.45} .mb .fill.ask{background:var(--part)} .mb .fill.appr{background:var(--have);opacity:.55} .mb .fill.rel{background:var(--have)}
 .mb .r.nf .lab span{color:var(--gap)}
 .mb .stat{font:600 13px/1.35 "IBM Plex Sans",sans-serif;color:var(--ink);margin-top:2px}
-.mb .stat b{font:700 19px/1 "Newsreader",serif;color:var(--gap);margin-right:4px}
+.mb .stat b{font:700 19px/1 "IBM Plex Sans",sans-serif;color:var(--gap);margin-right:4px}
 .mb .unit{font:400 10.5px/1 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .mb .g{font-size:10px;padding:1px 4px}
 .case summary{cursor:pointer}
@@ -232,13 +245,13 @@ details.case[open]>summary{margin-bottom:10px}
 .gaplist{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:0 28px;padding:0;margin:0;list-style:none}
 .gaplist li{padding:9px 0;border-top:1px dashed var(--gap);font-size:14.5px;overflow-wrap:anywhere}
 .gaplist details{margin:0;padding:0;border:0;max-width:none;font-size:inherit;color:var(--ink2)}
-.gaplist summary{font:700 17px/1.25 "Newsreader",serif;margin-bottom:0}
+.gaplist summary{font:700 17px/1.25 "IBM Plex Sans",sans-serif;margin-bottom:0}
 .gaplist details[open] summary{margin-bottom:5px}
 .gaplist .src,.dec .src{display:block;font-size:12.5px;color:var(--muted);margin-top:6px}
 
 .decs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .dec{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--ink);border-radius:0 0 6px 6px;padding:14px 16px}
-.dec b{display:block;font:700 19px/1.2 "Newsreader",serif;margin-bottom:8px}
+.dec b{display:block;font:700 19px/1.2 "IBM Plex Sans",sans-serif;margin-bottom:8px}
 .dec p{margin:0 0 6px;font-size:14px}
 .dec p i{font:500 10.5px/1 "IBM Plex Mono",monospace;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:2px}
 
@@ -249,7 +262,10 @@ details.case[open]>summary{margin-bottom:10px}
 .two{display:grid;grid-template-columns:1.2fr 1fr;gap:34px}
 .srclist,.left{padding-left:18px;margin:0;font-size:13.5px;color:var(--ink2);overflow-wrap:anywhere}
 .srclist li,.left li{margin-bottom:6px}
-h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
+.srcgroups{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:0 28px}
+.sg summary .mono{font-size:12px;color:var(--muted);margin-left:6px}
+.sg .srclist{margin-top:8px}
+h3.small{font:700 19px/1.2 "IBM Plex Sans",sans-serif;margin:0 0 10px}
 
 @media (max-width:980px){
   .map,.chain,.cards{grid-template-columns:1fr 1fr}
@@ -274,7 +290,7 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
 <div class="progress" id="progress"></div>
 
 <header class="bookend hero" id="top"><div class="wrap">
-  <div class="be-kicker">§1 · India · Loss and damage · 2026</div>
+  <div class="be-kicker">India · Loss and damage · 2026</div>
   <h1>Relief arrives. <em>Recovery does not.</em></h1>
   <p class="be-dek">India pays for climate disasters through relief rules written for emergencies. For what comes after, and for losses that arrive slowly, there is money on paper and little of it released. So who answers for the rest?</p>
   <div class="kpis">
@@ -282,23 +298,18 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
     <div class="kpi"><div class="n">4%</div><p>of the national recovery and reconstruction window released in over four years</p></div>
     <div class="kpi"><div class="n">Nil</div><p>released from the Rs 1,000 crore set aside to resettle people displaced by erosion</p></div>
   </div>
-  <div class="be-foot"><span>Verified against official documents to 21 November 2026; livestock and insurance rows to 17 December 2026</span><span>Scroll ↓</span></div>
+  <div class="be-foot"><span>Verified against official documents to 21 November 2026; livestock and insurance rows to 17 December 2026</span><span><a href="#sources">Sources and method</a> · <a href="data/facts.md">Fact sheet</a></span></div>
 </div></header>
 
 <main>
-<!-- MOVEMENT I -->
+<div class="tabwrap"><div class="wrap"><nav class="tabs" role="tablist" aria-label="Sections"><button role="tab" id="tab-system" aria-controls="p-system" aria-selected="false" data-tab="system">System</button><button role="tab" id="tab-money" aria-controls="p-money" aria-selected="false" data-tab="money">Money</button><button role="tab" id="tab-losses" aria-controls="p-losses" aria-selected="false" data-tab="losses">Losses</button><button role="tab" id="tab-livestock" aria-controls="p-livestock" aria-selected="false" data-tab="livestock">Livestock and insurance</button><button role="tab" id="tab-open" aria-controls="p-open" aria-selected="false" data-tab="open">Open</button><button role="tab" id="tab-sources" aria-controls="p-sources" aria-selected="false" data-tab="sources">Sources</button></nav></div></div>
 <div class="wrap">
-<div class="mvmt"><div class="mv-k">Movement I · The system</div>
-  <h2>One loss, four stages</h2>
-  <p class="mv-intro">"Loss and damage" is the United Nations term for the harm climate change causes that people could not prevent or adapt to. India has no law that uses the term. A disaster management system does part of the job. This is the map of it.</p>
-  <ul class="jump"><li><a href="#s2"><span>§2</span>The system map</a></li><li><a href="#s3"><span>§3</span>The journey of a loss</a></li></ul>
-</div>
-
+<div class="panel" role="tabpanel" id="p-system" aria-labelledby="tab-system" hidden><p class="pdek">One loss, four stages: what exists, what is partial, what is missing.</p>
 <section class="s" id="s2">
-  <div class="sec-k">§2 · What exists</div>
+  <div class="sec-k">What exists</div>
   <h2>The system map</h2>
   <div class="take"><span>Takeaway</span><span id="mapTake" style="all:unset"></span></div>
-  <p class="read">Each tile is one law, fund, system or absence. It sits at the stage where it acts. §3 explains the four stages. Select a tile for its key figure and source. Use the lenses to see one kind of thing at a time.</p>
+  <p class="read">Each tile is one law, fund, system or absence. It sits at the stage where it acts. The journey below explains the four stages. Select a tile for its key figure and source. Use the lenses to see one kind of thing at a time.</p>
   <div class="legend" id="legend"></div>
   <div class="chips" id="lenses" role="group" aria-label="Lens"></div>
   <p class="readout" id="lensnote" aria-live="polite"></p>
@@ -307,9 +318,8 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
     <p><b>Exists</b> means it is in force and works. <b>Partial</b> means it exists but it is limited, little used or not consistent. <b>Missing</b> means an official document or a named source states or shows the absence. We opened and read a primary or official document for every tile. Some Home Ministry documents are scanned images. A machine read them (marked OCR).</p>
   </details>
 </section>
-
 <section class="s" id="s3">
-  <div class="sec-k">§3 · How it works</div>
+  <div class="sec-k">How it works</div>
   <h2>The journey of a loss</h2>
   <div class="take"><span>Takeaway</span>India reports loss and damage to the UN "under the rubric of disaster management". There is no separate law, fund or body.</div>
   <p class="read">Every loss passes through the same four stages. Take a cyclone, a heatwave or a river that eats a village. First it is forecast or not. Then someone counts it or not, and pays for it or not. Last, the people affected recover or do not. The map above and the rest of this page follow that order.</p>
@@ -327,16 +337,67 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
   </div>
   <p class="note">Source for the quotation: <a href="https://unfccc.int/sites/default/files/resource/BTR1_INDIA.pdf">India's first Biennial Transparency Report to the UNFCCC</a>.</p>
 </section>
-
-<!-- MOVEMENT II -->
-<div class="mvmt"><div class="mv-k">Movement II · The record</div>
-  <h2>What is lost, and who counts it</h2>
-  <p class="mv-intro">Several agencies count the damage. Their totals differ, and some losses are not counted at all.</p>
-  <ul class="jump"><li><a href="#s4"><span>§4</span>One year, three death counts</a></li><li><a href="#s5"><span>§5</span>The slow and the wide</a></li></ul>
 </div>
+<div class="panel" role="tabpanel" id="p-money" aria-labelledby="tab-money" hidden><p class="pdek">Who holds disaster money, what relief pays, what states ask for, and what is released.</p>
+<section class="s" id="s6">
+  <div class="sec-k">Who holds the money</div>
+  <h2>Follow the money</h2>
+  <div class="take"><span>Takeaway</span>Disaster money stops at the state. Cities and villages get far larger grants, with no disaster tie.</div>
+  <p class="read">The 2026 to 2031 award. Band width is money. Blue is disaster funds. Grey is grants with no disaster tie.</p>
+  <svg class="river" id="river" viewBox="0 0 980 470" role="img" aria-label="Flow of the 2026 to 2031 award. Union money and the states' own share fill the state disaster funds of Rs 2,04,401 crore, which the states hold. The national funds of Rs 79,406 crore stay with a committee the Home Minister chairs. District funds are in the law but no state has set them up. Cities get Rs 3,56,257 crore and villages Rs 4,35,236 crore in local body grants, none tied to disasters."></svg>
+  <p class="note">Rs crore, 2026-27 to 2030-31. Sources: <a href="https://www.indiabudget.gov.in/doc/16fcvol1.pdf">16th Finance Commission report, Vol I</a>, Tables 10.5 and 11.3 and Summary recommendation (v); <a href="https://www.indiabudget.gov.in/doc/16fcvol2.pdf">Vol II</a>, Annexures 11.5 and 11.6. The national funds come from a cess on fuel and tobacco products (<a href="https://www.indiabudget.gov.in/doc/eb/sbe42.pdf">Expenditure Budget 2026-27, Demand 42</a>).</p>
 
+  <h3 style="font:700 20px/1.2 "IBM Plex Sans",sans-serif;margin:30px 0 4px">Who is in the chain</h3>
+  
+  <div class="ledger" id="ledger"></div>
+  <p class="note">Sources: <a href="https://ndmindia.mha.gov.in/ndmi/images/262126.pdf">Disaster Management (Amendment) Act 2025</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2239402">releases in 2025-26, Lok Sabha reply, 13 March 2026</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2297625">urban flood programme, Lok Sabha reply, 11 August 2026</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2226438">city authorities and panchayat project, Rajya Sabha reply, 11 February 2026</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2241340">NDRF strength, Standing Committee, 17 March 2026</a>; <a href="https://www.indiabudget.gov.in/doc/eb/sbe49.pdf">Expenditure Budget 2026-27, Demand 49</a>.</p>
+  <details><summary>Money from outside the budget</summary>
+    <p>Almost all adaptation money is India's own. The Economic Survey 2025-26 says 98% of adaptation finance comes from domestic sources. Adaptation and resilience spending rose from 3.7% of GDP in 2015-16 to 5.6% in 2021-22. The Green Climate Fund lists 17 projects in India worth USD 1.1 billion, many of them for several countries and most for mitigation. In 2026 the World Bank lent USD 245 million to Himachal Pradesh for recovery from extreme weather, and USD 350 million to Assam for disaster-resilient hill roads. Sources: <a href="https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap10.pdf">Economic Survey 2025-26, chapter 10</a>; <a href="https://www.greenclimate.fund/countries/india">Green Climate Fund, India</a>; <a href="https://www.worldbank.org/en/news/press-release/2026/02/11/india-world-bank-approves-support-to-help-himachal-pradesh-manage-extreme-weather-events-benefiting-2-3-million-people">World Bank, 10 February 2026</a>; <a href="https://www.worldbank.org/en/news/press-release/2026/01/13/india-world-bank-approves-three-projects-assam-state-to-increase-access-to-markets-jobs-and-services">World Bank, 13 January 2026</a>.</p>
+  </details>
+</section>
+<section class="s" id="s7">
+  <div class="sec-k">The relief rates</div>
+  <h2>What relief pays</h2>
+  <div class="take"><span>Takeaway</span>Relief rates rose from 2026-27, and death relief doubled. Heatwave and lightning now qualify.</div>
+  <p class="read">Fourteen calamities qualify for the state and national relief funds. For each, the Home Ministry fixes the amounts. These are the main rates, before and after the October 2026 revision.</p>
+  <div class="tblwrap"><table>
+    <thead><tr><th>What is paid for</th><th>2022-23 to 2025-26</th><th>2026-27 to 2030-31</th></tr></thead>
+    <tbody>
+      <tr><td>A death<small>Subject to a certified cause of death</small></td><td class="num">Rs 4 lakh</td><td class="num">Rs 8 lakh</td></tr>
+      <tr><td>A destroyed house<small>Plains, then hills</small></td><td class="num">Rs 1.20 lakh, Rs 1.30 lakh</td><td class="num">Rs 1.60 lakh, Rs 1.70 lakh</td></tr>
+      <tr><td>Crop loss of 33% or more, per hectare<small>Rain-fed, then irrigated</small></td><td class="num">Rs 8,500, Rs 17,000</td><td class="num">Rs 11,000, Rs 22,000</td></tr>
+      <tr><td>Land lost to a river, landslide or avalanche, per hectare<small>Only small and marginal farmers with title</small></td><td class="num">Rs 47,000</td><td class="num">Rs 60,000</td></tr>
+      <tr><td>Heat stroke hospitalisation<small>Named in the rates for the first time</small></td><td class="num">Not named</td><td class="num">Rs 7,000 to Rs 20,500</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Sources: Home Ministry norms letters of <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2180">10 October 2022</a> and <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142">26 October 2026</a>; <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2970">operational guidelines of 30 June 2026</a>. A machine read these scanned documents. We also checked the death, house and animal figures by eye against the page images.</p>
+
+  <details><summary>What the 2025 change to the law did</summary>
+    <p>The Disaster Management (Amendment) Act 2025, in force from 9 April 2025, removed three sections of the 2005 Act. The duty to set minimum standards of relief became a function of the national authority to "recommend guidelines" (Section 6(2)(w)). The rule that states may not go below those standards was kept (Section 18(2)(o)). The section on relief in repayment of loans was removed and nothing replaces it. The words "compensation and" were removed from Section 61. Source: <a href="https://ndmindia.mha.gov.in/ndmi/images/262126.pdf">Gazette text of Act 10 of 2025</a>.</p>
+  </details>
+</section>
+<section class="s" id="s8">
+  <div class="sec-k">Beyond the state fund</div>
+  <h2>Asked for, and released</h2>
+  <div class="take"><span>Takeaway</span>19 states asked the national fund for Rs 1,02,991 crore over 2020 to 2024. The Union released 17.5%.</div>
+  <p class="read">When a disaster is larger than the state's own fund, the state asks the national fund. Bars show what the Union released against each state's ask, 2020 to 2024.</p>
+  <div class="bars" id="askbars"></div>
+  <details><summary>The other 14 states</summary><div class="bars" id="statebars" style="margin-top:12px"></div>
+    <p class="note">Jharkhand (Rs 200 crore), Manipur (Rs 26.53 crore) and Tripura (Rs 12.93 crore) received releases with no request recorded. Releases are counted against all calamities in the period, not matched to each ask.</p></details>
+  <p class="note">Source: <a href="https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Closing%20the%20Financing%20Gap%20in%20DRM%20by%20WB.pdf">World Bank study for the 16th Finance Commission, Annex, pp. 13 to 14</a>. It takes requests from Rajya Sabha Unstarred Question 240 and releases from Lok Sabha Unstarred Question 288. The national auditor recorded a central team's finding that one state's assessment was "exaggerated and unrealistically high" (see the Losses tab).</p>
+</section>
+<section class="s" id="s9">
+  <div class="sec-k">After relief</div>
+  <h2>Set aside, and released</h2>
+  <div class="take"><span>Takeaway</span>The recovery window released 4% of its money. The erosion windows released nothing.</div>
+  <p class="read">Share of each national window released by 31 July 2025, more than four years into a five-year allocation (2021 to 2026).</p>
+  <div class="bars" id="bars"></div>
+  <p class="note">Source: <a href="https://www.indiabudget.gov.in/doc/16fcvol1.pdf">16th Finance Commission report, Tables 11.1 and 11.2</a> (data from the Ministry of Home Affairs). On 21 July 2026 the government told the Lok Sabha that only Assam had sent a proposal under the erosion resettlement policy. The Centre returned Assam's proposal for revision and released no funds (<a href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU314_zmFsl2.pdf?source=lsapps">Unstarred Question 314</a>).</p>
+</section>
+</div>
+<div class="panel" role="tabpanel" id="p-losses" aria-labelledby="tab-losses" hidden><p class="pdek">Deaths, cattle, slow losses, and eleven places where the bill landed.</p>
 <section class="s" id="s4">
-  <div class="sec-k">§4 · Counting the dead</div>
+  <div class="sec-k">Counting the dead</div>
   <h2>One year, three death counts</h2>
   <div class="take"><span>Takeaway</span>For 2022, official counts of deaths from extreme weather run from 2,227 to 8,060.</div>
   <div class="figgrid">
@@ -352,96 +413,15 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
     <p>Each series uses its own definitions, reporting chain and years. Police records cover calendar years and all "forces of nature". The Home Ministry table covers financial years and what states report. Financial year and calendar year figures are not comparable, so this page never adds them together.</p>
   </details>
 </section>
-
 <section class="s" id="s5">
-  <div class="sec-k">§5 · Beyond the sudden disaster</div>
+  <div class="sec-k">Beyond the sudden disaster</div>
   <h2>The slow and the wide</h2>
   <div class="take"><span>Takeaway</span>A third of the coastline is eroding. Erosion is not on the list of calamities that qualify for relief.</div>
   <div class="cards" id="slowcards"></div>
-  <div class="figgrid even">
-    <div class="fig"><h3>Insured, and not</h3><p class="cap">Animals insured under the national livestock scheme, in lakh. The 2019 census counted 5,358 lakh livestock.</p><div class="bars" id="insbars"></div>
-      <p class="cap" style="margin:16px 0 8px">Share of the 2019 herd insured in 2024-25</p><div class="bars" id="insshare"></div>
-      <p class="note">Sources: <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202585600401.pdf">Lok Sabha reply annexure, 5 August 2025</a>; <a href="https://dmeo.gov.in/sites/default/files/2026-05/OOMF%202026-27%20of%20less%20than%20rs.%20500%20cr.%20%28English%29%20%281%29%20%281%29%20%281%29.pdf">DMEO output framework 2026-27</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=1588304">20th Livestock Census</a>. The animal husbandry ministry told Parliament in 2025 it has no scheme to compensate animals lost to calamities.</p></div>
-    <div class="fig"><h3>One state's parametric cover</h3><p class="cap">Nagaland pays Rs 4.20 crore a year for Rs 50 crore of cover. Monsoon rainfall in a tehsil sets the payout, not a damage survey.</p>
-      <svg class="stepchart" id="nagstep" viewBox="0 0 520 250" role="img" aria-label="Payout as a share of a tehsil's sum insured against cumulative monsoon rainfall: 10% at 1,500 mm, rising 10 points for every further 80 mm, 100% at 2,220 mm"></svg>
-      <p class="note">Source: <a href="https://nidm.gov.in/pdf/acrc26/Parallel%20Session%20VII/1.%20Nagaland.pdf">NSDMA presentation at NIDM, 2026</a>. The Finance Commission calls it "an isolated example". Its 2026 to 2031 recommendations contain no insurance item.</p></div>
-  </div>
+
 </section>
-
-<!-- MOVEMENT III -->
-<div class="mvmt"><div class="mv-k">Movement III · The bill</div>
-  <h2>Who pays, and how much</h2>
-  <p class="mv-intro">Relief has fixed rates and large funds behind it. What states ask for and what they receive are far apart. The money for what comes after has barely moved.</p>
-  <ul class="jump"><li><a href="#s6"><span>§6</span>Follow the money</a></li><li><a href="#s7"><span>§7</span>What relief pays</a></li><li><a href="#s8"><span>§8</span>Asked for, and released</a></li><li><a href="#s9"><span>§9</span>Set aside, and released</a></li><li><a href="#s10"><span>§10</span>Where the bill landed</a></li></ul>
-</div>
-
-<section class="s" id="s6">
-  <div class="sec-k">§6 · Who holds the money</div>
-  <h2>Follow the money</h2>
-  <div class="take"><span>Takeaway</span>Disaster money stops at the state. Cities and villages get far larger grants, with no disaster tie.</div>
-  <p class="read">The 2026 to 2031 award. Band width is money. Green is disaster funds; grey is grants with no disaster tie.</p>
-  <svg class="river" id="river" viewBox="0 0 980 470" role="img" aria-label="Flow of the 2026 to 2031 award. Union money and the states' own share fill the state disaster funds of Rs 2,04,401 crore, which the states hold. The national funds of Rs 79,406 crore stay with a committee the Home Minister chairs. District funds are in the law but no state has set them up. Cities get Rs 3,56,257 crore and villages Rs 4,35,236 crore in local body grants, none tied to disasters."></svg>
-  <p class="note">Rs crore, 2026-27 to 2030-31. Sources: <a href="https://www.indiabudget.gov.in/doc/16fcvol1.pdf">16th Finance Commission report, Vol I</a>, Tables 10.5 and 11.3 and Summary recommendation (v); <a href="https://www.indiabudget.gov.in/doc/16fcvol2.pdf">Vol II</a>, Annexures 11.5 and 11.6. The national funds come from a cess on fuel and tobacco products (<a href="https://www.indiabudget.gov.in/doc/eb/sbe42.pdf">Expenditure Budget 2026-27, Demand 42</a>).</p>
-
-  <h3 style="font:700 20px/1.2 Newsreader,serif;margin:30px 0 4px">Who is in the chain</h3>
-  
-  <div class="ledger" id="ledger"></div>
-  <p class="note">Sources: <a href="https://ndmindia.mha.gov.in/ndmi/images/262126.pdf">Disaster Management (Amendment) Act 2025</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2239402">releases in 2025-26, Lok Sabha reply, 13 March 2026</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2297625">urban flood programme, Lok Sabha reply, 11 August 2026</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2226438">city authorities and panchayat project, Rajya Sabha reply, 11 February 2026</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2241340">NDRF strength, Standing Committee, 17 March 2026</a>; <a href="https://www.indiabudget.gov.in/doc/eb/sbe49.pdf">Expenditure Budget 2026-27, Demand 49</a>.</p>
-  <details><summary>Money from outside the budget</summary>
-    <p>Almost all adaptation money is India's own. The Economic Survey 2025-26 says 98% of adaptation finance comes from domestic sources. Adaptation and resilience spending rose from 3.7% of GDP in 2015-16 to 5.6% in 2021-22. The Green Climate Fund lists 17 projects in India worth USD 1.1 billion, many of them for several countries and most for mitigation. In 2026 the World Bank lent USD 245 million to Himachal Pradesh for recovery from extreme weather, and USD 350 million to Assam for disaster-resilient hill roads. Sources: <a href="https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap10.pdf">Economic Survey 2025-26, chapter 10</a>; <a href="https://www.greenclimate.fund/countries/india">Green Climate Fund, India</a>; <a href="https://www.worldbank.org/en/news/press-release/2026/02/11/india-world-bank-approves-support-to-help-himachal-pradesh-manage-extreme-weather-events-benefiting-2-3-million-people">World Bank, 10 February 2026</a>; <a href="https://www.worldbank.org/en/news/press-release/2026/01/13/india-world-bank-approves-three-projects-assam-state-to-increase-access-to-markets-jobs-and-services">World Bank, 13 January 2026</a>.</p>
-  </details>
-</section>
-
-<section class="s" id="s7">
-  <div class="sec-k">§7 · The relief rates</div>
-  <h2>What relief pays</h2>
-  <div class="take"><span>Takeaway</span>Relief rates rose from 2026-27, and death relief doubled. Heatwave and lightning now qualify.</div>
-  <p class="read">Fourteen calamities qualify for the state and national relief funds. For each, the Home Ministry fixes the amounts. These are the main rates, before and after the October 2026 revision.</p>
-  <div class="tblwrap"><table>
-    <thead><tr><th>What is paid for</th><th>2022-23 to 2025-26</th><th>2026-27 to 2030-31</th></tr></thead>
-    <tbody>
-      <tr><td>A death<small>Subject to a certified cause of death</small></td><td class="num">Rs 4 lakh</td><td class="num">Rs 8 lakh</td></tr>
-      <tr><td>A destroyed house<small>Plains, then hills</small></td><td class="num">Rs 1.20 lakh, Rs 1.30 lakh</td><td class="num">Rs 1.60 lakh, Rs 1.70 lakh</td></tr>
-      <tr><td>Crop loss of 33% or more, per hectare<small>Rain-fed, then irrigated</small></td><td class="num">Rs 8,500, Rs 17,000</td><td class="num">Rs 11,000, Rs 22,000</td></tr>
-      <tr><td>Land lost to a river, landslide or avalanche, per hectare<small>Only small and marginal farmers with title</small></td><td class="num">Rs 47,000</td><td class="num">Rs 60,000</td></tr>
-      <tr><td>Heat stroke hospitalisation<small>Named in the rates for the first time</small></td><td class="num">Not named</td><td class="num">Rs 7,000 to Rs 20,500</td></tr>
-    </tbody>
-  </table></div>
-  <p class="note">Sources: Home Ministry norms letters of <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2180">10 October 2022</a> and <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142">26 October 2026</a>; <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2970">operational guidelines of 30 June 2026</a>. A machine read these scanned documents. We also checked the death, house and animal figures by eye against the page images.</p>
-  <div class="figgrid even">
-    <div class="fig"><h3>What a dead animal is worth</h3><p class="cap">Relief per animal, in rupees, for small and marginal farmers and landless owners with registered animals. Capped at three large or thirty small milch animals per household.</p>
-      <div class="klegend"><span><i class="old"></i>2022-23 to 2025-26</span><span><i></i>2026-27 on</span></div><div class="bars" id="animalbars"></div>
-      <p class="note">A bird: Rs 100 to Rs 130, capped at Rs 13,000 a household. A cattle camp gets Rs 80 to Rs 100 a day per large animal. The limit is 30 days, or 90 in severe drought. The recovery window has no livestock item. Source: <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142">Home Ministry norms, 26 October 2026</a>.</p></div>
-    <div class="fig"><h3>Relief against the loss: Wayanad, 2024</h3><p class="cap">Share of Kerala's own estimate of each loss that the relief norms allowed. The figures come from the state's memorandum after the Mundakkai and Chooralmala landslide.</p><div class="bars" id="wayanadbars"></div>
-      <p class="note">226 cows: Rs 84.38 lakh allowed against Rs 4.52 crore estimated. Source: <a href="https://sdma.kerala.gov.in/wp-content/uploads/2025/07/Memorandum_17082024.pdf">Kerala memorandum, 17 August 2024</a>. The animal husbandry ministry: "Department do not have any scheme to compensate loss of animals due to calamities" (<a href="https://sansad.in/getFile/loksabhaquestions/annex/184/AU450_1KnkIM.pdf?source=pqals">Lok Sabha Q 450, 4 February 2025</a>).</p></div>
-  </div>
-  <details><summary>What the 2025 change to the law did</summary>
-    <p>The Disaster Management (Amendment) Act 2025, in force from 9 April 2025, removed three sections of the 2005 Act. The duty to set minimum standards of relief became a function of the national authority to "recommend guidelines" (Section 6(2)(w)). The rule that states may not go below those standards was kept (Section 18(2)(o)). The section on relief in repayment of loans was removed and nothing replaces it. The words "compensation and" were removed from Section 61. Source: <a href="https://ndmindia.mha.gov.in/ndmi/images/262126.pdf">Gazette text of Act 10 of 2025</a>.</p>
-  </details>
-</section>
-
-<section class="s" id="s8">
-  <div class="sec-k">§8 · Beyond the state fund</div>
-  <h2>Asked for, and released</h2>
-  <div class="take"><span>Takeaway</span>19 states asked the national fund for Rs 1,02,991 crore over 2020 to 2024. The Union released 17.5%.</div>
-  <p class="read">When a disaster is larger than the state's own fund, the state asks the national fund. Bars show what the Union released against each state's ask, 2020 to 2024.</p>
-  <div class="bars" id="askbars"></div>
-  <details><summary>The other 14 states</summary><div class="bars" id="statebars" style="margin-top:12px"></div>
-    <p class="note">Jharkhand (Rs 200 crore), Manipur (Rs 26.53 crore) and Tripura (Rs 12.93 crore) received releases with no request recorded. Releases are counted against all calamities in the period, not matched to each ask.</p></details>
-  <p class="note">Source: <a href="https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Closing%20the%20Financing%20Gap%20in%20DRM%20by%20WB.pdf">World Bank study for the 16th Finance Commission, Annex, pp. 13 to 14</a>. It takes requests from Rajya Sabha Unstarred Question 240 and releases from Lok Sabha Unstarred Question 288. The national auditor recorded a central team's finding that one state's assessment was "exaggerated and unrealistically high" (see §10).</p>
-</section>
-
-<section class="s" id="s9">
-  <div class="sec-k">§9 · After relief</div>
-  <h2>Set aside, and released</h2>
-  <div class="take"><span>Takeaway</span>The recovery window released 4% of its money. The erosion windows released nothing.</div>
-  <p class="read">Share of each national window released by 31 July 2025, more than four years into a five-year allocation (2021 to 2026).</p>
-  <div class="bars" id="bars"></div>
-  <p class="note">Source: <a href="https://www.indiabudget.gov.in/doc/16fcvol1.pdf">16th Finance Commission report, Tables 11.1 and 11.2</a> (data from the Ministry of Home Affairs). On 21 July 2026 the government told the Lok Sabha that only Assam had sent a proposal under the erosion resettlement policy. The Centre returned Assam's proposal for revision and released no funds (<a href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU314_zmFsl2.pdf?source=lsapps">Unstarred Question 314</a>).</p>
-</section>
-
 <section class="s" id="s10">
-  <div class="sec-k">§10 · Eleven places</div>
+  <div class="sec-k">Eleven places</div>
   <h2>Where the bill landed</h2>
   <div class="take"><span>Takeaway</span>In the cases with official money figures, released money is 6% to 26% of the need or the ask.</div>
   <div class="placegrid">
@@ -454,57 +434,64 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
   </div>
   <p class="note">Figures marked <span class="g p">official</span> were read in a government, court, audit or multilateral document. Figures marked <span class="g">reported</span> come from the named outlet or speaker and were not checked against an official record.</p>
 </section>
-
-<!-- MOVEMENT IV -->
-<div class="mvmt"><div class="mv-k">Movement IV · The choice</div>
-  <h2>What is still undecided</h2>
-  <p class="mv-intro">The absences are documented. So are the questions they leave open, and the dates on which some of them come up next.</p>
-  <ul class="jump"><li><a href="#s11"><span>§11</span>What is missing</a></li><li><a href="#s12"><span>§12</span>Eight open questions</a></li><li><a href="#s13"><span>§13</span>What to watch</a></li><li><a href="#close"><span>§14</span>What now</a></li></ul>
 </div>
-
+<div class="panel" role="tabpanel" id="p-livestock" aria-labelledby="tab-livestock" hidden><p class="pdek">What a dead animal is worth, and who is insured.</p>
+<section class="s" id="s-ins">
+  <div class="sec-k">Animals and cover</div>
+  <h2>Livestock and insurance</h2>
+  <div class="take"><span>Takeaway</span>Relief pays a fixed sum for up to three large animals. Insurance covers 0.5% of the herd.</div>
+  <div class="figgrid even">
+    <div class="fig"><h3>What a dead animal is worth</h3><p class="cap">Relief per animal, in rupees, for small and marginal farmers and landless owners with registered animals. Capped at three large or thirty small milch animals per household.</p>
+      <div class="klegend"><span><i class="old"></i>2022-23 to 2025-26</span><span><i></i>2026-27 on</span></div><div class="bars" id="animalbars"></div>
+      <p class="note">A bird: Rs 100 to Rs 130, capped at Rs 13,000 a household. A cattle camp gets Rs 80 to Rs 100 a day per large animal. The limit is 30 days, or 90 in severe drought. The recovery window has no livestock item. Source: <a href="https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142">Home Ministry norms, 26 October 2026</a>.</p></div>
+    <div class="fig"><h3>Relief against the loss: Wayanad, 2024</h3><p class="cap">Share of Kerala's own estimate of each loss that the relief norms allowed. The figures come from the state's memorandum after the Mundakkai and Chooralmala landslide.</p><div class="bars" id="wayanadbars"></div>
+      <p class="note">226 cows: Rs 84.38 lakh allowed against Rs 4.52 crore estimated. Source: <a href="https://sdma.kerala.gov.in/wp-content/uploads/2025/07/Memorandum_17082024.pdf">Kerala memorandum, 17 August 2024</a>. The animal husbandry ministry: "Department do not have any scheme to compensate loss of animals due to calamities" (<a href="https://sansad.in/getFile/loksabhaquestions/annex/184/AU450_1KnkIM.pdf?source=pqals">Lok Sabha Q 450, 4 February 2025</a>).</p></div>
+  </div>
+  <div class="figgrid even">
+    <div class="fig"><h3>Insured, and not</h3><p class="cap">Animals insured under the national livestock scheme, in lakh. The 2019 census counted 5,358 lakh livestock.</p><div class="bars" id="insbars"></div>
+      <p class="cap" style="margin:16px 0 8px">Share of the 2019 herd insured in 2024-25</p><div class="bars" id="insshare"></div>
+      <p class="note">Sources: <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202585600401.pdf">Lok Sabha reply annexure, 5 August 2025</a>; <a href="https://dmeo.gov.in/sites/default/files/2026-05/OOMF%202026-27%20of%20less%20than%20rs.%20500%20cr.%20%28English%29%20%281%29%20%281%29%20%281%29.pdf">DMEO output framework 2026-27</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=1588304">20th Livestock Census</a>. The animal husbandry ministry told Parliament in 2025 it has no scheme to compensate animals lost to calamities.</p></div>
+    <div class="fig"><h3>One state's parametric cover</h3><p class="cap">Nagaland pays Rs 4.20 crore a year for Rs 50 crore of cover. Monsoon rainfall in a tehsil sets the payout, not a damage survey.</p>
+      <svg class="stepchart" id="nagstep" viewBox="0 0 520 250" role="img" aria-label="Payout as a share of a tehsil's sum insured against cumulative monsoon rainfall: 10% at 1,500 mm, rising 10 points for every further 80 mm, 100% at 2,220 mm"></svg>
+      <p class="note">Source: <a href="https://nidm.gov.in/pdf/acrc26/Parallel%20Session%20VII/1.%20Nagaland.pdf">NSDMA presentation at NIDM, 2026</a>. The Finance Commission calls it "an isolated example". Its 2026 to 2031 recommendations contain no insurance item.</p></div>
+  </div>
+</section>
+</div>
+<div class="panel" role="tabpanel" id="p-open" aria-labelledby="tab-open" hidden><p class="pdek">Documented absences, open questions and dates to watch.</p>
 <section class="s" id="s11">
-  <div class="sec-k">§11 · The absences</div>
+  <div class="sec-k">The absences</div>
   <h2>What is missing</h2>
   <div class="take"><span>Takeaway</span><span id="gapTake" style="all:unset"></span></div>
   <details><summary>See every absence</summary><ul class="gaplist" id="gaplist" style="margin-top:10px"></ul></details>
 </section>
-
 <section class="s" id="s12">
-  <div class="sec-k">§12 · On the table</div>
+  <div class="sec-k">On the table</div>
   <h2>Eight open questions</h2>
   <div class="take"><span>Takeaway</span>Each question below is already raised in an official document. None has been settled.</div>
   <details><summary>Read the eight questions</summary><div class="decs" id="decs" style="margin-top:12px"></div></details>
 </section>
-
 <section class="s" id="s13">
-  <div class="sec-k">§13 · What comes next</div>
+  <div class="sec-k">What comes next</div>
   <h2>What to watch</h2>
   <div class="take"><span>Takeaway</span>The global fund's first approvals are due in December 2026. India's data deadline for states starts in 2027-28.</div>
   <ul class="watch" id="watch"></ul>
 </section>
 </div>
-</main>
-
-<footer class="bookend close" id="close"><div class="wrap">
-  <div class="be-kicker">§14 · What now</div>
-  <h2>Relief has rules. What comes after does not yet.</h2>
-  <p class="be-dek">A death, a destroyed house, a failed crop and a dead cow each have a rate. A village lost to the sea, a debt taken to rebuild and a loss nobody counted do not. The documents show where the system stops. Nobody has yet decided what happens beyond that point.</p>
-  <div class="kpis">
-    <div class="kpi"><div class="n">Under 18%</div><p>of what 19 states asked the national fund for was released, 2020 to 2024</p></div>
-    <div class="kpi"><div class="n">34.2%</div><p>of the coastline eroding, with erosion outside the 14 notified calamities</p></div>
-    <div class="kpi"><div class="n" id="closeGap"></div><p>documented absences across the four stages</p></div>
-  </div>
-  <div class="links"><a href="#method">How every number was checked</a><a href="data/facts.md">Download the fact sheet</a><a href="#top">Back to the start</a></div>
-</div></footer>
-
-<div class="wrap">
-<section class="s" id="method" style="border:0">
-  <div class="sec-k">Methods</div>
+<div class="panel" role="tabpanel" id="p-sources" aria-labelledby="tab-sources" hidden><p class="pdek">Every document behind the page, and how each number was checked.</p>
+<section class="s" id="s-src">
+  <div class="sec-k">Every document</div>
+  <h2>All sources</h2>
+  <div class="take"><span>Takeaway</span><span id="srcTake" style="all:unset"></span></div>
+  <div class="srcgroups" id="srcgroups"></div>
+  <p class="note">Map boundaries: <a href="https://lgdirectory.gov.in/" target="_blank" rel="noopener">Local Government Directory</a>, published by <a href="https://github.com/yashveeeeeeer/india-geodata" target="_blank" rel="noopener">india-geodata</a> and served by <a href="https://bharatlas.com/view/lgd_states" target="_blank" rel="noopener">bharatlas</a> (CC0 1.0 / CC BY 4.0). Live warnings and weather: <a href="https://mugilu.live" target="_blank" rel="noopener">mugilu</a>.</p>
+</section>
+<section class="s" id="method">
+  <div class="sec-k">Method</div>
   <h2>How every number was checked</h2>
   <div class="two">
     <div>
-      <p class="read">Every tile, chart and rate on this page rests on a primary or official document that was opened and read: gazette text, Home Ministry letters, answers in Parliament, Finance Commission reports, audit reports, court judgments and UN filings. Nothing comes from memory or inference. Figures that only a news outlet or a named speaker reported appear in §10 alone, with a label. Rs 1 crore is Rs 10 million. We checked the facts on 21 November 2026. We checked the livestock, animal husbandry and parametric insurance rows on 17 December 2026. The UN climate conference (COP31) had not closed on that date, so the page shows no outcome from it.</p>
-      <details><summary>Documents used</summary><ul class="srclist" id="srclist" style="margin-top:10px"></ul></details>
+      <p class="read">Every tile, chart and rate on this page rests on a primary or official document that was opened and read: gazette text, Home Ministry letters, answers in Parliament, Finance Commission reports, audit reports, court judgments and UN filings. Nothing comes from memory or inference. Figures that only a news outlet or a named speaker reported appear in the place cases alone, with a label. Rs 1 crore is Rs 10 million. We checked the facts on 21 November 2026. We checked the livestock, animal husbandry and parametric insurance rows on 17 December 2026. The UN climate conference (COP31) had not closed on that date, so the page shows no outcome from it.</p>
+      
     </div>
     <div>
       <details style="margin-top:0;border-top:0;padding-top:0"><summary>Figures left out, and why</summary>
@@ -514,6 +501,9 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
   </div>
 </section>
 </div>
+</div>
+</main>
+
 
 <footer class="credit"><div class="wrap"><span>A <a href="https://studioikigai.com/" target="_blank" rel="noopener">Studio Ikigai</a> project</span><span>Built from public documents. <a href="https://github.com/Ashwask/india-loss-damage" target="_blank" rel="noopener">Source and data</a></span></div></footer>
 
@@ -524,6 +514,16 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
 <script>
 (function(){
 const D = window.LD;
+/* tabs: one panel at a time, hash-addressable */
+(function(){
+  const btns = [...document.querySelectorAll('.tabs button')];
+  const show = k => { if (!document.getElementById('p-' + k)) k = 'system';
+    btns.forEach(b => { const on = b.dataset.tab === k; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; document.getElementById('p-' + b.dataset.tab).hidden = !on; }); };
+  btns.forEach((b, i) => { b.addEventListener('click', () => { show(b.dataset.tab); history.replaceState(null, '', '#' + b.dataset.tab); });
+    b.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { const n = btns[(i + d + btns.length) % btns.length]; n.focus(); n.click(); } }); });
+  const fromHash = () => { const h = location.hash.slice(1); const map = {s2:'system',s3:'system',s4:'losses',s5:'losses',s10:'losses',s6:'money',s7:'money',s8:'money',s9:'money',s11:'open',s12:'open',s13:'open'}; if (h.startsWith('case-')) return show('losses'); if (h === 'method') return show('sources'); show(map[h] || h || 'system'); };
+  addEventListener('hashchange', fromHash); fromHash();
+})();
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const inr = n => n.toLocaleString('en-IN');
@@ -570,7 +570,7 @@ const me = most('exists'), mg = most('gap');
 $('mapTake').textContent = `"${me}" has the most working parts (${n(me,'exists')}). "${mg}" has the most missing (${n(mg,'gap')}).`;
 const totalGap = items.filter(i => i.status === 'gap').length;
 $('gapTake').textContent = `${D.gaps.length} absences, each stated or shown by an official document or a named source.`;
-$('closeGap').textContent = totalGap;
+
 
 /* legend, lenses, map */
 $('legend').innerHTML = Object.keys(STATUS).map(s => `<span><i class="sw ${s}"></i>${STATUS[s]} (${items.filter(i => i.status === s).length})</span>`).join('');
@@ -822,9 +822,18 @@ const watch = [
 $('watch').innerHTML = watch.map(w => `<li><time>${esc(w[0])}</time><div>${esc(w[1])} <a class="mono" style="font-size:12px;color:var(--muted)" href="${w[3]}" target="_blank" rel="noopener">${esc(w[2])}</a></div></li>`).join('');
 
 /* sources */
+const PAGE_SRC = [["India's first Biennial Transparency Report to the UNFCCC", "https://unfccc.int/sites/default/files/resource/BTR1_INDIA.pdf"], ["16th Finance Commission report, Vol I", "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"], ["Vol II", "https://www.indiabudget.gov.in/doc/16fcvol2.pdf"], ["Expenditure Budget 2026-27, Demand 42", "https://www.indiabudget.gov.in/doc/eb/sbe42.pdf"], ["Disaster Management (Amendment) Act 2025", "https://ndmindia.mha.gov.in/ndmi/images/262126.pdf"], ["releases in 2025-26, Lok Sabha reply, 13 March 2026", "https://pib.gov.in/PressReleasePage.aspx?PRID=2239402"], ["urban flood programme, Lok Sabha reply, 11 August 2026", "https://pib.gov.in/PressReleasePage.aspx?PRID=2297625"], ["city authorities and panchayat project, Rajya Sabha reply, 11 February 2026", "https://pib.gov.in/PressReleasePage.aspx?PRID=2226438"], ["NDRF strength, Standing Committee, 17 March 2026", "https://pib.gov.in/PressReleasePage.aspx?PRID=2241340"], ["Expenditure Budget 2026-27, Demand 49", "https://www.indiabudget.gov.in/doc/eb/sbe49.pdf"], ["Economic Survey 2025-26, chapter 10", "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap10.pdf"], ["Green Climate Fund, India", "https://www.greenclimate.fund/countries/india"], ["World Bank, 10 February 2026", "https://www.worldbank.org/en/news/press-release/2026/02/11/india-world-bank-approves-support-to-help-himachal-pradesh-manage-extreme-weather-events-benefiting-2-3-million-people"], ["World Bank, 13 January 2026", "https://www.worldbank.org/en/news/press-release/2026/01/13/india-world-bank-approves-three-projects-assam-state-to-increase-access-to-markets-jobs-and-services"], ["10 October 2022", "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2180"], ["26 October 2026", "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142"], ["operational guidelines of 30 June 2026", "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2970"], ["World Bank study for the 16th Finance Commission, Annex, pp. 13 to 14", "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Closing%20the%20Financing%20Gap%20in%20DRM%20by%20WB.pdf"], ["Unstarred Question 314", "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU314_zmFsl2.pdf?source=lsapps"], ["NCRB, Accidental Deaths and Suicides in India 2022", "https://ncrb.gov.in/uploads/nationalcrimerecordsbureau/custom/adsiyearwise2022/1701611156012ADSI2022Publication2022.pdf"], ["IMD Annual Climate Summary 2022", "https://www.imdpune.gov.in/cmpg/Product/Annual_Climate_Summary/annual_summary_2022.pdf"], ["Lok Sabha Unstarred Question 2757, 4 August 2026", "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2757_TVcMZD.pdf?source=lsapps"], ["Kerala memorandum, 17 August 2024", "https://sdma.kerala.gov.in/wp-content/uploads/2025/07/Memorandum_17082024.pdf"], ["Lok Sabha Q 450, 4 February 2025", "https://sansad.in/getFile/loksabhaquestions/annex/184/AU450_1KnkIM.pdf?source=pqals"], ["Lok Sabha reply annexure, 5 August 2025", "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202585600401.pdf"], ["DMEO output framework 2026-27", "https://dmeo.gov.in/sites/default/files/2026-05/OOMF%202026-27%20of%20less%20than%20rs.%20500%20cr.%20%28English%29%20%281%29%20%281%29%20%281%29.pdf"], ["20th Livestock Census", "https://pib.gov.in/PressReleasePage.aspx?PRID=1588304"], ["NSDMA presentation at NIDM, 2026", "https://nidm.gov.in/pdf/acrc26/Parallel%20Session%20VII/1.%20Nagaland.pdf"], ["Lok Sabha, 9 March 2026", "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2594_ZurRGQ.pdf?source=lsapps"], ["IDMC GRID 2025 and 2026", "https://api.internal-displacement.org/sites/default/files/2026-05/IDMC-GRID-2026-Global-Report-on-Internal-Displacement.pdf"], ["Lancet Countdown India data sheet 2025", "https://lancetcountdown.org/wp-content/uploads/2025/10/India_Lancet-Countdown_2025_Data-Sheet.pdf"], ["World Bank study for the 16th Finance Commission", "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Extreme%20Weather%20Events%20and%20Their%20Economic%20Impact%20by%20WB.pdf"], ["Home Ministry policy, 20 June 2024", "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2004"], ["Fund board report to COP31", "https://unfccc.int/sites/default/files/resource/cp2026_07_cma2016_12_adv.pdf"]];
 const seen = new Map();
-items.forEach(i => { if (!seen.has(i.url)) seen.set(i.url, i.source); });
-$('srclist').innerHTML = [...seen].map(([u, s]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(s)}</a></li>`).join('');
+items.forEach(i => { if (i.url && !seen.has(i.url)) seen.set(i.url, i.source); });
+D.places.forEach(p => p.sources.forEach(s => { if (!seen.has(s.url)) seen.set(s.url, s.name); }));
+PAGE_SRC.forEach(([n, u]) => { if (!seen.has(u)) seen.set(u, n); });
+const GROUPS = [['Parliament', /sansad\.in|pib\.gov\.in|rsdebate/], ['Home Ministry and NDMA', /mha\.gov\.in|ndma\.gov\.in|ndrf|nidm/], ['Finance Commission and budget', /indiabudget|fincomindia|dmeo/],
+  ['Agencies and ministries', /imd|ncrb|cwc\.gov|dahd|moes|ndri|icar/], ['States', /sdma|osdma|hpsdma|asdma|nagaland/], ['Courts and audit', /sci\.gov|cag\.gov/],
+  ['International', /unfccc|worldbank|greenclimate|ilo\.org|adaptation-fund|thegef|internal-displacement|germanwatch|lancetcountdown|unwomen/], ['Research and press', /./]];
+const byG = GROUPS.map(g => [g[0], []]);
+[...seen].forEach(([u, s]) => { const i = GROUPS.findIndex(g => g[1].test(u)); byG[i][1].push([u, s]); });
+$('srcTake').textContent = `${seen.size} documents. Each was opened and read. Press and named speakers appear only in the place cases, labelled as reported.`;
+$('srcgroups').innerHTML = byG.filter(g => g[1].length).map(([g, l]) => `<details class="sg"><summary>${esc(g)} <span class="mono">${l.length}</span></summary><ul class="srclist">${l.sort((a, b) => a[1].localeCompare(b[1])).map(([u, s]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(s)}</a></li>`).join('')}</ul></details>`).join('');
 $('leftout').innerHTML = D.leftOut.map(l => `<li>${esc(l)}</li>`).join('');
 })();
 </script>

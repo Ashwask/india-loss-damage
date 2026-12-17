@@ -146,7 +146,7 @@ window.LD = {
    "name": "NCRB deaths from forces of nature",
    "status": "exists",
    "desc": "Police records count far more nature-related deaths than the weather agency.",
-   "key": "8,060 deaths; lightning 2,887; heat or sun stroke 730 (CY 2022)",
+   "key": "8,060 deaths; lightning 2,887; heat or sun stroke 730 (CY 2022, latest edition read; see section 4 on 2023)",
    "source": "NCRB ADSI 2022",
    "url": "https://ncrb.gov.in/uploads/nationalcrimerecordsbureau/custom/adsiyearwise2022/1701611156012ADSI2022Publication2022.pdf"
   },
@@ -1177,6 +1177,7 @@ window.LD = {
   "Kerala's Rs 120.75 crore state-wide parametric scheme (February 2026): a cabinet decision reported by the press; no government order was found.",
   "The 21st Livestock Census total: not published in any document found; do not quote a figure.",
   "\"Rs 2,514.36 crore for seven cities\" (urban flood programme): no official source found. The official Phase I outlay is Rs 3,075.65 crore.",
-  "\"India received USD 1.16 billion\" through the UN climate funds: seen only in a search snippet of a Rajya Sabha reply that could not be opened."
+  "\"India received USD 1.16 billion\" through the UN climate funds: seen only in a search snippet of a Rajya Sabha reply that could not be opened.",
+  "NCRB 2023 \"6,444 deaths from forces of nature\" (lightning 2,560, heat or sun stroke 804): press reports and reposted tables only. The official ADSI 2023 PDF could not be opened (NCRB site down, no archived copy, 17 Dec 2026). The page keeps the 2022 edition until the 2023 report is read."
  ]
 };

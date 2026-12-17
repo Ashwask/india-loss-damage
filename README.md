@@ -76,7 +76,7 @@ Changes go through a branch and a pull request. Nothing is pushed directly to `m
 
 ## Credit
 
-A Studio Ikigai project (https://studioikigai.com/). The credit strip sits at the bottom of the page.
+A Studio Ikigai project (https://www.thestudioikigai.com/). The credit strip sits at the bottom of the page.
 
 ## Licence
 

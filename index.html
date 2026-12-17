@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Relief Arrives. Recovery Does Not.</title>
-<meta name="description" content="How India pays for climate loss and damage: what the system warns about, counts, pays for and leaves open. Verified against official documents as of 21 November 2026.">
+<meta name="description" content="How India pays for climate loss and damage: what the system warns about, counts, pays for and leaves open. Verified against official documents to 21 November 2026, with livestock, insurance, global fund and COP31 updates to 17 December 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -499,7 +499,7 @@ h3.small{font:700 19px/1.2 "IBM Plex Sans",sans-serif;margin:0 0 10px}
 </main>
 
 
-<footer class="credit"><div class="wrap"><span>A <a href="https://studioikigai.com/" target="_blank" rel="noopener">Studio Ikigai</a> project</span><span>Built from public documents. <a href="https://github.com/Ashwask/india-loss-damage" target="_blank" rel="noopener">Source and data</a></span></div></footer>
+<footer class="credit"><div class="wrap"><span>A <a href="https://www.thestudioikigai.com/" target="_blank" rel="noopener">Studio Ikigai</a> project</span><span>Built from public documents. <a href="https://github.com/Ashwask/india-loss-damage" target="_blank" rel="noopener">Source and data</a></span></div></footer>
 
 <dialog id="dlg" aria-labelledby="dlgt"><div class="dlg" id="dlgbody"></div></dialog>
 
@@ -563,7 +563,7 @@ const most = s => STAGES.slice().sort((a, b) => n(b, s) - n(a, s))[0];
 const me = most('exists'), mg = most('gap');
 $('mapTake').textContent = `"${me}" has the most working parts (${n(me,'exists')}). "${mg}" has the most missing (${n(mg,'gap')}).`;
 const totalGap = items.filter(i => i.status === 'gap').length;
-$('gapTake').textContent = `${D.gaps.length} absences, each stated or shown by an official document or a named source.`;
+$('gapTake').textContent = `${totalGap} absences, each stated or shown by an official document or a named source.`;
 
 
 /* legend, lenses, map */
@@ -741,7 +741,7 @@ const MONEY = [
   {u:'Rs crore', src:'P', rows:[['Damage reported by the state', 102442, 'need'], ['Asked for', 35018, 'ask'], ['Approved', 2707.77, 'appr'], ['Released', 2250.28, 'rel']], stat:['6%', 'of the ask released']},
   {u:'Rs crore', src:'P', rows:[['Recovery need (PDNA)', 9042.66, 'need'], ['Recovery plan approved', 2006.4, 'appr'], ['Released against the plan', null, 'rel']], stat:['22%', 'of the need approved; release not found']},
   {u:'Rs crore', src:'P', rows:[['Approved from the recovery window', 555.7, 'appr'], ['Released', null, 'rel']], stat:['?', 'loss and release not found in an official record']},
-  {u:'Rs crore', src:'P', rows:[['Recovery need', 22261, 'need'], ['Asked from the national fund', 4596, 'ask'], ['Advanced from the state fund', 450, 'rel']], stat:['10%', 'of the ask received, in the state\'s words']},
+  {u:'Rs crore', src:'P', rows:[['Recovery need', 22261, 'need'], ['Asked from the national fund', 4596, 'ask'], ['State fund advance, not national fund', 450, 'rel']], stat:['10%', 'of the ask received, in the state\'s words']},
   {u:'Rs crore · Assam, 2020-24', src:'P', rows:[['Asked from the national fund', 5156.22, 'ask'], ['Released', 290.37, 'rel']], stat:['6%', 'of the ask released']},
   {u:'Families', src:'A', rows:[['Relocated', 571, 'rel'], ['Left out', 235, 'need']], stat:['235', 'families left out of relocation']},
   {u:'Families', src:'A', rows:[['Affected', 1400, 'need'], ['Compensated (fewer than)', 200, 'rel']], stat:['<14%', 'of affected families compensated']},
@@ -784,7 +784,7 @@ if ('IntersectionObserver' in window) {
 } else loadNow();
 
 /* gaps */
-$('gaplist').innerHTML = D.gaps.map(g => `<li><details><summary>${esc(g.name)}</summary>${esc(g.desc)}
+$('gaplist').innerHTML = items.filter(i => i.status === 'gap').map(g => `<li><details><summary>${esc(g.name)}</summary>${esc(g.desc)}
   <span class="src">${esc(g.stage)} · <a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.source)}</a></span></details></li>`).join('');
 
 /* open questions: each row is [question, what a document says, where it stands, source, url] */
@@ -805,7 +805,7 @@ $('decs').innerHTML = decs.map(d => `<div class="dec"><b>${esc(d[0])}</b><p><i>W
 
 /* watch */
 const watch = [
-  ['17 December 2026', 'The global fund\'s board approved its first five funding requests, USD 83.6 million. India is not among them.', 'FRLD press release, 17 December 2026', 'https://www.frld.org/sites/default/files/FRLD_Press_Release_First_Funding_Requests_17Dec2026.pdf'],
+  ['Next board meeting (B.11)', 'The global fund\'s next batch of funding requests goes to its eleventh board meeting. The fund\'s page gives no date.', 'FRLD, Barbados Implementation Modalities page', 'https://www.frld.org/nodebim'],
   ['2027', 'The global fund\'s first replenishment cycle begins. It had received USD 485.77 million of USD 822.71 million pledged.', 'Fund board report to COP31', FRLD],
   ['31 May, from 2027-28', 'Each year\'s deadline for states to complete disaster data entry, a condition for the disaster grant.', '16th Finance Commission report, para 11.85', FC16],
   ['2026-27 to 2030-31', 'The first award period with heatwave and lightning on the notified list, and with the new relief rates.', 'Home Ministry guidelines, 30 June 2026', 'https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2970'],

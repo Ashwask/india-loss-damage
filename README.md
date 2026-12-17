@@ -2,7 +2,7 @@
 
 **Live page: https://ashwask.github.io/india-loss-damage/**
 
-"Relief is set by rule. Recovery money is mostly not released." A public page on how India pays for climate loss and damage: what the system warns about, counts, pays for and leaves open. Every figure is verified against official documents as of 21 November 2026; the livestock, animal husbandry and parametric insurance rows were added and verified on 17 December 2026.
+"Relief is set by rule. Recovery money is mostly not released." A public page on how India pays for climate loss and damage: what the system warns about, counts, pays for and leaves open. Every figure is verified against official documents as of 21 November 2026. The livestock, insurance, global fund and COP31 rows were added on 17 December 2026, and the whole page was rechecked in a second adversarial check that day.
 
 ## What is on the page
 
@@ -12,14 +12,14 @@ The page opens with three headline figures, then six tabs: System, Money, Losses
 |---|---|
 | I. The system | The system map first: 81 tiles marked as exists, partial or missing, with lenses for laws, institutions, money, data and warning, and global; then the journey of a loss (warn, count, pay, recover) with a live warnings strip |
 | II. The record | One year's death counts from three official publications; cattle lost over three years as reported by states; slow and widely spread losses, with charts on livestock insured against the herd and Nagaland's parametric payout curve |
-| III. The bill | Follow the money: a flow of the 2026-31 award from source to fund to holder, and a ledger by level (national, state, district, city, village) of who is in the chain, the disaster money each controls, and what is not published; Relief rates before and after the 2026 revision, with charts on relief per dead animal and on relief against loss in Wayanad; what each of 19 states asked the national fund for against what the Union released, 2020 to 2024; money set aside against money released; eleven place cases on a map, each with bars for loss, ask, approval and release, and livestock losses where a PDNA or memorandum records them |
-| IV. The choice | Twenty-five documented absences; eight open questions already raised in official documents; dated items to watch |
+| III. The bill | Follow the money: a flow of the 2026-31 award from source to fund to holder, and a ledger by level (national, state, district, city, village) of who is in the chain, the disaster money each controls, and what is not published; Relief rates before and after the 2026 revision, with charts on relief per dead animal and on relief against loss in Wayanad; what each of 19 states asked the national fund for, beside what the Union released to it in the same period, 2020 to 2024 (releases follow fixed relief norms; asks do not); money set aside against money released; eleven place cases on a map, each with bars for loss, ask, approval and release, and livestock losses where a PDNA or memorandum records them |
+| IV. The choice | Twenty-six documented absences; eight open questions, each resting on an official document; dated items to watch |
 
 Detail is collapsed until opened: tile figures, place cases, gaps, the document list and the list of figures left out.
 
 ## How it works
 
-- `data/facts.md` is the verified fact sheet. Every row in its first section rests on a primary or official document that was opened and read.
+- `data/facts.md` is the verified fact sheet. Every row in its first section rests on an official document or a named independent source that was opened and read. Its last section lists figures left out, and why.
 - `python3 build.py` turns the fact sheet into `data.js` and the state outlines (`data/india_states.geojson`) into `india.js`. It fails if an em-dash or en-dash appears in the data.
 - `index.html` reads both files and renders the page. There is no other build step and no script library.
 
@@ -69,6 +69,25 @@ To set up the local job on macOS: copy `scripts/local_check.sh` to `~/Library/Ap
 - COP31 is cited through its decision on the loss and damage fund (advance unedited version). The fund's site refuses automated requests; its press release of 17 December 2026 was read through an Internet Archive capture.
 - The places map uses approximate markers; state-wide events are marked at one city. State outlines are simplified and for orientation only.
 - Weather on the place cards is modelled, not measured, and describes the marker point only.
+- NCRB deaths use the 2022 edition. The 2023 edition (6,444 deaths from forces of nature, per the press) is not on the page: the NCRB site returned 503 on 17 December 2026 and no archived copy exists. It is listed under figures left out until the official report is read.
+- Some sources refuse automated checks (frld.org, unfccc.int and, at times, PIB and DAHD). They are read through Internet Archive captures.
+
+## Adversarial checks
+
+The page has been attacked twice on purpose, to find what a hostile reader would find first.
+
+| Date | What was checked | Result |
+|---|---|---|
+| 17 December 2026, first | Links, credit, counts, dates, labels | Fixed in PR #18 |
+| 17 December 2026, second | Every fact sheet row against its source (93 rows); every chart and money figure on the page (about 170); a framing read as a Union official, a state official and a fact checker; build, tabs, links and colour contrast | 53 issues fixed in PRs #19 and #20 |
+
+Main corrections from the second check:
+
+- Cyclone Fani: the national fund approved Rs 3,338.22 crore in August 2019 (PIB). The card now shows 64% of the ask approved.
+- State asks: the World Bank annex prints totals that do not match its own rows. The page uses the row sums and names both.
+- The ledger now states the period of each figure. City and village money is national mitigation fund projects, not money they hold.
+- Loan relief: the Act no longer provides it, but bank relief after a calamity continues under an RBI Master Direction (2018).
+- The headline and hero no longer carry advocacy. Wording that went beyond its source was brought back to the source.
 
 ## Workflow
 

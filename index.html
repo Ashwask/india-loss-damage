@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
 <title>Relief Arrives. Recovery Does Not.</title>
 <meta name="description" content="How India pays for climate loss and damage: what the system warns about, counts, pays for and leaves open. Verified against official documents as of 21 November 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -10,20 +11,13 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f1f5f9; --card:#ffffff; --ink:#0f172a; --ink2:#334155; --muted:#64748b;
-  --rule:#e2e8f0; --have:#2563eb; --have-ink:#ffffff; --part:#d97706; --gap:#dc2626;
-  --hatch:rgba(217,119,6,.18); --band:#0f172a; --band-ink:#f1f5f9; --band-2:#94a3b8; --accent:#60a5fa;
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    --paper:#0b1120; --card:#131c2e; --ink:#e2e8f0; --ink2:#cbd5e1; --muted:#8392a8;
-    --rule:#243049; --have:#60a5fa; --have-ink:#0b1120; --part:#fbbf24; --gap:#f87171;
-    --hatch:rgba(251,191,36,.16); --band:#070c18; --band-ink:#e2e8f0; --band-2:#8392a8; --accent:#60a5fa;
-  }
+  --paper:#f4f7f8; --card:#ffffff; --ink:#1f2a37; --ink2:#46546a; --muted:#6b7a8c;
+  --rule:#e1e7ec; --have:#3a7ca5; --have-ink:#ffffff; --part:#c0892f; --gap:#c25b4e;
+  --hatch:rgba(192,137,47,.16); --band:#e7eff3; --band-ink:#1f2a37; --band-2:#56677a; --accent:#3a7ca5; --line:#cfdae2;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "IBM Plex Sans",sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.65 "IBM Plex Sans",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-underline-offset:3px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .mono{font-family:"IBM Plex Mono",monospace}
@@ -36,9 +30,9 @@ a{color:inherit;text-underline-offset:3px}
 h1{font:700 clamp(34px,5.6vw,64px)/1.02 "IBM Plex Sans",sans-serif;margin:14px 0 14px;letter-spacing:-.025em}
 h1 em{font-style:normal;font-weight:700;color:var(--accent)}
 .be-dek{font:400 clamp(18px,2.1vw,23px)/1.42 "IBM Plex Sans",sans-serif;max-width:58ch;color:var(--band-2);margin:0}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:26px;border-top:1px solid rgba(255,255,255,.18)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:26px;border-top:1px solid var(--line)}
 .kpi{padding:20px 22px 0 0}
-.kpi+.kpi{padding-left:22px;border-left:1px solid rgba(255,255,255,.18)}
+.kpi+.kpi{padding-left:22px;border-left:1px solid var(--line)}
 .kpi .n{font:700 clamp(34px,4.6vw,58px)/1 "IBM Plex Sans",sans-serif}
 .kpi p{margin:8px 0 0;font-size:14.5px;color:var(--band-2);max-width:32ch}
 .be-foot{display:flex;justify-content:space-between;gap:16px;margin-top:34px;font:400 12px/1.4 "IBM Plex Mono",monospace;color:var(--band-2)}
@@ -276,7 +270,7 @@ h3.small{font:700 19px/1.2 "IBM Plex Sans",sans-serif;margin:0 0 10px}
 @media (max-width:600px){
   .wrap{padding:0 16px}
   .kpis,.map,.chain,.cards,.decs,.cases,.gaplist{grid-template-columns:1fr}
-  .kpi,.kpi+.kpi{padding:16px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.18)}
+  .kpi,.kpi+.kpi{padding:16px 0;border-left:0;border-bottom:1px solid var(--line)}
   .bar .lab{flex-direction:column;gap:0}
   .bar .lab span{white-space:normal}
   .watch li{grid-template-columns:1fr;gap:2px}

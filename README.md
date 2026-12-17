@@ -6,7 +6,7 @@
 
 ## What is on the page
 
-The page reads top to bottom in four movements, each with numbered sections that open with a one-line takeaway.
+The page opens with three headline figures, then five tabs: System, Money, Losses, Livestock and insurance, and Open. Each tab is a stack of cards, and each card opens with a one-line takeaway. The tab name is in the address (for example `#money`), so a tab can be linked directly.
 
 | Movement | Sections |
 |---|---|

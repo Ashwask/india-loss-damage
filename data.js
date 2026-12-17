@@ -111,16 +111,6 @@ window.LD = {
    "url": "https://ndmindia.mha.gov.in/ndmi/images/262126.pdf"
   },
   {
-   "stage": "Avert and warn",
-   "lens": "Laws",
-   "name": "Heat guidelines name livestock",
-   "status": "exists",
-   "desc": "The national heatwave guidelines ask states to plan shade and water for livestock in hot weather; no relief rate for animals lost to heat exists (OCR).",
-   "key": "Section 5.2, livestock preparedness (Oct 2019)",
-   "source": "NDMA heat wave guidelines, Oct 2019",
-   "url": "https://ndma.gov.in/sites/default/files/PDF/Guidelines/heatwaveguidelines.pdf"
-  },
-  {
    "stage": "Record and assess",
    "lens": "Data and warning",
    "name": "MHA annual damage table",
@@ -259,26 +249,6 @@ window.LD = {
    "key": "535.78 million livestock, 851.81 million poultry (2019)",
    "source": "PIB, 16 Oct 2019; DAHD Basic Animal Husbandry Statistics 2026",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1588304"
-  },
-  {
-   "stage": "Record and assess",
-   "lens": "Data and warning",
-   "name": "Livestock share of farm output",
-   "status": "exists",
-   "desc": "A quarter of agriculture's value added comes from animals, so an animal lost is farm income lost.",
-   "key": "24.84% of agriculture and allied GVA, Rs 13,85,304 crore (2024-25)",
-   "source": "DAHD, Basic Animal Husbandry Statistics 2026, Table 7",
-   "url": "https://www.dahd.gov.in/static/uploads/2026/11/627af9e2afb6583034a481ae819901d7.pdf"
-  },
-  {
-   "stage": "Record and assess",
-   "lens": "Data and warning",
-   "name": "Fodder deficit",
-   "status": "exists",
-   "desc": "The Economic Survey records a standing gap between fodder demand and supply before any drought arrives.",
-   "key": "Green fodder 11 to 32%, dry fodder 23%, concentrates 28 to 40% short (ICAR estimate, 2025-26 Survey)",
-   "source": "Economic Survey 2025-26, chapter 6, para 6.28",
-   "url": "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap06.pdf"
   },
   {
    "stage": "Pay and relieve",
@@ -496,29 +466,9 @@ window.LD = {
    "name": "Livestock insurance (National Livestock Mission)",
    "status": "partial",
    "desc": "The one national livestock insurance scheme reached about 27 lakh animals in a year, against a herd counted at 535.78 million in 2019. The farmer pays 15% of the premium, up to 10 cattle units.",
-   "key": "26,69,731 animals insured, Rs 36.52 crore released (2024-25); 55.86 lakh animals and Rs 135.32 crore over five years",
-   "source": "PIB, 5 Aug 2025 (Lok Sabha Q 2654 annexure) and 23 Jul 2025 (Rajya Sabha reply)",
+   "key": "26,69,731 animals insured, Rs 36.52 crore released (2024-25); 55.86 lakh animals over five years; target 157 lakh (2026-27)",
+   "source": "PIB, 5 Aug 2025 (Lok Sabha Q 2654 annexure) and 23 Jul 2025; DMEO output framework 2026-27",
    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202585600401.pdf"
-  },
-  {
-   "stage": "Pay and relieve",
-   "lens": "Money",
-   "name": "Livestock insurance target",
-   "status": "exists",
-   "desc": "The government's own output framework sets a 2026-27 target about six times the 2024-25 count, with a claims-settlement target.",
-   "key": "157 lakh animals insured, 90% of claims settled (target 2026-27)",
-   "source": "DMEO Output Outcome Monitoring Framework 2026-27, DAHD",
-   "url": "https://dmeo.gov.in/sites/default/files/2026-05/OOMF%202026-27%20of%20less%20than%20rs.%20500%20cr.%20%28English%29%20%281%29%20%281%29%20%281%29.pdf"
-  },
-  {
-   "stage": "Pay and relieve",
-   "lens": "Money",
-   "name": "Livestock insurance budget",
-   "status": "partial",
-   "desc": "There is no budget line for livestock insurance. It sits inside the National Livestock Mission, which spent about half its budget in 2024-25.",
-   "key": "NLM Rs 808 crore BE (2026-27); Rs 429.82 crore actual against Rs 800 crore BE (2024-25)",
-   "source": "Expenditure Budget 2026-27, Demand No. 44",
-   "url": "https://www.indiabudget.gov.in/doc/eb/sbe44.pdf"
   },
   {
    "stage": "Pay and relieve",

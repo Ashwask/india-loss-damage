@@ -186,7 +186,7 @@ window.LD = {
    "name": "Disaster displacement (IDMC)",
    "status": "exists",
    "desc": "An international monitor counts disaster displacements in India. These are movements, mostly evacuations.",
-   "key": "5.431 million (2024); 672,000 (2025); 32.32 million (2015 to 2024)",
+   "key": "5.431 million (2024); 672,000 (2025)",
    "source": "IDMC GRID 2025 and GRID 2026",
    "url": "https://api.internal-displacement.org/sites/default/files/2026-05/IDMC-GRID-2026-Global-Report-on-Internal-Displacement.pdf"
   },
@@ -527,7 +527,7 @@ window.LD = {
    "status": "exists",
    "desc": "Releases in 2025-26 as reported on 13 March 2026. Releases from the national funds were a fraction of releases to the state funds.",
    "key": "SDRF Rs 20,735.20 crore to 28 states; SDMF Rs 5,373.20 crore; NDRF Rs 3,628.18 crore; NDMF Rs 1,189.56 crore (2025-26, to 13 Mar 2026)",
-   "source": "PIB, Lok Sabha reply, 13 Mar 2026",
+   "source": "PIB, Home Ministry release, 13 Mar 2026",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2239402"
   },
   {

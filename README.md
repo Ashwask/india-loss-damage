@@ -66,7 +66,7 @@ To set up the local job on macOS: copy `scripts/local_check.sh` to `~/Library/Ap
 
 - Several Home Ministry documents are scans read by OCR. The death and housing relief figures were checked by eye; other amounts from those letters were not.
 - The Home Ministry damage table for 2025-26 does not sum to its printed totals. The page shows this as printed, with the caveat.
-- COP31 had not concluded on 21 November 2026, so no outcome from it is included.
+- COP31 is cited through its decision on the loss and damage fund (advance unedited version). The fund's site refuses automated requests; its press release of 17 December 2026 was read through an Internet Archive capture.
 - The places map uses approximate markers; state-wide events are marked at one city. State outlines are simplified and for orientation only.
 - Weather on the place cards is modelled, not measured, and describes the marker point only.
 

@@ -292,7 +292,7 @@ h3.small{font:700 19px/1.2 "IBM Plex Sans",sans-serif;margin:0 0 10px}
     <div class="kpi"><div class="n">4%</div><p>of the national recovery and reconstruction window released in over four years</p></div>
     <div class="kpi"><div class="n">Nil</div><p>released from the Rs 1,000 crore set aside to resettle people displaced by erosion</p></div>
   </div>
-  <div class="be-foot"><span>Verified against official documents to 21 November 2026; livestock and insurance rows to 17 December 2026</span><span><a href="#sources">Sources and method</a> · <a href="data/facts.md">Fact sheet</a></span></div>
+  <div class="be-foot"><span>Verified against official documents to 21 November 2026; livestock, insurance, global fund and COP31 rows to 17 December 2026</span><span><a href="#sources">Sources and method</a> · <a href="data/facts.md">Fact sheet</a></span></div>
 </div></header>
 
 <main>
@@ -467,7 +467,7 @@ h3.small{font:700 19px/1.2 "IBM Plex Sans",sans-serif;margin:0 0 10px}
 <section class="s" id="s13">
   <div class="sec-k">What comes next</div>
   <h2>What to watch</h2>
-  <div class="take"><span>Takeaway</span>The global fund's first approvals are due in December 2026. India's data deadline for states starts in 2027-28.</div>
+  <div class="take"><span>Takeaway</span>The global fund made its first approvals in December 2026. India's data deadline for states starts in 2027-28.</div>
   <ul class="watch" id="watch"></ul>
 </section>
 </div>
@@ -484,7 +484,7 @@ h3.small{font:700 19px/1.2 "IBM Plex Sans",sans-serif;margin:0 0 10px}
   <h2>How every number was checked</h2>
   <div class="two">
     <div>
-      <p class="read">Every tile, chart and rate on this page rests on a primary or official document that was opened and read: gazette text, Home Ministry letters, answers in Parliament, Finance Commission reports, audit reports, court judgments and UN filings. Nothing comes from memory or inference. Figures that only a news outlet or a named speaker reported appear in the place cases alone, with a label. Rs 1 crore is Rs 10 million. We checked the facts on 21 November 2026. We checked the livestock, animal husbandry and parametric insurance rows on 17 December 2026. The UN climate conference (COP31) had not closed on that date, so the page shows no outcome from it.</p>
+      <p class="read">Every tile, chart and rate on this page rests on a primary or official document that was opened and read: gazette text, Home Ministry letters, answers in Parliament, Finance Commission reports, audit reports, court judgments and UN filings. Nothing comes from memory or inference. Figures that only a news outlet or a named speaker reported appear in the place cases alone, with a label. Rs 1 crore is Rs 10 million. We checked the facts on 21 November 2026. We checked the livestock, animal husbandry and parametric insurance rows on 17 December 2026. On 17 December 2026 we added the COP31 decision on the global fund and the fund's first approvals.</p>
       
     </div>
     <div>
@@ -529,7 +529,7 @@ const LENSES = {
   'Institutions': 'India reports loss and damage to the UN as part of disaster management. No separate body is described.',
   'Money': 'Relief funds are large and rule-bound. The windows for recovery, mitigation and resettlement have released little. Insurance is nascent outside crops.',
   'Data and warning': 'Several agencies count losses and their totals differ. The Home Ministry says it does not centrally maintain loss data.',
-  'Global': 'The global fund had approved nothing by mid 2026. No request from India was found.'
+  'Global': 'The global fund made its first approvals in December 2026: USD 83.6 million for five countries. India is not among them.'
 };
 const items = D.facts.concat(D.gaps);
 const order = {exists:0, partial:1, gap:2};
@@ -795,7 +795,7 @@ const decs = [
   ['Does the resettlement window continue?', 'The erosion resettlement policy covers the 2021 to 2026 period.', 'Not found either way for the years after 2026.', 'Home Ministry policy, 20 June 2024', 'https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2004'],
   ['Will losses beyond money be counted?', 'India\'s UN report says there is "insufficient attention to non-economic losses" and lists "explicit accounting" of them as a way forward.', 'No official accounting exists.', 'India\'s first Biennial Transparency Report', BTR],
   ['Will there be one loss record?', 'From 2027-28, states must complete entries in the national disaster database to receive the disaster grant.', 'The Home Ministry says it does not centrally maintain loss data.', '16th Finance Commission report, para 11.85', FC16],
-  ['Will India apply to the global fund?', 'National governments of all developing countries may submit funding requests. India has said it wants direct access.', 'No request from India was found. The documents do not name every requester.', 'Fund board report to COP31', FRLD],
+  ['Will India apply to the global fund?', 'National governments of all developing countries may submit funding requests. India has said it wants direct access.', 'The first five approvals, in December 2026, do not include India. No request from India was found.', 'Fund board report to COP31', FRLD],
   ['Is there relief for disaster debt?', 'Parliament removed the section on relief in loan repayment from the Disaster Management Act in 2025.', 'No clause re-enacts it.', 'Gazette, Act 10 of 2025', 'https://ndmindia.mha.gov.in/ndmi/images/262126.pdf'],
   ['Will public money buy cover before the disaster?', 'The Finance Commission says officials are designing a single-peril parametric product. It asks ministries to finish such products.', 'Its recommendations for 2026 to 2031 contain no insurance item. The relief-fund guidelines make no provision for premiums.', '16th Finance Commission report, paras 11.88 to 11.91', FC16],
   ['Is a dead herd relief or loss?', 'The animal husbandry ministry: "Department do not have any scheme to compensate loss of animals due to calamities."', 'Relief is capped at three large animals per household. Insurance covers 0.5% of the herd.', 'Lok Sabha Q 450, 4 February 2025', 'https://sansad.in/getFile/loksabhaquestions/annex/184/AU450_1KnkIM.pdf?source=pqals']
@@ -805,8 +805,7 @@ $('decs').innerHTML = decs.map(d => `<div class="dec"><b>${esc(d[0])}</b><p><i>W
 
 /* watch */
 const watch = [
-  ['COP31, in overtime', 'Guidance to the global loss and damage fund. The conference had not closed on 21 November 2026.', 'Fund board report to COP31', FRLD],
-  ['December 2026', 'The global fund\'s board meets and is due to consider a first "starter package" of funding requests. The board had approved none by 31 July 2026.', 'Fund board report to COP31', FRLD],
+  ['17 December 2026', 'The global fund\'s board approved its first five funding requests, USD 83.6 million. India is not among them.', 'FRLD press release, 17 December 2026', 'https://www.frld.org/sites/default/files/FRLD_Press_Release_First_Funding_Requests_17Dec2026.pdf'],
   ['2027', 'The global fund\'s first replenishment cycle begins. It had received USD 485.77 million of USD 822.71 million pledged.', 'Fund board report to COP31', FRLD],
   ['31 May, from 2027-28', 'Each year\'s deadline for states to complete disaster data entry, a condition for the disaster grant.', '16th Finance Commission report, para 11.85', FC16],
   ['2026-27 to 2030-31', 'The first award period with heatwave and lightning on the notified list, and with the new relief rates.', 'Home Ministry guidelines, 30 June 2026', 'https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2970'],

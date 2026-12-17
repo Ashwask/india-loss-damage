@@ -455,7 +455,7 @@ window.LD = {
    "lens": "Money",
    "name": "Cattle camps and fodder",
    "status": "exists",
-   "desc": "Relief funds pay for fodder, water and medicine in cattle camps for up to 30 days, extendable to 90 in severe drought, within a quarter of the year's state fund (OCR).",
+   "desc": "Relief funds pay for fodder, water and medicine in cattle camps. The limit is 30 days, or 90 in severe drought, and a quarter of the year's state fund (OCR).",
    "key": "Rs 100 per large and Rs 60 per small animal per day (2026-27 on); Rs 80 and Rs 45 before",
    "source": "MHA norms letter, 26 Oct 2026, item 6(ii)",
    "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142"
@@ -515,7 +515,7 @@ window.LD = {
    "lens": "Laws",
    "name": "Erosion resettlement policy",
    "status": "partial",
-   "desc": "A central policy lets states seek money to resettle people displaced by river and coastal erosion, with a 10% state share and no guarantee of replacement land (OCR).",
+   "desc": "A central policy lets states seek money to resettle people displaced by river and coastal erosion. States pay a 10% share, and replacement land is not guaranteed (OCR).",
    "key": "Rs 1,000 crore nationally; project ceiling Rs 500 crore per state (policy of 20 Jun 2024, for 2021 to 2026)",
    "source": "MHA Policy on Resettlement of People Affected by Erosion",
    "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2004"
@@ -525,7 +525,7 @@ window.LD = {
    "lens": "Laws",
    "name": "Constitutional right against climate harm",
    "status": "exists",
-   "desc": "The Supreme Court recognised a right to be free from the adverse effects of climate change and told courts to be alive to the right against displacement.",
+   "desc": "The Supreme Court recognised a right to be free from the adverse effects of climate change. It told courts to be alive to the right against displacement.",
    "key": "Judgment of 21 Mar 2024 (paras 24 and 27)",
    "source": "M.K. Ranjitsinh v. Union of India, 2024 INSC 280",
    "url": "https://api.sci.gov.in/supremecourt/2019/20754/20754_2019_1_25_51677_Judgement_21-Mar-2024.pdf"
@@ -617,7 +617,7 @@ window.LD = {
    "lens": "Institutions",
    "name": "No L&D law or nodal body",
    "status": "gap",
-   "desc": "India's own UN report places L&D \"under the rubric of disaster management\" and names the DM Act structure as \"the primary channel\"; no separate L&D law, fund or body is described. A separate search for a nodal body found none; no source states that none exists.",
+   "desc": "India's own UN report places L&D \"under the rubric of disaster management\". It names the DM Act structure as \"the primary channel\". It describes no separate L&D law, fund or body. A separate search for a nodal body found none; no source states that none exists.",
    "key": "",
    "source": "India BTR-1",
    "url": "https://unfccc.int/sites/default/files/resource/BTR1_INDIA.pdf"

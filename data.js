@@ -595,7 +595,7 @@ window.LD = {
    "lens": "Global",
    "name": "Fund for responding to Loss and Damage: money",
    "status": "partial",
-   "desc": "The global L&D fund has received about half of its pledges. It had approved nothing by mid 2026.",
+   "desc": "The global L&D fund has received about half of its pledges. Its board made its first approvals in December 2026.",
    "key": "USD 485.77 million received of USD 822.71 million pledged (31 Jul 2026)",
    "source": "FRLD Board report to COP31, para 17",
    "url": "https://unfccc.int/sites/default/files/resource/cp2026_07_cma2016_12_adv.pdf"
@@ -609,6 +609,26 @@ window.LD = {
    "key": "176 requests worth USD 2.8 billion against a USD 342 million envelope (2026)",
    "source": "FRLD Board report to COP31",
    "url": "https://unfccc.int/sites/default/files/resource/cp2026_07_cma2016_12_adv.pdf"
+  },
+  {
+   "stage": "Recover and relocate",
+   "lens": "Global",
+   "name": "FRLD first approvals",
+   "status": "partial",
+   "desc": "The global fund's board approved its first five funding requests. India is not among them.",
+   "key": "USD 83.6 million to Armenia, Côte d'Ivoire, Jamaica, Somalia and Vanuatu (17 Dec 2026), against USD 2.8 billion requested",
+   "source": "FRLD press release, 17 Dec 2026",
+   "url": "https://www.frld.org/sites/default/files/FRLD_Press_Release_First_Funding_Requests_17Dec2026.pdf"
+  },
+  {
+   "stage": "Recover and relocate",
+   "lens": "Global",
+   "name": "COP31 guidance to the fund",
+   "status": "partial",
+   "desc": "The UN climate conference noted with concern the gap between pledges and money received. It called the fund's allocation insufficient against demand.",
+   "key": "USD 485.77 million received of USD 822.71 million pledged (31 Jul 2026); USD 342 million allocation \"insufficient\"",
+   "source": "Decision -/CP.31, advance unedited version, paras 5 and 7",
+   "url": "https://unfccc.int/sites/default/files/resource/COP31_8e_FRLD.pdf"
   },
   {
    "stage": "Recover and relocate",
@@ -1129,7 +1149,7 @@ window.LD = {
   "Uttar Pradesh 4,099 deaths (2025-26): this is what the government prints, but the table does not sum; never show it without that caveat.",
   "\"Heatwave notified on 4 August 2026\": the instrument is dated 30 June 2026.",
   "\"Sections 12 and 19 deleted\" without adding that their content moved to Sections 6(2)(w) and 18(2)(o).",
-  "Any COP31 outcome on loss and damage: the conference had not closed on 21 November 2026.",
+  "Reports that COP31 produced no overarching outcome: news coverage only. The page cites the adopted decision on the fund, not an overall verdict.",
   "Nagaland parametric premium \"Rs 4.5 crore\" and payout \"Rs 1.06 crore\": press figures. NSDMA's own presentation prints Rs 4.20 crore; no official document on the payout was found.",
   "\"Livestock insurance covers 0.98% of animals\": appears only in search snippets of a Lok Sabha reply that could not be opened.",
   "Livestock as \"30% of agricultural GVA\": an older figure on the 2011-12 base. On the 2022-23 base it is 24.84% (2024-25).",

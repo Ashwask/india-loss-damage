@@ -111,6 +111,16 @@ window.LD = {
    "url": "https://ndmindia.mha.gov.in/ndmi/images/262126.pdf"
   },
   {
+   "stage": "Avert and warn",
+   "lens": "Money",
+   "name": "Urban flood programme",
+   "status": "partial",
+   "desc": "The national mitigation fund pays for flood works in 18 cities. The first seven cities have received about a third of the central share.",
+   "key": "Rs 926.29 crore released of Rs 2,482.62 crore central share, Phase I (Aug 2026); Phase II: Rs 54 crore of Rs 2,180 crore",
+   "source": "PIB, Lok Sabha reply, 11 Aug 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2297625"
+  },
+  {
    "stage": "Record and assess",
    "lens": "Data and warning",
    "name": "MHA annual damage table",
@@ -491,6 +501,36 @@ window.LD = {
    "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
   },
   {
+   "stage": "Pay and relieve",
+   "lens": "Institutions",
+   "name": "High Level Committee approves national money",
+   "status": "exists",
+   "desc": "A committee the Home Minister chairs approves every release from the national response and mitigation funds. The 2025 law made it statutory.",
+   "key": "Section 8B, Disaster Management (Amendment) Act 2025",
+   "source": "PIB, Lok Sabha reply, 10 Mar 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2237482"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Institutions",
+   "name": "NDRF force strength",
+   "status": "partial",
+   "desc": "The national response force has 16 battalions. It has raised none in three years, and posted strength is well below authorised strength.",
+   "key": "14,837 posted of 18,581 authorised (2026)",
+   "source": "PIB, Standing Committee on Home Affairs, 17 Mar 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2241340"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Money",
+   "name": "Releases from the disaster funds, 2025-26",
+   "status": "exists",
+   "desc": "The Centre released most of the state response share. Releases from the national funds were a fraction of their size.",
+   "key": "SDRF Rs 20,735.20 crore to 28 states; SDMF Rs 5,373.20 crore; NDRF Rs 3,628.18 crore; NDMF Rs 1,189.56 crore (2025-26)",
+   "source": "PIB, Lok Sabha reply, 13 Mar 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2239402"
+  },
+  {
    "stage": "Recover and relocate",
    "lens": "Money",
    "name": "NDRF Recovery and Reconstruction window",
@@ -599,6 +639,26 @@ window.LD = {
    "key": "Written input, 2025",
    "source": "India input for COP guidance to FRLD",
    "url": "https://www.unfccc.int/sites/default/files/resource/Input%20for%20COP%20guidance%20to%20FRLD%20India.pdf"
+  },
+  {
+   "stage": "Recover and relocate",
+   "lens": "Global",
+   "name": "Adaptation money is domestic",
+   "status": "exists",
+   "desc": "India pays for almost all its own adaptation. Adaptation and resilience spending grew as a share of GDP.",
+   "key": "98% of adaptation finance domestic; spending 3.7% of GDP (2015-16) to 5.6% (2021-22)",
+   "source": "Economic Survey 2025-26, chapter 10, para 10.66",
+   "url": "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap10.pdf"
+  },
+  {
+   "stage": "Recover and relocate",
+   "lens": "Global",
+   "name": "Green Climate Fund in India",
+   "status": "exists",
+   "desc": "The UN climate fund lists 17 projects in India. Many cover several countries, and most are for mitigation.",
+   "key": "17 projects, USD 1.1 billion (Dec 2026)",
+   "source": "Green Climate Fund, India country page",
+   "url": "https://www.greenclimate.fund/countries/india"
   }
  ],
  "gaps": [
@@ -811,6 +871,46 @@ window.LD = {
    "key": "",
    "source": "MHA norms letter, 26 Oct 2026, Annexure II",
    "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142"
+  },
+  {
+   "stage": "Pay and relieve",
+   "lens": "Money",
+   "name": "No district disaster funds",
+   "status": "gap",
+   "desc": "\"Except for the district level response and mitigation fund, all the funds mandated by the Disaster Management Act, 2005 have been constituted by all the States as well as by the Union.\"",
+   "key": "",
+   "source": "16th Finance Commission report, para 2.33 and 11.1",
+   "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+  },
+  {
+   "stage": "Avert and warn",
+   "lens": "Institutions",
+   "name": "City disaster authorities optional and unfunded",
+   "status": "gap",
+   "desc": "The 2025 law lets states set up an urban authority chaired by the Municipal Commissioner, with no fund. \"Only one state namely, Karnataka has constituted UDMA.\"",
+   "key": "",
+   "source": "Act 10 of 2025, s.41A; PIB, Rajya Sabha reply, 11 Feb 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226438"
+  },
+  {
+   "stage": "Avert and warn",
+   "lens": "Money",
+   "name": "Local body grants carry no disaster tie",
+   "status": "gap",
+   "desc": "Rs 7,91,493 crore goes to panchayats and cities in 2026-31. Half the basic grant is tied to sanitation and water. No part is tied to disaster, heat or climate.",
+   "key": "",
+   "source": "16th Finance Commission report, paras 10.84 and 10.107",
+   "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+  },
+  {
+   "stage": "Record and assess",
+   "lens": "Money",
+   "name": "No disaster criterion in tax devolution",
+   "status": "gap",
+   "desc": "The six criteria that share 41% of central taxes among states include forest cover but no disaster or climate risk.",
+   "key": "",
+   "source": "16th Finance Commission report, Table 8.8 and para 8.84",
+   "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
   }
  ],
  "places": [
@@ -1035,6 +1135,8 @@ window.LD = {
   "Livestock as \"30% of agricultural GVA\": an older figure on the 2011-12 base. On the 2022-23 base it is 24.84% (2024-25).",
   "Milk yield loss of \"4%\" or \"20%\" from heat stress: press only; no official national estimate was found.",
   "Kerala's Rs 120.75 crore state-wide parametric scheme (February 2026): a cabinet decision reported by the press; no government order was found.",
-  "The 21st Livestock Census total: not published in any document found; do not quote a figure."
+  "The 21st Livestock Census total: not published in any document found; do not quote a figure.",
+  "\"Rs 2,514.36 crore for seven cities\" (urban flood programme): no official source found. The official Phase I outlay is Rs 3,075.65 crore.",
+  "\"India received USD 1.16 billion\" through the UN climate funds: seen only in a search snippet of a Rajya Sabha reply that could not be opened."
  ]
 };

@@ -142,6 +142,21 @@ dialog::backdrop{background:rgba(20,18,12,.55)}
 .klegend{display:flex;gap:16px;font:400 12px/1.4 "IBM Plex Mono",monospace;color:var(--muted);margin:0 0 12px}
 .klegend i{display:inline-block;width:14px;height:9px;border-radius:2px;background:var(--have);vertical-align:middle;margin-right:5px}
 .klegend i.old{background:var(--muted);opacity:.5}
+.river{width:100%;height:auto;display:block;margin:6px 0 4px}
+.river text{font:500 12.5px "IBM Plex Sans",sans-serif;fill:var(--ink)}
+.river text.v{font:400 11.5px "IBM Plex Mono",monospace;fill:var(--muted)}
+.river .lk{fill:none;stroke-opacity:.42}
+.river .lk.dis{stroke:var(--have)} .river .lk.own{stroke:var(--part)} .river .lk.loc{stroke:var(--muted);stroke-opacity:.22}
+.river rect.n{fill:var(--ink)} .river rect.n.none{fill:none;stroke:var(--gap);stroke-dasharray:3 3}
+.ledger{display:grid;gap:0;max-width:1080px;margin-top:22px}
+.lrow{display:grid;grid-template-columns:120px 1.25fr 1.1fr 1fr;gap:18px;padding:14px 0;border-top:1px solid var(--rule);font-size:14px;align-items:start}
+.lrow.h{font:500 10.5px/1.2 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:6px 0}
+.lrow .lv{font:700 17px/1.2 "Newsreader",serif}
+.lrow .who b{font-weight:600}
+.lrow .np{color:var(--gap)}
+.lrow .track{margin:6px 0 4px}
+.lrow small{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
+@media (max-width:820px){.lrow{grid-template-columns:1fr;gap:6px}.lrow.h{display:none}}
 .stepchart{width:100%;max-width:520px;height:auto;display:block}
 .stepchart text{font:400 11.5px "IBM Plex Mono",monospace;fill:var(--muted)}
 .stepchart .ax{stroke:var(--rule);stroke-width:1}
@@ -183,12 +198,27 @@ td small{display:block;color:var(--muted);font-size:12.5px}
 .case{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px 16px 12px;overflow-wrap:anywhere}
 .case h3{font:700 17px/1.2 "Newsreader",serif;margin:0;display:inline}
 details.case{margin-top:0;max-width:none;color:var(--ink);padding:11px 14px}
-details.case>summary{list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+details.case>summary{list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;align-items:flex-start}
+details.case>summary>h3{flex:1 1 80%}
+details.case>summary>.mb,details.case>summary>.more{flex:1 1 100%;order:3}
 details.case>summary::-webkit-details-marker{display:none}
 details.case>summary::after{content:"+";font:500 18px/1 "IBM Plex Mono",monospace;color:var(--muted)}
 details.case[open]>summary::after{content:"−"}
 details.case[open]>summary{margin-bottom:10px}
-.case dl{margin:0;display:grid;gap:9px}
+.case dl{margin:12px 0 0;display:grid;gap:9px}
+.mb{display:grid;gap:7px;margin:12px 0 2px}
+.mb .r .lab{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;margin-bottom:3px;color:var(--ink2)}
+.mb .r .lab span{font:400 11.5px/1.4 "IBM Plex Mono",monospace;color:var(--ink);white-space:nowrap}
+.mb .track{height:10px}
+.mb .fill.need{background:var(--muted);opacity:.45} .mb .fill.ask{background:var(--part)} .mb .fill.appr{background:var(--have);opacity:.55} .mb .fill.rel{background:var(--have)}
+.mb .r.nf .lab span{color:var(--gap)}
+.mb .stat{font:600 13px/1.35 "IBM Plex Sans",sans-serif;color:var(--ink);margin-top:2px}
+.mb .stat b{font:700 19px/1 "Newsreader",serif;color:var(--gap);margin-right:4px}
+.mb .unit{font:400 10.5px/1 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mb .g{font-size:10px;padding:1px 4px}
+.case summary{cursor:pointer}
+.case .more{font:500 11px "IBM Plex Mono",monospace;color:var(--muted);margin-top:8px}
+.case[open] .more{display:none}
 .case dt{font:500 10.5px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
 .case dd{margin:0;font-size:14px}
 .case dd.open{border-left:2px dashed var(--gap);padding-left:9px}
@@ -341,11 +371,28 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
 <div class="mvmt"><div class="mv-k">Movement III · The bill</div>
   <h2>Who pays, and how much</h2>
   <p class="mv-intro">Relief has fixed rates and large funds behind it. What states ask for and what they receive are far apart. The money for what comes after has barely moved.</p>
-  <ul class="jump"><li><a href="#s6"><span>§6</span>What relief pays</a></li><li><a href="#s7"><span>§7</span>Asked for, and released</a></li><li><a href="#s8"><span>§8</span>Set aside, and released</a></li><li><a href="#s9"><span>§9</span>Where the bill landed</a></li></ul>
+  <ul class="jump"><li><a href="#s6"><span>§6</span>Follow the money</a></li><li><a href="#s7"><span>§7</span>What relief pays</a></li><li><a href="#s8"><span>§8</span>Asked for, and released</a></li><li><a href="#s9"><span>§9</span>Set aside, and released</a></li><li><a href="#s10"><span>§10</span>Where the bill landed</a></li></ul>
 </div>
 
 <section class="s" id="s6">
-  <div class="sec-k">§6 · The relief rates</div>
+  <div class="sec-k">§6 · Who holds the money</div>
+  <h2>Follow the money</h2>
+  <div class="take"><span>Takeaway</span>Disaster money stops at the state. Cities and villages get far larger grants, with no disaster tie.</div>
+  <p class="read">The 16th Finance Commission sets the money for 2026 to 2031. The river shows where it goes. Band width is money. Green bands are disaster funds. Grey bands are grants to cities and villages.</p>
+  <svg class="river" id="river" viewBox="0 0 980 470" role="img" aria-label="Flow of the 2026 to 2031 award. Union money and the states' own share fill the state disaster funds of Rs 2,04,401 crore, which the states hold. The national funds of Rs 79,406 crore stay with a committee the Home Minister chairs. District funds are in the law but no state has set them up. Cities get Rs 3,56,257 crore and villages Rs 4,35,236 crore in local body grants, none tied to disasters."></svg>
+  <p class="note">Rs crore, 2026-27 to 2030-31. Sources: <a href="https://www.indiabudget.gov.in/doc/16fcvol1.pdf">16th Finance Commission report, Vol I</a>, Tables 10.5 and 11.3 and Summary recommendation (v); <a href="https://www.indiabudget.gov.in/doc/16fcvol2.pdf">Vol II</a>, Annexures 11.5 and 11.6. The national funds come from a cess on fuel and tobacco products (<a href="https://www.indiabudget.gov.in/doc/eb/sbe42.pdf">Expenditure Budget 2026-27, Demand 42</a>).</p>
+
+  <h3 style="font:700 20px/1.2 Newsreader,serif;margin:30px 0 4px">Who is in the chain</h3>
+  <p class="read" style="margin-bottom:0">One row for each level. The bar shows disaster money that the level controls, on one scale.</p>
+  <div class="ledger" id="ledger"></div>
+  <p class="note">Sources: <a href="https://ndmindia.mha.gov.in/ndmi/images/262126.pdf">Disaster Management (Amendment) Act 2025</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2239402">releases in 2025-26, Lok Sabha reply, 13 March 2026</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2297625">urban flood programme, Lok Sabha reply, 11 August 2026</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2226438">city authorities and panchayat project, Rajya Sabha reply, 11 February 2026</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2241340">NDRF strength, Standing Committee, 17 March 2026</a>; <a href="https://www.indiabudget.gov.in/doc/eb/sbe49.pdf">Expenditure Budget 2026-27, Demand 49</a>.</p>
+  <details><summary>Money from outside the budget</summary>
+    <p>Almost all adaptation money is India's own. The Economic Survey 2025-26 says 98% of adaptation finance comes from domestic sources. Adaptation and resilience spending rose from 3.7% of GDP in 2015-16 to 5.6% in 2021-22. The Green Climate Fund lists 17 projects in India worth USD 1.1 billion, many of them for several countries and most for mitigation. In 2026 the World Bank lent USD 245 million to Himachal Pradesh for recovery from extreme weather, and USD 350 million to Assam for disaster-resilient hill roads. Sources: <a href="https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap10.pdf">Economic Survey 2025-26, chapter 10</a>; <a href="https://www.greenclimate.fund/countries/india">Green Climate Fund, India</a>; <a href="https://www.worldbank.org/en/news/press-release/2026/02/11/india-world-bank-approves-support-to-help-himachal-pradesh-manage-extreme-weather-events-benefiting-2-3-million-people">World Bank, 10 February 2026</a>; <a href="https://www.worldbank.org/en/news/press-release/2026/01/13/india-world-bank-approves-three-projects-assam-state-to-increase-access-to-markets-jobs-and-services">World Bank, 13 January 2026</a>.</p>
+  </details>
+</section>
+
+<section class="s" id="s7">
+  <div class="sec-k">§7 · The relief rates</div>
   <h2>What relief pays</h2>
   <div class="take"><span>Takeaway</span>Relief rates rose from 2026-27, and death relief doubled. Heatwave and lightning now qualify.</div>
   <p class="read">Fourteen calamities qualify for the state and national relief funds. For each, the Home Ministry fixes the amounts. These are the main rates, before and after the October 2026 revision.</p>
@@ -372,17 +419,17 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
   </details>
 </section>
 
-<section class="s" id="s7">
-  <div class="sec-k">§7 · The gap</div>
+<section class="s" id="s8">
+  <div class="sec-k">§8 · The gap</div>
   <h2>Asked for, and released</h2>
   <div class="take"><span>Takeaway</span>States received under 18% of what they asked the national disaster fund for between 2020 and 2024.</div>
   <p class="read">When a disaster is too large for a state's own fund, the state sends a memorandum to the Centre. A World Bank study for the 16th Finance Commission added up 19 states' requests and the releases against them.</p>
   <div class="bars" id="askbars"></div>
-  <p class="note">Source: <a href="https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Closing%20the%20Financing%20Gap%20in%20DRM%20by%20WB.pdf">World Bank, Closing the Financing Gap in Disaster Risk Management, Annex 1</a>. State requests are also contested. The national auditor recorded a central team's finding that one state's assessment was "exaggerated and unrealistically high" (see the Sundarbans case in §9).</p>
+  <p class="note">Source: <a href="https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Closing%20the%20Financing%20Gap%20in%20DRM%20by%20WB.pdf">World Bank, Closing the Financing Gap in Disaster Risk Management, Annex 1</a>. State requests are also contested. The national auditor recorded a central team's finding that one state's assessment was "exaggerated and unrealistically high" (see the Sundarbans case in §10).</p>
 </section>
 
-<section class="s" id="s8">
-  <div class="sec-k">§8 · After relief</div>
+<section class="s" id="s9">
+  <div class="sec-k">§9 · After relief</div>
   <h2>Set aside, and released</h2>
   <div class="take"><span>Takeaway</span>The recovery window released 4% of its money. The erosion windows released nothing.</div>
   <p class="read">Share of each national window released by 31 July 2025, more than four years into a five-year allocation (2021 to 2026).</p>
@@ -390,10 +437,11 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
   <p class="note">Source: <a href="https://www.indiabudget.gov.in/doc/16fcvol1.pdf">16th Finance Commission report, Tables 11.1 and 11.2</a> (data from the Ministry of Home Affairs). On 21 July 2026 the government told the Lok Sabha that only Assam had sent a proposal under the erosion resettlement policy. The Centre returned Assam's proposal for revision and released no funds (<a href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU314_zmFsl2.pdf?source=lsapps">Unstarred Question 314</a>).</p>
 </section>
 
-<section class="s" id="s9">
-  <div class="sec-k">§9 · Eleven places</div>
+<section class="s" id="s10">
+  <div class="sec-k">§10 · Eleven places</div>
   <h2>Where the bill landed</h2>
-  <div class="take"><span>Takeaway</span>Read each place the same way: what was lost, what was paid, and what stayed open.</div>
+  <div class="take"><span>Takeaway</span>In the cases with official money figures, released money is 6% to 26% of the need or the ask.</div>
+  <p class="read">Each card shows the money first: the loss or need, the ask, the approval and the release. Open a card for the full record.</p>
   <div class="placegrid">
     <div class="mapbox">
       <svg id="india" viewBox="0 0 460 520" role="group" aria-label="Map of India with the eleven places marked"></svg>
@@ -409,27 +457,27 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
 <div class="mvmt"><div class="mv-k">Movement IV · The choice</div>
   <h2>What is still undecided</h2>
   <p class="mv-intro">The absences are documented. So are the questions they leave open, and the dates on which some of them come up next.</p>
-  <ul class="jump"><li><a href="#s10"><span>§10</span>What is missing</a></li><li><a href="#s11"><span>§11</span>Eight open questions</a></li><li><a href="#s12"><span>§12</span>What to watch</a></li><li><a href="#close"><span>§13</span>What now</a></li></ul>
+  <ul class="jump"><li><a href="#s11"><span>§11</span>What is missing</a></li><li><a href="#s12"><span>§12</span>Eight open questions</a></li><li><a href="#s13"><span>§13</span>What to watch</a></li><li><a href="#close"><span>§14</span>What now</a></li></ul>
 </div>
 
-<section class="s" id="s10">
-  <div class="sec-k">§10 · The absences</div>
+<section class="s" id="s11">
+  <div class="sec-k">§11 · The absences</div>
   <h2>What is missing</h2>
   <div class="take"><span>Takeaway</span><span id="gapTake" style="all:unset"></span></div>
   <p class="read">Select any item for what the document says. Where something was only "not found", it says so.</p>
   <ul class="gaplist" id="gaplist"></ul>
 </section>
 
-<section class="s" id="s11">
-  <div class="sec-k">§11 · On the table</div>
+<section class="s" id="s12">
+  <div class="sec-k">§12 · On the table</div>
   <h2>Eight open questions</h2>
   <div class="take"><span>Takeaway</span>Each question below is already raised in an official document. None has been settled.</div>
   <p class="read">This page does not recommend answers. It records where each question stands in the documents.</p>
   <div class="decs" id="decs"></div>
 </section>
 
-<section class="s" id="s12">
-  <div class="sec-k">§12 · What comes next</div>
+<section class="s" id="s13">
+  <div class="sec-k">§13 · What comes next</div>
   <h2>What to watch</h2>
   <div class="take"><span>Takeaway</span>The global fund's first approvals are due in December 2026. India's data deadline for states starts in 2027-28.</div>
   <ul class="watch" id="watch"></ul>
@@ -438,7 +486,7 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
 </main>
 
 <footer class="bookend close" id="close"><div class="wrap">
-  <div class="be-kicker">§13 · What now</div>
+  <div class="be-kicker">§14 · What now</div>
   <h2>Relief has rules. What comes after does not yet.</h2>
   <p class="be-dek">A death, a destroyed house, a failed crop and a dead cow each have a rate. A village lost to the sea, a debt taken to rebuild and a loss nobody counted do not. The documents show where the system stops. Nobody has yet decided what happens beyond that point.</p>
   <div class="kpis">
@@ -455,7 +503,7 @@ h3.small{font:700 19px/1.2 "Newsreader",serif;margin:0 0 10px}
   <h2>How every number was checked</h2>
   <div class="two">
     <div>
-      <p class="read">Every tile, chart and rate on this page rests on a primary or official document that was opened and read: gazette text, Home Ministry letters, answers in Parliament, Finance Commission reports, audit reports, court judgments and UN filings. Nothing comes from memory or inference. Figures that only a news outlet or a named speaker reported appear in §9 alone, with a label. Rs 1 crore is Rs 10 million. We checked the facts on 21 November 2026. We checked the livestock, animal husbandry and parametric insurance rows on 17 December 2026. The UN climate conference (COP31) had not closed on that date, so the page shows no outcome from it.</p>
+      <p class="read">Every tile, chart and rate on this page rests on a primary or official document that was opened and read: gazette text, Home Ministry letters, answers in Parliament, Finance Commission reports, audit reports, court judgments and UN filings. Nothing comes from memory or inference. Figures that only a news outlet or a named speaker reported appear in §10 alone, with a label. Rs 1 crore is Rs 10 million. We checked the facts on 21 November 2026. We checked the livestock, animal husbandry and parametric insurance rows on 17 December 2026. The UN climate conference (COP31) had not closed on that date, so the page shows no outcome from it.</p>
       <details><summary>Documents used</summary><ul class="srclist" id="srclist" style="margin-top:10px"></ul></details>
     </div>
     <div>
@@ -609,6 +657,50 @@ bars('insshare', [['26.7 lakh of 5,358 lakh', 0.5, '0.5%']], 100);
     <text x="${X(1500) + 7}" y="${Y(10) - 8}">Trigger: 1,500 mm pays 10%</text><text x="${X(2220) - 7}" y="${Y(100) + 16}" text-anchor="end">2,220 mm pays all</text>
     <text x="${(L + W - Rr) / 2}" y="${H - 6}" text-anchor="middle">Cumulative monsoon rainfall in the tehsil, mm (1 June to 31 October)</text>`;
 })();
+/* §6 river: 2026-31 award, Rs crore. Nodes in columns; links carry value. */
+(function(){
+  const N = {
+    U: {c:0, l:'Union', v:'10,26,815'}, S: {c:0, l:"States' own share", v:'48,485'},
+    NF:{c:1, l:'National funds (NDRF, NDMF)', v:'79,406'}, SR:{c:1, l:'State response fund', v:'1,63,521'}, SM:{c:1, l:'State mitigation fund', v:'40,880'}, LG:{c:1, l:'Local body grants', v:'7,91,493'},
+    NA:{c:2, l:'National: committee chaired by the Home Minister', v:'79,406'}, ST:{c:2, l:'State: executive committee and authority', v:'2,04,401'},
+    DI:{c:2, l:'District: funds in the Act, none set up', v:'0', none:1}, CI:{c:2, l:'City: no disaster tie', v:'3,56,257'}, VI:{c:2, l:'Village: no disaster tie', v:'4,35,236'}
+  };
+  const L = [
+    ['U','NF',79406,'dis'], ['U','SR',124732.65,'dis'], ['U','SM',31183.2,'dis'], ['S','SR',38788.35,'own'], ['S','SM',9696.8,'own'], ['U','LG',791493,'loc'],
+    ['NF','NA',79406,'dis'], ['SR','ST',163521,'dis'], ['SM','ST',40880,'dis'], ['LG','CI',356257,'loc'], ['LG','VI',435236,'loc']
+  ];
+  const W = 980, H = 470, k = 330 / 1075300, gap = 18, nw = 10, X = [150, 470, 640];
+  const cols = [['U','S'], ['NF','SR','SM','LG'], ['NA','ST','DI','CI','VI']];
+  for (const id in N) { const n = N[id]; n.in = 0; n.out = 0; }
+  L.forEach(([a, b, v]) => { N[a].out += v; N[b].in += v; });
+  cols.forEach((ids, c) => { let y = 20; ids.forEach(id => { const n = N[id]; n.h = Math.max(n.none ? 14 : 2, Math.max(n.in, n.out) * k); n.y = y; n.x = X[c]; n.so = 0; n.si = 0; y += n.h + gap + (c === 2 && id === 'ST' ? 6 : 0); }); });
+  let out = '';
+  L.forEach(([a, b, v, cls]) => {
+    const s = N[a], d = N[b], w = Math.max(1.5, v * k), y0 = s.y + s.so + w / 2, y1 = d.y + d.si + w / 2; s.so += w; d.si += w;
+    const x0 = s.x + nw, x1 = d.x, m = (x0 + x1) / 2;
+    out += `<path class="lk ${cls}" stroke-width="${w.toFixed(1)}" d="M${x0},${y0.toFixed(1)} C${m},${y0.toFixed(1)} ${m},${y1.toFixed(1)} ${x1},${y1.toFixed(1)}"/>`;
+  });
+  for (const id in N) {
+    const n = N[id], right = n.c === 2, cx = right ? n.x + nw + 8 : n.c === 0 ? n.x - 8 : n.x + nw + 8, anchor = n.c === 0 ? 'end' : 'start';
+    out += `<rect class="n${n.none ? ' none' : ''}" x="${n.x}" y="${n.y.toFixed(1)}" width="${nw}" height="${n.h.toFixed(1)}"/>`;
+    const ty = n.y + Math.min(n.h, 40) / 2 + (n.h > 26 ? -2 : 4);
+    if (n.c === 1) out += `<text x="${n.x - 8}" y="${(ty).toFixed(1)}" text-anchor="end">${esc(n.l)}</text><text class="v" x="${n.x - 8}" y="${(ty + 15).toFixed(1)}" text-anchor="end">${n.v}</text>`;
+    else out += `<text x="${cx}" y="${ty.toFixed(1)}" text-anchor="${anchor}">${esc(n.l)}</text><text class="v" x="${cx}" y="${(ty + 15).toFixed(1)}" text-anchor="${anchor}">${n.v}</text>`;
+  }
+  $('river').innerHTML = out;
+})();
+/* §6 ledger: [level, who, answerable for, disaster money it controls (Rs crore), label, note, not published] */
+const LEDGER = [
+  ['National', '<b>Home Ministry</b> and a <b>committee the Home Minister chairs</b> approve releases. <b>NDMA</b> recommends. The <b>NDRF</b> force responds: 16 battalions, 14,837 posted of 18,581 authorised.', 'National funds; extra help to states after severe disasters; national mitigation projects.', 79406, 'Rs 79,406 crore', 'Released in 2025-26: Rs 3,628 crore response, Rs 1,190 crore mitigation. The force costs Rs 2,002 crore (2026-27).', "NDMA's own budget. It sits inside a Home Ministry line with four other bodies."],
+  ['State', '<b>State executive committee</b> holds the response fund. <b>State authority</b> holds the mitigation fund. The relief commissioner pays.', 'Relief at the fixed rates; state mitigation works; first response.', 204401, 'Rs 2,04,401 crore', 'Released in 2025-26: Rs 20,735 crore response to 28 states, Rs 5,373 crore mitigation to 23.', 'What each state paid, item by item. The Home Ministry says it keeps no central loss data.'],
+  ['District', '<b>District authority</b>, chaired by the Collector.', 'District plan; relief on the ground.', 0, 'Nil', 'The Act provides district response and mitigation funds. The Finance Commission says no state has set them up.', 'Not applicable: there is no fund.'],
+  ['City', '<b>Urban authority</b>, chaired by the Municipal Commissioner. Optional under the 2025 law.', 'Urban disaster plan: floods, heat.', 4663, 'Rs 4,663 crore', 'Urban flood projects in 18 cities, approved 2024 and 2025. Released: Rs 926 crore to the first 7, Rs 54 crore to Guwahati. Only Karnataka has set up an urban authority.', 'A fund. The authority has none.'],
+  ['Village', '<b>Gram panchayat</b>, as a local authority under the Act.', 'Local plans, relief and rebuilding.', 507, 'Rs 507 crore', 'One national project for community disaster work in 81 districts, approved 2025-26. An earlier allocation of Rs 163 crore released nothing.', 'Any disaster line in the panchayat grant. There is none.']
+];
+$('ledger').innerHTML = `<div class="lrow h"><span>Level</span><span>Who is in the chain</span><span>Disaster money it controls</span><span>Not published</span></div>` +
+  LEDGER.map(r => `<div class="lrow"><span class="lv">${r[0]}</span><span class="who">${r[1]}<small>Answerable for: ${esc(r[2])}</small></span>
+    <span><b class="mono" style="font-size:13.5px">${esc(r[4])}</b><div class="track"><div class="fill" style="width:${Math.max(r[3] ? 0.6 : 0, r[3] / 204401 * 100)}%"></div></div><small>${esc(r[5])}</small></span>
+    <span class="np">${esc(r[6])}</span></div>`).join('');
 const win = [
   ['GLOF risk mitigation programme', 27.73, 150],
   ['Recovery and reconstruction window', 818.74, 20539],
@@ -645,7 +737,26 @@ const grade = s => esc(s).replace(/\[P, OCR\]|\[P\]/g, '<span class="g p">offici
   link($('cases'), i => `.pin[data-i="${i}"]`);
   $('india').addEventListener('click', e => { const a = e.target.closest('.pin'); if (a) $('case-' + a.dataset.i).open = true; });
 })();
-$('cases').innerHTML = D.places.map((p, i) => `<details class="case" id="case-${i}" data-i="${i}"><summary><h3><span class="no">${i + 1}</span>${esc(p.place)}</h3></summary><dl>
+/* money per place: kind need | ask | appr | rel; v null = not found. src: [P] official or [A] reported */
+const MONEY = [
+  {u:'Rs crore', src:'P', rows:[['Loss claimed (PDNA)', 2221.03, 'need'], ['Approved by the Centre', 414.03, 'appr'], ['Paid or released', 229.63, 'rel']], stat:['10%', 'of the loss claim reached the state']},
+  {u:'Rs crore', src:'P', rows:[['Recovery need (PDNA)', 31000, 'need'], ['Released from the national fund', 2904.85, 'rel']], stat:['9%', 'of the recovery need came from the national fund']},
+  {u:'Rs crore', src:'P', rows:[['Damage and loss (DLNA)', 24176, 'need'], ['Asked for by the state', 5227.68, 'ask'], ['Released by May 2019', 1340.88, 'rel']], stat:['26%', 'of the ask released in the first month']},
+  {u:'Rs crore', src:'P', rows:[['Damage reported by the state', 102442, 'need'], ['Asked for', 35018, 'ask'], ['Approved', 2707.77, 'appr'], ['Released', 2250.28, 'rel']], stat:['6%', 'of the ask released']},
+  {u:'Rs crore', src:'P', rows:[['Recovery need (PDNA)', 9042.66, 'need'], ['Recovery plan approved', 2006.4, 'appr'], ['Released against the plan', null, 'rel']], stat:['22%', 'of the need approved; release not found']},
+  {u:'Rs crore', src:'P', rows:[['Approved from the recovery window', 555.7, 'appr'], ['Released', null, 'rel']], stat:['?', 'loss and release not found in an official record']},
+  {u:'Rs crore', src:'P', rows:[['Recovery need', 22261, 'need'], ['Asked from the national fund', 4596, 'ask'], ['Advanced from the state fund', 450, 'rel']], stat:['10%', 'of the ask received, in the state\'s words']},
+  {u:'Rs crore · Assam, 2020-24', src:'P', rows:[['Asked from the national fund', 5156.22, 'ask'], ['Released', 290.37, 'rel']], stat:['6%', 'of the ask released']},
+  {u:'Families', src:'A', rows:[['Relocated', 571, 'rel'], ['Left out', 235, 'need']], stat:['235', 'families left out of relocation']},
+  {u:'Families', src:'A', rows:[['Affected', 1400, 'need'], ['Compensated (fewer than)', 200, 'rel']], stat:['<14%', 'of affected families compensated']},
+  {u:'Families', src:'A', rows:[['Eligible', 21220, 'need'], ['Resettled by August 2025', 2878, 'rel']], stat:['14%', 'of eligible families resettled']}
+];
+const fmtV = (v, u) => v === null ? 'Not found' : (u.startsWith('Rs') ? 'Rs ' + inr(Math.round(v * 100) / 100) : inr(v));
+const mbars = m => { if (!m) return ''; const max = Math.max(...m.rows.map(r => r[1] || 0));
+  return `<div class="mb"><div class="unit">${esc(m.u)} · ${m.src === 'P' ? '<span class="g p">official</span>' : '<span class="g">reported</span>'}</div>` +
+    m.rows.map(([l, v, k]) => `<div class="r${v === null ? ' nf' : ''}"><div class="lab">${esc(l)}<span>${esc(fmtV(v, m.u))}</span></div><div class="track"><div class="fill ${k}" style="width:${v ? Math.max(0.8, v / max * 100) : 0}%"></div></div></div>`).join('') +
+    `<div class="stat"><b>${esc(m.stat[0])}</b>${esc(m.stat[1])}</div></div>`; };
+$('cases').innerHTML = D.places.map((p, i) => `<details class="case" id="case-${i}" data-i="${i}"><summary><h3><span class="no">${i + 1}</span>${esc(p.place)}</h3>${mbars(MONEY[i])}<div class="more">Open for what was lost, paid and left open</div></summary><dl>
   <div><dt>What was lost</dt><dd>${grade(p.lost)}</dd></div><div><dt>What was paid</dt><dd>${grade(p.paid)}</dd></div>
   <div><dt>What stayed open</dt><dd class="open">${grade(p.open)}</dd></div></dl>
   <div class="now" data-now="${i}" hidden></div>
@@ -673,7 +784,7 @@ function loadNow(){
 }
 if ('IntersectionObserver' in window) {
   const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); loadNow(); } }, {rootMargin: '600px'});
-  io.observe($('s9'));
+  io.observe($('s10'));
 } else loadNow();
 
 /* gaps */

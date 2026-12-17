@@ -12,8 +12,8 @@ The page reads top to bottom in four movements, each with numbered sections that
 |---|---|
 | I. The system | The system map first: 81 tiles marked as exists, partial or missing, with lenses for laws, institutions, money, data and warning, and global; then the journey of a loss (warn, count, pay, recover) with a live warnings strip |
 | II. The record | One year's death counts from three official publications; cattle lost over three years as reported by states; slow and widely spread losses, with charts on livestock insured against the herd and Nagaland's parametric payout curve |
-| III. The bill | Relief rates before and after the 2026 revision, with charts on relief per dead animal and on relief against loss in Wayanad; what states asked for against what was released; money set aside against money released; eleven place cases on a map, with livestock losses where a PDNA or memorandum records them |
-| IV. The choice | Twenty-one documented absences; eight open questions already raised in official documents; dated items to watch |
+| III. The bill | Follow the money: a flow of the 2026-31 award from source to fund to holder, and a ledger by level (national, state, district, city, village) of who is in the chain, the disaster money each controls, and what is not published; Relief rates before and after the 2026 revision, with charts on relief per dead animal and on relief against loss in Wayanad; what states asked for against what was released; money set aside against money released; eleven place cases on a map, each with bars for loss, ask, approval and release, and livestock losses where a PDNA or memorandum records them |
+| IV. The choice | Twenty-five documented absences; eight open questions already raised in official documents; dated items to watch |
 
 Detail is collapsed until opened: tile figures, place cases, gaps, the document list and the list of figures left out.
 

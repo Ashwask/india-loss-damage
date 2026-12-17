@@ -2,7 +2,7 @@
 
 **Live page: https://ashwask.github.io/india-loss-damage/**
 
-"Relief arrives. Recovery does not." A public page on how India pays for climate loss and damage: what the system warns about, counts, pays for and leaves open. Every figure is verified against official documents as of 21 November 2026; the livestock, animal husbandry and parametric insurance rows were added and verified on 17 December 2026.
+"Relief is set by rule. Recovery money is mostly not released." A public page on how India pays for climate loss and damage: what the system warns about, counts, pays for and leaves open. Every figure is verified against official documents as of 21 November 2026; the livestock, animal husbandry and parametric insurance rows were added and verified on 17 December 2026.
 
 ## What is on the page
 
